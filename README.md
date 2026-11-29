@@ -26,6 +26,7 @@ or repeatedly subdivided leaves, across independent origins.
 | - | `data/phenotypes/rescore/` | blind structured rescoring (leaf form; typical and maximum division order) with `RUBRIC.md`; `data/phenotypes/leaf_form_consensus.tsv`, `data/phenotypes/traits.tsv` (trait definitions) |
 | 16 | `scripts/16_branch_tests.py <trait> [n_null] [K]` | `results/branch_tests/<trait>/`: Mk ancestral reconstruction, rate tests on all trait-state branches and on origin branches, nulls matched to the real trait, leave-one-origin-out prediction |
 | 17 | `scripts/17_regulators.py collect\|subclades\|verify\|analyze` | all copies of 28 leaf/branching regulator families in all species (reciprocal-best-hit verified), 35 subclades (`data/regulators/anchors.tsv`), copy numbers, subclade gene trees |
+| 19 | `scripts/19_duplication_trees.py <trait> [subclade ...]` | `results/duplications/`: gene trees of all copies (genomes), minimum-duplication rooting, duplications placed on the species tree, enrichment in trait lineages vs matched nulls |
 | 18 | `scripts/18_regulator_checks.py [n_perm]` | `results/regulators/checks*`: copy-number tests relative to background duplication, in genomes / transcriptomes / without leading families / within orders |
 
 Run: `pip install -r requirements.txt && scripts/01_fetch_plaza.sh && python3 scripts/02_build_family_matrix.py && python3 scripts/03_species_tree.py && python3 scripts/04_associate_and_predict.py 50 20`
@@ -101,6 +102,20 @@ This fits developmental genetics:
 - LMI1-like genes underlie the lobed "okra" leaf of cotton and lobed leaves in *Brassica*.
 
 Here the same subclade expands repeatedly in independent dissected-leaf lineages, including poppies (up to 22 copies), mustards, cotton and hibiscus, hop, oaks and euphorbs. It is not universal: some orders, such as daisies and cucurbits, show no difference, so it is one route to dissected leaves among several. It is specific to dissected (lobed, continuous) leaves and absent for compound leaves.
+
+**LMI1/RCO gene tree** (`scripts/19_duplication_trees.py`, `results/duplications/summary.txt`). Do the extra copies come from independent duplications in dissected-leaf lineages? The method:
+- Build gene trees from all copies in the genomes for 33 regulator subclades.
+- Root each tree at the point implying the fewest duplications.
+- Place each duplication on the species tree.
+- Compare against the matched null traits.
+
+Results:
+- LMI1/RCO has the most duplications in dissected-leaf lineages of the 33 subclades: 34 vs 10.9 expected (3.1x, p = 0.003). It is the only subclade with p < 0.05. Its duplications are spread over 10 plant families, vs 5.3 expected (p = 0.02).
+- Duplications shared by several species are enriched in dissected lineages for many subclades, so they are not specific. That fits whole-genome duplications in those lineages.
+- The signal rests mostly on three lineage-wide, independent expansions: *Papaver* (6-22 copies, including simple-leaved poppies), Brassicaceae and Malvoideae. Without them the excess drops to 1.5x (n.s.), although LMI1/RCO still ranks first.
+- Within those lineages, copy number tracks leaf form species by species only in Brassicaceae: lobed species have 3-8 copies, simple-leaved ones 1-2, including *A. thaliana*, which is known to have lost RCO.
+
+Conclusion: LMI1/RCO is a hotspot of repeated, independent expansion in dissected-leaf lineages, more than any other regulator tested. Whether the extra copies cause dissection outside Brassicaceae and cotton is untested; *Papaver* is the obvious new case.
 
 ## Caveats/Notes
 - Phenotype scores are curated from botanical descriptions, not measured; image-based fractal dimension is the planned check.

@@ -1,0 +1,33 @@
+LMI1/RCO gene tree and duplications (scripts/19_duplication_trees.py; trait dissected_angio)
+
+Gene trees: all copies in the 527 genomes for 33 regulator subclades; minimum-duplication rooting
+(ties: fewest losses); duplications with SH-like support >= 0.9 placed at the species-tree LCA of
+their species; "in a dissected lineage" = most species below that node have dissected leaves.
+Null: the 300 matched null traits of 16_branch_tests.py.
+
+LMI1/RCO: 1,015 genome copies, 296 duplications, 146 well supported.
+  duplications in dissected lineages: 34 vs 10.9 expected (3.1x), p = 0.003 -> rank 1 of 33 subclades
+     (only subclade with p < 0.05; median p of the others ~0.5)
+  distinct plant families involved: 10 vs 5.3 expected, p = 0.02 (rank 1)
+     Papaveraceae 15, Brassicaceae 5, Asteraceae 4, Orobanchaceae 2, Cannabaceae 2, Malvaceae 2,
+     Ceratophyllaceae, Euphorbiaceae, Cucurbitaceae, Fagaceae 1 each
+  duplications shared by >= 2 species: 5 vs 2.6, p = 0.15 (many other subclades are enriched on this
+     measure, BELL/ARF/ANT/IAA9/HD-ZIP III..., consistent with whole-genome duplications in
+     dissected lineages, i.e. not specific)
+  without Papaveraceae: 19 vs 9.3 (2.0x), p = 0.047, still rank 1
+  without Papaveraceae, Brassicaceae, Malvaceae: 12 vs 8.3 (1.5x), p = 0.20, still rank 1
+  within-species copies are diverged paralogs (median 78% identity; 8% near-identical), except
+     Eschscholzia californica (mostly identical copies: likely assembly/annotation duplicates)
+
+Within families (genome copy numbers):
+  Papaveraceae: Papaver spp. 6-22 copies regardless of leaf form (simple-scored P. somniferum 10,
+     P. atlanticum 13), Macleaya 1 -> one genus-wide expansion, not species-by-species tracking
+  Brassicaceae: lobed/dissected species mostly 3-8, simple-leaved 1-2 (A. thaliana 1: known RCO loss);
+     polyploid simple-leaved species higher (B. carinata 6, Camelina 5)
+  Malvaceae: Malvoideae (Gossypium, Hibiscus) 2-7, other Malvaceae 1-2; weak within-genus tracking
+
+Reading: the gene tree confirms that LMI1/RCO expanded independently in several lineages, and that
+expansion is concentrated in dissected-leaf lineages more than for any other regulator subclade.
+Most of the evidence comes from lineage-wide expansions in Papaver, Brassicaceae and Malvoideae;
+species-by-species tracking of leaf form within those lineages is clear only in Brassicaceae (the
+known RCO case). Beyond these three families the duplication signal is weak (1.5x, n.s.).
