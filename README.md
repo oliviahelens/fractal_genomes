@@ -26,8 +26,8 @@ or repeatedly subdivided leaves, across independent origins.
 | - | `data/phenotypes/rescore/` | blind structured rescoring (leaf form; typical and maximum division order) with `RUBRIC.md`; `data/phenotypes/leaf_form_consensus.tsv`, `data/phenotypes/traits.tsv` (trait definitions) |
 | 16 | `scripts/16_branch_tests.py <trait> [n_null] [K]` | `results/branch_tests/<trait>/`: Mk ancestral reconstruction, rate tests on all trait-state branches and on origin branches, nulls matched to the real trait, leave-one-origin-out prediction |
 | 17 | `scripts/17_regulators.py collect\|subclades\|verify\|analyze` | all copies of 28 leaf/branching regulator families in all species (reciprocal-best-hit verified), 35 subclades (`data/regulators/anchors.tsv`), copy numbers, subclade gene trees |
-| 19 | `scripts/19_duplication_trees.py <trait> [subclade ...]` | `results/duplications/`: gene trees of all copies (genomes), minimum-duplication rooting, duplications placed on the species tree, enrichment in trait lineages vs matched nulls |
 | 18 | `scripts/18_regulator_checks.py [n_perm]` | `results/regulators/checks*`: copy-number tests relative to background duplication, in genomes / transcriptomes / without leading families / within orders |
+| 19 | `scripts/19_duplication_trees.py <trait> [subclade ...]` | `results/duplications/`: gene trees of all copies (genomes), minimum-duplication rooting, duplications placed on the species tree, enrichment in trait lineages vs matched nulls |
 
 Run: `pip install -r requirements.txt && scripts/01_fetch_plaza.sh && python3 scripts/02_build_family_matrix.py && python3 scripts/03_species_tree.py && python3 scripts/04_associate_and_predict.py 50 20`
 
