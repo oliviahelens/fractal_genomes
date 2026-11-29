@@ -1,0 +1,297 @@
+support	n_species_with_both	lca_size	lca_species	lca_families	state_obs
+0.848	5	1056	AALA,AAXJ,ABEH,ABSS,ACFP,AEPI...	Acanthaceae,Acoraceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alismataceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Amaryllidaceae,Amborellaceae,Anacardiaceae,Ancistrocladaceae,Ann	0.0
+0.719	40	1056	AALA,AAXJ,ABEH,ABSS,ACFP,AEPI...	Acanthaceae,Acoraceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alismataceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Amaryllidaceae,Amborellaceae,Anacardiaceae,Ancistrocladaceae,Ann	0.0
+0.758	7	1056	AALA,AAXJ,ABEH,ABSS,ACFP,AEPI...	Acanthaceae,Acoraceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alismataceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Amaryllidaceae,Amborellaceae,Anacardiaceae,Ancistrocladaceae,Ann	0.0
+0.73	8	977	AALA,AAXJ,ABEH,ABSS,ACFP,AEPI...	Acanthaceae,Acoraceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alismataceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Amaryllidaceae,Amborellaceae,Anacardiaceae,Ancistrocladaceae,Ann	0.0
+0.874	1	11	EPRK,IORZ,NGCA002174775,NGCA023529015,NGCA023529315,NGCA023531105...	Papaveraceae	1.0
+0.0	1	11	EPRK,IORZ,NGCA002174775,NGCA023529015,NGCA023529315,NGCA023531105...	Papaveraceae	1.0
+1.0	1	1	NGCF041429995	Papaveraceae	1.0
+0.394	1	26	ABSS,BCGB,CSSK,DHPO,FALI,KRJP...	Annonaceae,Aristolochiaceae,Asaraceae,Calycanthaceae,Canellaceae,Eupomatiaceae,Gomortegaceae,Lauraceae,Magnoliaceae,Monimiaceae,Myristicaceae,Piperaceae,Saururaceae,Winteraceae	0.0
+0.75	1	977	AALA,AAXJ,ABEH,ABSS,ACFP,AEPI...	Acanthaceae,Acoraceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alismataceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Amaryllidaceae,Amborellaceae,Anacardiaceae,Ancistrocladaceae,Ann	0.0
+0.0	2	750	AALA,AAXJ,ABEH,ACFP,AEPI,AFQQ...	Acanthaceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Anacardiaceae,Ancistrocladaceae,Aphanopetalaceae,Apiaceae,Apocynaceae,Aquifoliaceae,Ara	0.0
+1.0	1	1	cde	Ceratophyllaceae	1.0
+1.0	1	1	NGCA030737845	Acoraceae	0.0
+0.854	1	965	AALA,AAXJ,ABEH,ABSS,ACFP,AEPI...	Acanthaceae,Acoraceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alismataceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Amaryllidaceae,Anacardiaceae,Ancistrocladaceae,Annonaceae,Aphano	0.0
+1.0	1	1	NGCF029961685	Aristolochiaceae	0.0
+1.0	1	1	NGCF029961685	Aristolochiaceae	0.0
+1.0	1	1	NGCA002738505	Ranunculaceae	
+1.0	1	1	NGCF013358625	Proteaceae	0.0
+0.465	1	780	AALA,AAXJ,ABEH,ACFP,AEPI,AFQQ...	Acanthaceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Anacardiaceae,Ancistrocladaceae,Aphanopetalaceae,Apiaceae,Apocynaceae,Aquifoliaceae,Ara	0.0
+1.0	1	1	NGCA037126225	Dilleniaceae	0.0
+0.343	6	780	AALA,AAXJ,ABEH,ACFP,AEPI,AFQQ...	Acanthaceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Anacardiaceae,Ancistrocladaceae,Aphanopetalaceae,Apiaceae,Apocynaceae,Aquifoliaceae,Ara	0.0
+0.695	5	780	AALA,AAXJ,ABEH,ACFP,AEPI,AFQQ...	Acanthaceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Anacardiaceae,Ancistrocladaceae,Aphanopetalaceae,Apiaceae,Apocynaceae,Aquifoliaceae,Ara	0.0
+0.84	2	780	AALA,AAXJ,ABEH,ACFP,AEPI,AFQQ...	Acanthaceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Anacardiaceae,Ancistrocladaceae,Aphanopetalaceae,Apiaceae,Apocynaceae,Aquifoliaceae,Ara	0.0
+0.77	2	780	AALA,AAXJ,ABEH,ACFP,AEPI,AFQQ...	Acanthaceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Anacardiaceae,Ancistrocladaceae,Aphanopetalaceae,Apiaceae,Apocynaceae,Aquifoliaceae,Ara	0.0
+0.899	1	7	EPRK,IORZ,NGCA023529015,NGCA023529315,NGCA023531105,NGCA023531295...	Papaveraceae	1.0
+1.0	1	1	NGCA023531295	Papaveraceae	1.0
+0.694	3	8	EPRK,IORZ,NGCA023529015,NGCA023529315,NGCA023531105,NGCA023531295...	Papaveraceae	1.0
+0.895	3	8	EPRK,IORZ,NGCA023529015,NGCA023529315,NGCA023531105,NGCA023531295...	Papaveraceae	1.0
+0.75	1	7	EPRK,IORZ,NGCA023529015,NGCA023529315,NGCA023531105,NGCA023531295...	Papaveraceae	1.0
+0.763	1	7	EPRK,IORZ,NGCA023529015,NGCA023529315,NGCA023531105,NGCA023531295...	Papaveraceae	1.0
+0.78	1	7	EPRK,IORZ,NGCA023529015,NGCA023529315,NGCA023531105,NGCA023531295...	Papaveraceae	1.0
+1.0	1	1	NGCA023531295	Papaveraceae	1.0
+1.0	1	1	NGCA023531295	Papaveraceae	1.0
+0.988	1	7	EPRK,IORZ,NGCA023529015,NGCA023529315,NGCA023531105,NGCA023531295...	Papaveraceae	1.0
+0.665	1	7	EPRK,IORZ,NGCA023529015,NGCA023529315,NGCA023531105,NGCA023531295...	Papaveraceae	1.0
+1.0	1	1	NGCA023531105	Papaveraceae	0.0
+0.109	1	7	EPRK,IORZ,NGCA023529015,NGCA023529315,NGCA023531105,NGCA023531295...	Papaveraceae	1.0
+1.0	1	1	NGCA023531435	Papaveraceae	1.0
+1.0	1	1	NGCA023531295	Papaveraceae	1.0
+0.137	1	7	EPRK,IORZ,NGCA023529015,NGCA023529315,NGCA023531105,NGCA023531295...	Papaveraceae	1.0
+1.0	1	1	NGCA023531295	Papaveraceae	1.0
+1.0	1	1	NGCA023529315	Papaveraceae	1.0
+1.0	1	1	NGCA023531295	Papaveraceae	1.0
+1.0	1	1	NGCA023529015	Papaveraceae	1.0
+0.744	5	8	EPRK,IORZ,NGCA023529015,NGCA023529315,NGCA023531105,NGCA023531295...	Papaveraceae	1.0
+0.774	4	8	EPRK,IORZ,NGCA023529015,NGCA023529315,NGCA023531105,NGCA023531295...	Papaveraceae	1.0
+0.756	1	8	EPRK,IORZ,NGCA023529015,NGCA023529315,NGCA023531105,NGCA023531295...	Papaveraceae	1.0
+0.054	3	8	EPRK,IORZ,NGCA023529015,NGCA023529315,NGCA023531105,NGCA023531295...	Papaveraceae	1.0
+0.839	1	8	EPRK,IORZ,NGCA023529015,NGCA023529315,NGCA023531105,NGCA023531295...	Papaveraceae	1.0
+1.0	1	1	pso	Papaveraceae	0.0
+0.0	1	7	EPRK,IORZ,NGCA023529015,NGCA023529315,NGCA023531105,NGCA023531295...	Papaveraceae	1.0
+0.519	1	8	EPRK,IORZ,NGCA023529015,NGCA023529315,NGCA023531105,NGCA023531295...	Papaveraceae	1.0
+1.0	1	1	NGCA023531295	Papaveraceae	1.0
+1.0	1	1	NGCA023531295	Papaveraceae	1.0
+1.0	1	1	NGCA023531295	Papaveraceae	1.0
+1.0	1	1	NGCA023529015	Papaveraceae	1.0
+1.0	1	1	NGCA023653495	Melastomataceae	0.0
+1.0	1	1	NGCA023653495	Melastomataceae	0.0
+0.886	1	54	ATYL,AYIY,BAHE,DMLT,EAAA,EJCM...	Acanthaceae,Bignoniaceae,Lamiaceae,Orobanchaceae,Paulowniaceae,Pedaliaceae,Phrymaceae,Verbenaceae	0.0
+0.612	1	54	ATYL,AYIY,BAHE,DMLT,EAAA,EJCM...	Acanthaceae,Bignoniaceae,Lamiaceae,Orobanchaceae,Paulowniaceae,Pedaliaceae,Phrymaceae,Verbenaceae	0.0
+0.858	1	1	NGCA023653495	Melastomataceae	0.0
+1.0	1	1	NGCA023653495	Melastomataceae	0.0
+1.0	1	1	NGCA023653495	Melastomataceae	0.0
+1.0	1	8	AYMT,FGDU,NEBM,NGCA024733475,NGCA046226855,NGCF020921035...	Myrtaceae	0.0
+1.0	1	1	NGCA965231395	Linaceae	0.0
+0.813	2	3	NGCA008638375,VUSY,din	Nyssaceae	0.0
+0.0	3	1056	AALA,AAXJ,ABEH,ABSS,ACFP,AEPI...	Acanthaceae,Acoraceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alismataceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Amaryllidaceae,Amborellaceae,Anacardiaceae,Ancistrocladaceae,Ann	0.0
+0.78	1	2	NGCF982292455,ach	Actinidiaceae	0.0
+0.0	3	11	AVJK,NGCA009746105,NGCA018127125,NGCA020921065,NGCA025413875,NGCA965153025...	Ericaceae	0.0
+0.619	2	7	NGCA009746105,NGCA018127125,NGCA025413875,NGCF030253575,PPPZ,WXVX...	Ericaceae	0.0
+0.85	1	7	NGCA009746105,NGCA018127125,NGCA025413875,NGCF030253575,PPPZ,WXVX...	Ericaceae	0.0
+1.0	1	1	NGCA018127125	Ericaceae	0.0
+1.0	1	1	NGCA018127125	Ericaceae	0.0
+0.877	2	2	NGCF982292455,ach	Actinidiaceae	0.0
+1.0	1	9	ALUC,IZNU,NGCA059738795,NGCA059738825,NGCF001879475,NGCF003576645...	Convolvulaceae	0.0
+1.0	1	1	NGCF907164915	Balsaminaceae	0.0
+0.626	6	1056	AALA,AAXJ,ABEH,ABSS,ACFP,AEPI...	Acanthaceae,Acoraceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alismataceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Amaryllidaceae,Amborellaceae,Anacardiaceae,Ancistrocladaceae,Ann	0.0
+0.0	2	3	NGCA982319215,NGCA982374465,NGCA982374595	Primulaceae	0.0
+0.52	1	780	AALA,AAXJ,ABEH,ACFP,AEPI,AFQQ...	Acanthaceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Anacardiaceae,Ancistrocladaceae,Aphanopetalaceae,Apiaceae,Apocynaceae,Aquifoliaceae,Ara	0.0
+0.0	1	2	NGCF948465745,cqu	Amaranthaceae	0.0
+0.0	2	2	NGCF948465745,cqu	Amaranthaceae	0.0
+1.0	1	1	NGCA033239525	Nepenthaceae	0.0
+0.714	1	1056	AALA,AAXJ,ABEH,ABSS,ACFP,AEPI...	Acanthaceae,Acoraceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alismataceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Amaryllidaceae,Amborellaceae,Anacardiaceae,Ancistrocladaceae,Ann	0.0
+0.283	2	16	AWQB,DZQM,IIOL,JBND,MFTM,NGCA056508025...	Pinaceae	
+0.0	2	3	NGCA982319215,NGCA982374465,NGCA982374595	Primulaceae	0.0
+1.0	1	1	NGCA982374465	Primulaceae	0.0
+0.669	3	734	AAXJ,ABEH,ACFP,AEPI,AFQQ,AIOU...	Acanthaceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Anacardiaceae,Ancistrocladaceae,Aphanopetalaceae,Apiaceae,Apocynaceae,Aquifoliaceae,Ara	0.0
+0.396	21	49	AFQQ,AQZD,BIDT,BMSE,CFRN,DDRL...	Asteraceae	0.0
+0.829	1	49	AFQQ,AQZD,BIDT,BMSE,CFRN,DDRL...	Asteraceae	0.0
+0.597	1	49	AFQQ,AQZD,BIDT,BMSE,CFRN,DDRL...	Asteraceae	0.0
+1.0	1	1	NGCF021521415	Asteraceae	0.0
+1.0	1	1	NGCF021521415	Asteraceae	0.0
+1.0	1	1	NGCA980990915	Asteraceae	0.0
+1.0	1	48	AFQQ,AQZD,BIDT,BMSE,CFRN,DDRL...	Asteraceae	0.0
+1.0	1	1	NGCA023525975	Asteraceae	0.0
+1.0	1	4	GUMF,NGCA026074375,NGCA059696495,OAGK	Asteraceae	1.0
+1.0	1	1	NGCA026074375	Asteraceae	1.0
+1.0	1	3	NGCA047456115,NGCA052426805,han	Asteraceae	0.0
+1.0	1	4	NGCF051521515,NGCF052625555,NGCF052849685,lsa	Asteraceae	0.0
+1.0	1	1	NGCA026074375	Asteraceae	1.0
+0.0	1	49	AFQQ,AQZD,BIDT,BMSE,CFRN,DDRL...	Asteraceae	0.0
+0.85	1	49	AFQQ,AQZD,BIDT,BMSE,CFRN,DDRL...	Asteraceae	0.0
+0.0	2	49	AFQQ,AQZD,BIDT,BMSE,CFRN,DDRL...	Asteraceae	0.0
+0.0	2	49	AFQQ,AQZD,BIDT,BMSE,CFRN,DDRL...	Asteraceae	0.0
+0.886	2	49	AFQQ,AQZD,BIDT,BMSE,CFRN,DDRL...	Asteraceae	0.0
+0.736	1	20	AQZD,BIDT,HXCD,JEPE,JYMN,LYPZ...	Asteraceae	0.0
+1.0	1	3	NGCA047456115,NGCA052426805,han	Asteraceae	0.0
+0.0	1	49	AFQQ,AQZD,BIDT,BMSE,CFRN,DDRL...	Asteraceae	0.0
+1.0	1	1	NGCA052426805	Asteraceae	0.0
+1.0	1	1	NGCF021521415	Asteraceae	0.0
+1.0	1	1	NGCF021521415	Asteraceae	0.0
+0.0	1	49	AFQQ,AQZD,BIDT,BMSE,CFRN,DDRL...	Asteraceae	0.0
+1.0	1	1	NGCF021521415	Asteraceae	0.0
+1.0	1	1	NGCA030867185	Asteraceae	1.0
+1.0	1	1	NGCF046630445	Asteraceae	0.0
+0.763	1	734	AAXJ,ABEH,ACFP,AEPI,AFQQ,AIOU...	Acanthaceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Anacardiaceae,Ancistrocladaceae,Aphanopetalaceae,Apiaceae,Apocynaceae,Aquifoliaceae,Ara	0.0
+0.871	4	6	NGCA001598015,NGCF012295235,NGCF022965805,NGCF025594145,NGCF033568475,RWKR	Gesneriaceae	0.0
+0.765	2	6	NGCA001598015,NGCF012295235,NGCF022965805,NGCF025594145,NGCF033568475,RWKR	Gesneriaceae	0.0
+1.0	1	3	NGCF012295235,NGCF022965805,NGCF025594145	Gesneriaceae	0.0
+0.0	1	3	NGCF012295235,NGCF022965805,NGCF025594145	Gesneriaceae	0.0
+0.897	1	3	NGCF012295235,NGCF022965805,NGCF025594145	Gesneriaceae	0.0
+1.0	2	2	NGCF012295235,NGCF022965805	Gesneriaceae	0.0
+1.0	1	1	NGCF025594145	Gesneriaceae	0.0
+0.697	2	76	ATYL,AYIY,BAHE,DMLT,DTNC,EAAA...	Acanthaceae,Bignoniaceae,Byblidaceae,Gesneriaceae,Lamiaceae,Lentibulariaceae,Orobanchaceae,Paulowniaceae,Pedaliaceae,Phrymaceae,Plantaginaceae,Scrophulariaceae,Verbenaceae	0.0
+0.739	7	76	ATYL,AYIY,BAHE,DMLT,DTNC,EAAA...	Acanthaceae,Bignoniaceae,Byblidaceae,Gesneriaceae,Lamiaceae,Lentibulariaceae,Orobanchaceae,Paulowniaceae,Pedaliaceae,Phrymaceae,Plantaginaceae,Scrophulariaceae,Verbenaceae	0.0
+0.911	1	76	ATYL,AYIY,BAHE,DMLT,DTNC,EAAA...	Acanthaceae,Bignoniaceae,Byblidaceae,Gesneriaceae,Lamiaceae,Lentibulariaceae,Orobanchaceae,Paulowniaceae,Pedaliaceae,Phrymaceae,Plantaginaceae,Scrophulariaceae,Verbenaceae	0.0
+0.0	11	76	ATYL,AYIY,BAHE,DMLT,DTNC,EAAA...	Acanthaceae,Bignoniaceae,Byblidaceae,Gesneriaceae,Lamiaceae,Lentibulariaceae,Orobanchaceae,Paulowniaceae,Pedaliaceae,Phrymaceae,Plantaginaceae,Scrophulariaceae,Verbenaceae	0.0
+1.0	1	1	NGCF009805555	Acanthaceae	0.0
+0.0	1	41	ATYL,BAHE,DMLT,EAAA,EJCM,FDMM...	Bignoniaceae,Lamiaceae,Orobanchaceae,Paulowniaceae,Phrymaceae,Verbenaceae	0.0
+0.789	2	15	BAHE,FDMM,FUMQ,FYUH,IYDF,NGCA978856865...	Lamiaceae	0.0
+1.0	1	1	NGCA978856865	Lamiaceae	0.0
+1.0	1	4	FDMM,NGCF004379255,NGCF028751815,NGCF029641045	Lamiaceae	0.0
+0.0	2	5	FDMM,NGCF004379255,NGCF028751815,NGCF029641045,sbo	Lamiaceae	0.0
+0.0	1	4	FDMM,NGCF004379255,NGCF028751815,NGCF029641045	Lamiaceae	0.0
+1.0	1	1	NGCF029641045	Lamiaceae	0.0
+1.0	1	5	FDMM,NGCF004379255,NGCF028751815,NGCF029641045,sbo	Lamiaceae	0.0
+1.0	1	1	NGCF004379255	Lamiaceae	0.0
+1.0	1	1	NGCA016081115	Orobanchaceae	0.0
+1.0	1	3	NGCA051175655,NGCA051175675,egut	Phrymaceae	0.0
+0.691	3	76	ATYL,AYIY,BAHE,DMLT,DTNC,EAAA...	Acanthaceae,Bignoniaceae,Byblidaceae,Gesneriaceae,Lamiaceae,Lentibulariaceae,Orobanchaceae,Paulowniaceae,Pedaliaceae,Phrymaceae,Plantaginaceae,Scrophulariaceae,Verbenaceae	0.0
+0.0	1	54	ATYL,AYIY,BAHE,DMLT,EAAA,EJCM...	Acanthaceae,Bignoniaceae,Lamiaceae,Orobanchaceae,Paulowniaceae,Pedaliaceae,Phrymaceae,Verbenaceae	0.0
+0.0	1	54	ATYL,AYIY,BAHE,DMLT,EAAA,EJCM...	Acanthaceae,Bignoniaceae,Lamiaceae,Orobanchaceae,Paulowniaceae,Pedaliaceae,Phrymaceae,Verbenaceae	0.0
+0.903	1	1	NGCA014905375	Orobanchaceae	1.0
+1.0	1	1	NGCA014905375	Orobanchaceae	1.0
+0.0	1	54	ATYL,AYIY,BAHE,DMLT,EAAA,EJCM...	Acanthaceae,Bignoniaceae,Lamiaceae,Orobanchaceae,Paulowniaceae,Pedaliaceae,Phrymaceae,Verbenaceae	0.0
+0.571	1	54	ATYL,AYIY,BAHE,DMLT,EAAA,EJCM...	Acanthaceae,Bignoniaceae,Lamiaceae,Orobanchaceae,Paulowniaceae,Pedaliaceae,Phrymaceae,Verbenaceae	0.0
+1.0	1	1	NGCA016081115	Orobanchaceae	0.0
+0.839	1	54	ATYL,AYIY,BAHE,DMLT,EAAA,EJCM...	Acanthaceae,Bignoniaceae,Lamiaceae,Orobanchaceae,Paulowniaceae,Pedaliaceae,Phrymaceae,Verbenaceae	0.0
+1.0	1	1	NGCF009805555	Acanthaceae	0.0
+0.0	2	15	BAHE,FDMM,FUMQ,FYUH,IYDF,NGCA978856865...	Lamiaceae	0.0
+1.0	1	1	NGCA978856865	Lamiaceae	0.0
+1.0	1	15	BAHE,FDMM,FUMQ,FYUH,IYDF,NGCA978856865...	Lamiaceae	0.0
+1.0	1	3	NGCA051175655,NGCA051175675,egut	Phrymaceae	0.0
+0.0	1	7	NGCA034509725,NGCA034509735,NGCA040285695,NGCA040285715,NGCA040286105,NGCA040286145...	Pedaliaceae	0.0
+1.0	1	7	NGCA034509725,NGCA034509735,NGCA040285695,NGCA040285715,NGCA040286105,NGCA040286145...	Pedaliaceae	0.0
+0.778	1	5	KTAR,MZLD,NGCA043235775,NGCA043237855,oeu	Oleaceae	0.0
+1.0	1	1	NGCA043237855	Oleaceae	0.0
+0.676	1	29	AIOU,BOLZ,DLAI,JNVS,LQJY,NGCA018107945...	Solanaceae,nan	0.0
+0.948	1	2	NGCF000390325,nta	Solanaceae	0.0
+0.0	1	25	AIOU,BOLZ,DLAI,JNVS,LQJY,NGCA018107945...	Solanaceae,nan	0.0
+0.699	3	25	AIOU,BOLZ,DLAI,JNVS,LQJY,NGCA018107945...	Solanaceae,nan	0.0
+1.0	1	1	NGCA965601375	Solanaceae	0.0
+1.0	1	18	DLAI,LQJY,NGCA035578085,NGCA037074985,NGCA045791845,NGCA053540505...	Solanaceae,nan	0.0
+0.0	1	9	ALUC,IZNU,NGCA059738795,NGCA059738825,NGCF001879475,NGCF003576645...	Convolvulaceae	0.0
+0.0	1	9	ALUC,IZNU,NGCA059738795,NGCA059738825,NGCF001879475,NGCF003576645...	Convolvulaceae	0.0
+1.0	1	1	NGCA059738795	Convolvulaceae	0.0
+1.0	1	9	ALUC,IZNU,NGCA059738795,NGCA059738825,NGCF001879475,NGCF003576645...	Convolvulaceae	0.0
+0.0	1	164	ABEH,AIOU,ALUC,ASMV,ATYL,AYIY...	Acanthaceae,Apocynaceae,Aquifoliaceae,Bignoniaceae,Boraginaceae,Byblidaceae,Convolvulaceae,Ehretiaceae,Eucommiaceae,Garryaceae,Gelsemiaceae,Gentianaceae,Gesneriaceae,Heliotropiaceae,Helwingiaceae,Lami	0.0
+0.247	1	164	ABEH,AIOU,ALUC,ASMV,ATYL,AYIY...	Acanthaceae,Apocynaceae,Aquifoliaceae,Bignoniaceae,Boraginaceae,Byblidaceae,Convolvulaceae,Ehretiaceae,Eucommiaceae,Garryaceae,Gelsemiaceae,Gentianaceae,Gesneriaceae,Heliotropiaceae,Helwingiaceae,Lami	0.0
+1.0	1	2	NGCF004353265,vvi	Vitaceae	0.0
+1.0	1	1	NGCA062016112	Campanulaceae	0.0
+1.0	1	2	NGCA054790715,lonja	Caprifoliaceae	0.0
+1.0	1	2	NGCA033065855,NGCA033070095	Escalloniaceae	0.0
+1.0	1	1	twi	Celastraceae	0.0
+0.761	4	734	AAXJ,ABEH,ACFP,AEPI,AFQQ,AIOU...	Acanthaceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Anacardiaceae,Ancistrocladaceae,Aphanopetalaceae,Apiaceae,Apocynaceae,Aquifoliaceae,Ara	0.0
+0.781	1	169	AEPI,ATFX,AWJM,AXPJ,BCAA,BHYC...	Akaniaceae,Anacardiaceae,Bataceae,Bixaceae,Brassicaceae,Burseraceae,Calophyllaceae,Caricaceae,Celastraceae,Cephalotaceae,Chrysobalanaceae,Cleomaceae,Clusiaceae,Cunoniaceae,Dipterocarpaceae,Elaeocarpac	0.0
+0.758	1	109	ATFX,AWJM,BCAA,CRNC,CSUV,CZPV...	Akaniaceae,Anacardiaceae,Bataceae,Bixaceae,Brassicaceae,Burseraceae,Caricaceae,Cephalotaceae,Cleomaceae,Cunoniaceae,Dipterocarpaceae,Elaeocarpaceae,Gyrostemonaceae,Kirkiaceae,Limnanthaceae,Malvaceae,M	0.0
+0.741	1	1	NGCF006381635	Malvaceae	0.0
+1.0	1	1	NGCF006381635	Malvaceae	0.0
+1.0	1	1	NGCF006381635	Malvaceae	0.0
+1.0	1	1	NGCF019578655	Euphorbiaceae	1.0
+0.822	5	370	ACFP,AEPI,AJJE,ARYD,ATFX,AWJM...	Akaniaceae,Altingiaceae,Anacardiaceae,Aphanopetalaceae,Bataceae,Betulaceae,Bixaceae,Brassicaceae,Burseraceae,Calophyllaceae,Cannabaceae,Caricaceae,Celastraceae,Cephalotaceae,Cercidiphyllaceae,Chrysoba	0.0
+1.0	1	2	NGCF916048215,mdo	Rosaceae	0.0
+1.0	1	1	NGCF041283825	Rosaceae	0.0
+1.0	1	1	NGCF019419815	Rosaceae	0.0
+1.0	1	2	NGCA008932095,NGCF041283825	Rosaceae	0.0
+1.0	1	1	NGCF019419815	Rosaceae	0.0
+0.222	1	309	ACFP,AEPI,ATFX,AWJM,AXAF,AXPJ...	Akaniaceae,Anacardiaceae,Bataceae,Betulaceae,Bixaceae,Brassicaceae,Burseraceae,Calophyllaceae,Cannabaceae,Caricaceae,Celastraceae,Cephalotaceae,Chrysobalanaceae,Cleomaceae,Clusiaceae,Coriariaceae,Cucu	0.0
+1.0	1	1	NGCF963169125	Cannabaceae	1.0
+1.0	1	1	NGCF031755915	Rhamnaceae	0.0
+0.748	2	4	NGCF030052815,NGCF041381405,XNLP,mes	Euphorbiaceae	1.0
+1.0	1	1	NGCF030052815	Euphorbiaceae	
+1.0	1	1	NGCA054136125	Rosaceae	
+1.0	1	8	NCVK,NGCA041154625,NGCA050084535,NGCA964267205,NGCF029339155,NGCF902201215...	Rosaceae	0.0
+0.0	12	734	AAXJ,ABEH,ACFP,AEPI,AFQQ,AIOU...	Acanthaceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Anacardiaceae,Ancistrocladaceae,Aphanopetalaceae,Apiaceae,Apocynaceae,Aquifoliaceae,Ara	0.0
+0.536	1	22	ARYD,AXNH,CJGZ,DZLN,EQYT,GVCB...	Lythraceae,Onagraceae	0.0
+0.899	1	1	NGCA035582545	Lythraceae	0.0
+1.0	1	1	NGCA035582545	Lythraceae	0.0
+1.0	1	1	NGCA981131285	Onagraceae	0.0
+0.778	1	734	AAXJ,ABEH,ACFP,AEPI,AFQQ,AIOU...	Acanthaceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Anacardiaceae,Ancistrocladaceae,Aphanopetalaceae,Apiaceae,Apocynaceae,Aquifoliaceae,Ara	0.0
+1.0	1	1	NGCA025200525	Theaceae	0.0
+1.0	1	3	NGCA025200525,NGCA051225905,camsi	Theaceae	0.0
+1.0	1	1	NGCA946122785	Linaceae	0.0
+1.0	1	1	NGCA029030765	Salicaceae	0.0
+1.0	3	6	NGCA018804465,NGCA051991645,NGCF000495115,NGCF005239225,NGCF951802175,ptr	Salicaceae	0.0
+0.842	23	36	CSUV,HABV,IPWB,LAPO,NGCA003260655,NGCA012274485...	Brassicaceae	0.0
+0.918	1	36	CSUV,HABV,IPWB,LAPO,NGCA003260655,NGCA012274485...	Brassicaceae	0.0
+0.0	1	36	CSUV,HABV,IPWB,LAPO,NGCA003260655,NGCA012274485...	Brassicaceae	0.0
+1.0	1	32	CSUV,IPWB,LAPO,NGCA003260655,NGCA012274485,NGCA019202805...	Brassicaceae	0.0
+1.0	1	1	NGCA062020486	Brassicaceae	1.0
+0.0	5	10	IPWB,NGCA003260655,NGCA012274485,NGCA062043729,NGCA932364175,NGCF000801105...	Brassicaceae	1.0
+0.0	1	7	NGCA003260655,NGCA012274485,NGCA932364175,NGCF000801105,bna,bol...	Brassicaceae	1.0
+0.0	3	10	IPWB,NGCA003260655,NGCA012274485,NGCA062043729,NGCA932364175,NGCF000801105...	Brassicaceae	1.0
+0.764	6	10	IPWB,NGCA003260655,NGCA012274485,NGCA062043729,NGCA932364175,NGCF000801105...	Brassicaceae	1.0
+0.865	1	10	IPWB,NGCA003260655,NGCA012274485,NGCA062043729,NGCA932364175,NGCF000801105...	Brassicaceae	1.0
+0.75	1	10	IPWB,NGCA003260655,NGCA012274485,NGCA062043729,NGCA932364175,NGCF000801105...	Brassicaceae	1.0
+0.804	1	10	IPWB,NGCA003260655,NGCA012274485,NGCA062043729,NGCA932364175,NGCF000801105...	Brassicaceae	1.0
+1.0	1	10	IPWB,NGCA003260655,NGCA012274485,NGCA062043729,NGCA932364175,NGCF000801105...	Brassicaceae	1.0
+0.737	3	11	IPWB,NGCA003260655,NGCA012274485,NGCA062043729,NGCA932364175,NGCF000801105...	Brassicaceae	1.0
+0.0	1	5	NGCA003260655,NGCF000801105,bna,bol,bra	Brassicaceae	1.0
+0.839	1	35	CSUV,HABV,IPWB,LAPO,NGCA003260655,NGCA012274485...	Brassicaceae	0.0
+0.0	2	35	CSUV,HABV,IPWB,LAPO,NGCA003260655,NGCA012274485...	Brassicaceae	0.0
+0.768	1	8	NGCA019202805,NGCA062020486,NGCA905216605,NGCA964263825,NGCF030686135,aly...	Brassicaceae	0.0
+1.0	1	1	NGCA062020486	Brassicaceae	1.0
+1.0	1	1	NGCF030686135	Brassicaceae	0.0
+1.0	1	1	NGCA062020486	Brassicaceae	1.0
+0.778	3	35	CSUV,HABV,IPWB,LAPO,NGCA003260655,NGCA012274485...	Brassicaceae	0.0
+1.0	1	1	NGCA062020486	Brassicaceae	1.0
+0.856	2	7	NGCA019202805,NGCA905216605,NGCA964263825,NGCF030686135,aly,ath...	Brassicaceae	0.0
+0.0	1	16	NGCA005393395,NGCA007990325,NGCA013467465,NGCA013467485,NGCA013467495,NGCA013487665...	Malvaceae	0.0
+1.0	1	16	NGCA005393395,NGCA007990325,NGCA013467465,NGCA013467485,NGCA013467495,NGCA013487665...	Malvaceae	0.0
+0.769	1	5	NGCA026225825,NGCA026229545,NGCF008641045,NGCF011075055,YUOM	Anacardiaceae	0.0
+0.836	9	734	AAXJ,ABEH,ACFP,AEPI,AFQQ,AIOU...	Acanthaceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Anacardiaceae,Ancistrocladaceae,Aphanopetalaceae,Apiaceae,Apocynaceae,Aquifoliaceae,Ara	0.0
+0.0	1	27	NGCA005393395,NGCA007990325,NGCA013467465,NGCA013467485,NGCA013467495,NGCA013487665...	Malvaceae	0.0
+0.0	3	27	NGCA005393395,NGCA007990325,NGCA013467465,NGCA013467485,NGCA013467495,NGCA013487665...	Malvaceae	0.0
+0.0	1	27	NGCA005393395,NGCA007990325,NGCA013467465,NGCA013467485,NGCA013467495,NGCA013487665...	Malvaceae	0.0
+0.0	2	21	NGCA005393395,NGCA007990325,NGCA013467465,NGCA013467485,NGCA013467495,NGCA013487665...	Malvaceae	0.0
+0.441	1	21	NGCA005393395,NGCA007990325,NGCA013467465,NGCA013467485,NGCA013467495,NGCA013487665...	Malvaceae	0.0
+0.764	1	21	NGCA005393395,NGCA007990325,NGCA013467465,NGCA013467485,NGCA013467495,NGCA013487665...	Malvaceae	0.0
+0.0	3	4	NGCA030270665,NGCA038485145,NGCA047302245,NGCF006381635	Malvaceae	1.0
+1.0	1	2	NGCA038485145,NGCA047302245	Malvaceae	1.0
+0.977	1	2	NGCA038485145,NGCA047302245	Malvaceae	1.0
+1.0	1	1	NGCA051046955	Malvaceae	0.0
+0.554	24	734	AAXJ,ABEH,ACFP,AEPI,AFQQ,AIOU...	Acanthaceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Anacardiaceae,Ancistrocladaceae,Aphanopetalaceae,Apiaceae,Apocynaceae,Aquifoliaceae,Ara	0.0
+0.852	1	59	CMFF,GEHT,HJMP,JETM,NGCA003490085,NGCA004329165...	Fabaceae,Quillajaceae	0.0
+1.0	1	1	NGCA022379115	Fabaceae	0.0
+1.0	2	2	NGCF004193775,gma	Fabaceae	
+1.0	2	4	NGCF000741045,NGCF016808095,NGCF029865625,vmu	Fabaceae	
+1.0	1	1	NGCA036250425	Fabaceae	
+1.0	1	4	NGCF000817695,NGCF014773155,NGCF059453495,arhy	Fabaceae	
+1.0	1	1	NGCF000817695	Fabaceae	
+0.675	9	734	AAXJ,ABEH,ACFP,AEPI,AFQQ,AIOU...	Acanthaceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Anacardiaceae,Ancistrocladaceae,Aphanopetalaceae,Apiaceae,Apocynaceae,Aquifoliaceae,Ara	0.0
+0.574	1	140	ACFP,AXAF,CMFF,CQMG,DHAW,DXQW...	Betulaceae,Cannabaceae,Coriariaceae,Cucurbitaceae,Elaeagnaceae,Fabaceae,Fagaceae,Juglandaceae,Moraceae,Myricaceae,Polygalaceae,Quillajaceae,Rhamnaceae,Rosaceae,Ulmaceae,Urticaceae	0.0
+0.269	1	2	NGCF963169125,cansat	Cannabaceae	1.0
+1.0	1	1	NGCF963169125	Cannabaceae	1.0
+0.704	2	15	NGCA004329165,NGCA037954025,NGCA043165305,NGCA963425845,NGCF000230855,NGCF000741045...	Fabaceae	
+0.0	3	5	NGCF000741045,NGCF016808095,NGCF029865625,NGCF037176805,vmu	Fabaceae	
+1.0	1	2	NGCF016808095,NGCF029865625	Fabaceae	
+1.0	1	1	NGCA026901365	Fabaceae	
+1.0	1	1	NGCA030408175	Fabaceae	
+0.802	3	4	NGCA048183575,NGCA963859935,NGCF029867415,psa	Fabaceae	
+0.875	3	4	NGCA048183575,NGCA963859935,NGCF029867415,psa	Fabaceae	
+0.844	2	4	NGCA048183575,NGCA963859935,NGCF029867415,psa	Fabaceae	
+0.891	1	4	NGCA048183575,NGCA963859935,NGCF029867415,psa	Fabaceae	
+1.0	1	1	NGCF029867415	Fabaceae	
+1.0	1	1	NGCA048183575	Fabaceae	
+1.0	1	1	NGCF029867415	Fabaceae	
+0.691	1	5	NGCA036250425,NGCF000817695,NGCF014773155,NGCF059453495,arhy	Fabaceae	
+1.0	1	4	NGCF000817695,NGCF014773155,NGCF059453495,arhy	Fabaceae	
+0.08	9	734	AAXJ,ABEH,ACFP,AEPI,AFQQ,AIOU...	Acanthaceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Anacardiaceae,Ancistrocladaceae,Aphanopetalaceae,Apiaceae,Apocynaceae,Aquifoliaceae,Ara	0.0
+0.74	1	10	NGCA018691285,NGCF002738345,NGCF002738365,NGCF013281855,NGCF027475165,NGCF057944985...	Cucurbitaceae	0.0
+0.0	4	10	NGCA018691285,NGCF002738345,NGCF002738365,NGCF013281855,NGCF027475165,NGCF057944985...	Cucurbitaceae	0.0
+1.0	1	4	NGCA018691285,NGCF002738345,NGCF002738365,NGCF057944985	Cucurbitaceae	0.0
+1.0	1	1	NGCF013281855	Cucurbitaceae	1.0
+0.593	1	734	AAXJ,ABEH,ACFP,AEPI,AFQQ,AIOU...	Acanthaceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Anacardiaceae,Ancistrocladaceae,Aphanopetalaceae,Apiaceae,Apocynaceae,Aquifoliaceae,Ara	0.0
+0.863	3	9	NGCA018691285,NGCF002738345,NGCF002738365,NGCF027475165,NGCF057944985,cla...	Cucurbitaceae	0.0
+0.755	4	9	NGCA018691285,NGCF002738345,NGCF002738365,NGCF027475165,NGCF057944985,cla...	Cucurbitaceae	0.0
+1.0	1	1	NGCF002738345	Cucurbitaceae	0.0
+1.0	1	4	NGCA018691285,NGCF002738345,NGCF002738365,NGCF057944985	Cucurbitaceae	0.0
+1.0	1	1	NGCF027475165	Cucurbitaceae	0.0
+1.0	1	1	sed	Cucurbitaceae	0.0
+1.0	1	1	NGCA030408175	Fabaceae	
+1.0	1	1	car	Fabaceae	
+0.883	1	5	HENI,NGCA035136125,NGCF002906115,NGCF932294415,qlo	Fagaceae	1.0
+1.0	1	1	NGCA035136125	Fagaceae	1.0
+0.0	1	4	DXQW,NGCF001411555,NGCF004785595,cil	Juglandaceae	
+0.913	2	4	DXQW,NGCF001411555,NGCF004785595,cil	Juglandaceae	
+1.0	1	1	NGCF004785595	Juglandaceae	
+1.0	1	1	NGCF001411555	Juglandaceae	
+0.767	1	16	NGCA005393395,NGCA007990325,NGCA013467465,NGCA013467485,NGCA013467495,NGCA013487665...	Malvaceae	0.0
+1.0	1	16	NGCA005393395,NGCA007990325,NGCA013467465,NGCA013467485,NGCA013467495,NGCA013487665...	Malvaceae	0.0
+1.0	1	1	NGCF958979055	Betulaceae	0.0
+0.0	1	734	AAXJ,ABEH,ACFP,AEPI,AFQQ,AIOU...	Acanthaceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Anacardiaceae,Ancistrocladaceae,Aphanopetalaceae,Apiaceae,Apocynaceae,Aquifoliaceae,Ara	0.0
+0.0	3	734	AAXJ,ABEH,ACFP,AEPI,AFQQ,AIOU...	Acanthaceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Anacardiaceae,Ancistrocladaceae,Aphanopetalaceae,Apiaceae,Apocynaceae,Aquifoliaceae,Ara	0.0
+0.794	1	734	AAXJ,ABEH,ACFP,AEPI,AFQQ,AIOU...	Acanthaceae,Actinidiaceae,Adoxaceae,Aextoxicaceae,Aizoaceae,Akaniaceae,Alseuosmiaceae,Altingiaceae,Amaranthaceae,Anacardiaceae,Ancistrocladaceae,Aphanopetalaceae,Apiaceae,Apocynaceae,Aquifoliaceae,Ara	0.0
+1.0	2	2	NGCA043235775,NGCA043237855	Oleaceae	0.0
+1.0	1	1	NGCA033239525	Nepenthaceae	0.0
