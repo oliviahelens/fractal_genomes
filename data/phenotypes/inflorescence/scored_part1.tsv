@@ -1,0 +1,211 @@
+sp	species	infl_type	branching_order	determinacy	confidence	note
+MTII	Acorus americanus	simple_indeterminate	1	indeterminate	high	spadix on leaf-like scape with leaf-like spathe
+NGCA030737845	Acorus calamus	simple_indeterminate	1	indeterminate	high	spadix on leaf-like scape with leaf-like spathe
+NGCA030737835	Acorus gramineus	simple_indeterminate	1	indeterminate	high	slender spadix on leaf-like scape with leaf-like spathe
+DWZT	Sagittaria latifolia	simple_indeterminate	1	indeterminate	medium	raceme of 2-15 whorls of 3 flowers, rarely paniculate at base
+MFIN	Pistia stratiotes	simple_indeterminate	1	indeterminate	medium	small spadix enclosed in spathe; 1 female flower below whorl of male flowers
+NGCA902729315	Spirodela intermedia	simple_indeterminate	1	indeterminate	low	flowering rare; highly reduced spadix-like group of 2 staminate and 1 pistillate flower in membranous spathe
+spo	Spirodela polyrhiza	simple_indeterminate	1	indeterminate	low	flowering rare; highly reduced spadix-like group of 2 staminate and 1 pistillate flower in membranous spathe
+NGCF029677425	Wolffia australiana	simple_indeterminate	1	indeterminate	low	flowering rare; reduced inflorescence of 1 staminate and 1 pistillate flower in frond cavity
+COCP	Triglochin maritima	simple_indeterminate	1	indeterminate	high	elongate spike-like ebracteate raceme on scape
+BYQM	Posidonia australis	compound	2	indeterminate	medium	2-4 or more bracteate 3-5-flowered spikes arranged racemosely on peduncle
+zosmarina	Zostera marina	simple_indeterminate	1	indeterminate	medium	flattened spadix enclosed in leaf-sheath spathe; generative shoot bears several spathes
+atr	Amborella trichopoda	cymose	2	determinate	medium	axillary few-flowered branched cymes
+TQKZ	Angelica archangelica	compound	2	indeterminate	high	large compound umbel of 20-40 rays
+NGCF009905375	Apium graveolens	compound	2	indeterminate	high	compound umbels, short-pedunculate, 4-12 rays
+WEQK	Centella asiatica	simple_indeterminate	1	indeterminate	high	axillary simple umbel of 2-4 subsessile flowers
+dca	Daucus carota	compound	2	indeterminate	high	compound umbel with many rays and pinnatifid bracts
+CWYJ	Heracleum lanatum	compound	2	indeterminate	high	large compound umbel of 15-30 rays
+NGCA030848705	Heracleum sosnowskyi	compound	2	indeterminate	high	very large compound umbel of many rays
+JBYE	Hedera helix	compound	2	indeterminate	medium	globose simple umbels arranged in terminal racemes or small panicles
+OINM	Hydrocotyle umbellata	simple_indeterminate	1	indeterminate	high	simple many-flowered umbel on long peduncle, occasionally proliferous
+EDBB	Polyscias fruticosa	compound	3	indeterminate	medium	large terminal panicle of umbellules, decompound
+MVSE	Griselinia littoralis	compound	2	indeterminate	medium	axillary panicles (male) or racemes (female)
+QIKZ	Griselinia racemosa	simple_indeterminate	1	indeterminate	low	axillary racemes, male sometimes branched
+SBZH	Pennantia corymbosa	compound	2	indeterminate	low	terminal corymbose panicles of small flowers
+SALZ	Pittosporum resiniferum	compound	2	indeterminate	low	terminal corymbose or umbel-like clusters; genus-level inference
+NGCA963454935	Ilex paraguariensis	cymose	2	determinate	low	axillary fascicled cymes; male dichasia 3-11-flowered, female 1-3-flowered
+ASMV	Ilex vomitoria	cymose	1	determinate	medium	fascicled axillary cymes; male 1-3-flowered, female mostly 1-flowered
+QACK	Helwingia japonica	cymose	1	determinate	medium	epiphyllous umbel-like cymes on leaf midrib; male 4-20, female 1-4 flowers
+calsi	Calamus simplicifolius	compound	3	indeterminate	medium	long flagellate inflorescence with partial inflorescences bearing rachillae; branched to 2-3 orders
+QGLJ	Cocos nucifera	compound	2	indeterminate	high	interfoliar, branched to 1 order; rachillae bearing basal triads and distal male flowers
+egu	Elaeis guineensis	compound	2	indeterminate	high	unisexual interfoliar inflorescences branched to 1 order; dense finger-like rachillae
+NSPR	Nypa fruticans	compound	3	indeterminate	medium	erect, branched to several orders; terminal head of female flowers, lateral catkin-like male rachillae
+NGCF051530095	Phoenix dactylifera	compound	2	indeterminate	high	interfoliar, branched to 1 order; many rachillae bearing flowers
+HWUP	Sabal bermudana	compound	3	indeterminate	medium	arching interfoliar panicle branched to 3 orders
+HXJE	Serenoa repens	compound	3	indeterminate	medium	interfoliar panicle branched to 2-3 orders
+PRFO	Agapanthus africanus	simple_indeterminate	1	indeterminate	high	many-flowered umbel (pseudo-umbel) on tall scape
+KBXS	Allium commutatum	simple_indeterminate	1	indeterminate	high	dense many-flowered spherical umbel, no bulbils
+asa	Allium sativum	simple_indeterminate	1	indeterminate	medium	umbel of few often sterile flowers mixed with bulbils; long-beaked spathe
+LDME	Amaryllis belladonna	simple_indeterminate	1	indeterminate	high	umbel of 6-12 flowers on solid scape
+XEUV	Narcissus viridiflorus	simple_indeterminate	1	indeterminate	medium	umbel of 2-5 green flowers on scape, rarely 1
+DMIN	Phycella cyrtanthoides	simple_indeterminate	1	indeterminate	medium	umbel of 4-12 tubular flowers on scape
+JDTY	Rhodophiala pratensis	simple_indeterminate	1	indeterminate	medium	umbel of 2-5 flowers on scape
+ZKPF	Traubia modesta	simple_indeterminate	1	indeterminate	medium	umbel of few to several white flowers on scape
+DPFW	Zephyranthes treatiae	solitary	0	determinate	high	single erect flower terminal on scape
+KXSK	Agave tequilana	compound	3	indeterminate	medium	tall panicle with 20-25 lateral branches ending in umbellate flower clusters
+FGRF	Asparagus densiflorus	simple_indeterminate	1	indeterminate	high	axillary simple many-flowered racemes
+aof	Asparagus officinalis	solitary	0	determinate	medium	flowers solitary or 2-3 at nodes of branched cladode-bearing stems
+IXEM	Brodiaea sierrae	simple_indeterminate	1	indeterminate	high	loose umbel of few to several flowers on scape
+PLBZ	Chlorogalum pomeridianum	compound	3	indeterminate	medium	open much-branched panicle on tall scape
+UZXL	Disporopsis pernyi	solitary	0	determinate	medium	flowers solitary, rarely 2-3, in leaf axils, pendent
+SVTS	Drimia altissima	simple_indeterminate	1	indeterminate	high	tall dense many-flowered raceme
+CMCY	Hesperaloe parviflora	compound	2	indeterminate	medium	sparingly branched panicle or raceme; flowers 2-6 per node
+MUMD	Lomandra longifolia	compound	2	indeterminate	medium	branched spike-like panicle with sessile flower clusters along branches
+XFJG	Maianthemum canadense	simple_indeterminate	1	indeterminate	high	terminal raceme of 10-25 flowers
+HOKG	Nolina atopocarpa	compound	3	indeterminate	low	panicle with compound lateral branches; genus-level inference
+RQZP	Nolina bigelovii	compound	3	indeterminate	medium	large panicle with compound branches bearing many small flowers
+TCYS	Peliosanthes minor	simple_indeterminate	1	indeterminate	medium	raceme with 1-several flowers per bract
+MVRF	Sansevieria trifasciata	simple_indeterminate	1	indeterminate	high	simple spike-like raceme with flowers in fascicles along axis
+KOFB	Urginea maritima	simple_indeterminate	1	indeterminate	high	tall dense many-flowered raceme
+YBML	Yucca brevifolia	compound	2	indeterminate	medium	dense compact ovoid panicle
+ICNN	Yucca filamentosa	compound	2	indeterminate	high	tall open panicle, branches bearing pendent flowers
+JVBR	Aloe vera	compound	2	indeterminate	low	raceme 60-90 cm, simple or with 1-2(-3) branches
+WTDE	Johnsonia pubescens	simple_indeterminate	1	indeterminate	medium	dense terminal spike with large imbricate papery bracts on scape
+FCEL	Phormium tenax	compound	2	indeterminate	medium	tall panicle, branches bearing many tubular flowers
+EMJJ	Borya sphaerocephala	simple_indeterminate	1	indeterminate	medium	dense globose head of flowers on scape, subtended by bracts
+NGCA029216955	Iris pallida	cymose	2	determinate	medium	stem with 2-3 short branches each ending in rhipidium of 2-3 flowers in spathes
+LTZF	Sisyrinchium angustifolium	cymose	2	determinate	medium	branched flattened stem bearing 2 or more rhipidia of few flowers in spathes
+NGCA002786265	Apostasia shenzhenica	simple_indeterminate	1	indeterminate	medium	terminal nodding raceme, sometimes with 1-2 branches
+NGCF001605985	Dendrobium catenatum	simple_indeterminate	1	indeterminate	high	short racemes of 2-3 flowers from nodes of leafless canes
+NGCA019925795	Dendrobium chrysotoxum	simple_indeterminate	1	indeterminate	high	pendulous many-flowered raceme
+NGCA062074677	Dendrobium moniliforme	simple_indeterminate	1	indeterminate	medium	racemes of 1-3 flowers from upper nodes of old stems
+NGCA022539455	Dendrobium nobile	simple_indeterminate	1	indeterminate	medium	racemes of 1-4 flowers from nodes of leafless stems
+NGCA040670175	Dendrobium thyrsiflorum	simple_indeterminate	1	indeterminate	high	dense pendulous many-flowered raceme
+XZME	Drakaea elastica	solitary	0	determinate	high	single flower terminal on slender scape
+VTUS	Goodyera pubescens	simple_indeterminate	1	indeterminate	high	dense cylindrical terminal spike-like raceme
+LELS	Haemaria discolor	simple_indeterminate	1	indeterminate	high	erect terminal raceme
+CNTZ	Oncidium sphacelatum	compound	2	indeterminate	medium	tall branched many-flowered panicle
+NGCF001263595	Phalaenopsis equestris	simple_indeterminate	1	indeterminate	medium	arching many-flowered raceme, sometimes branched
+MTHW	Platanthera clavellata	simple_indeterminate	1	indeterminate	high	short terminal raceme of 5-15 flowers
+NGCA039583875	Platanthera guangdongensis	simple_indeterminate	1	indeterminate	low	terminal raceme; scored from genus
+NGCA039513925	Platanthera zijinensis	simple_indeterminate	1	indeterminate	low	terminal raceme; scored from genus
+vpl	Vanilla planifolia	simple_indeterminate	1	indeterminate	high	short axillary racemes of up to 20 flowers
+RDYY	Cyanastrum cordifolium	simple_indeterminate	1	indeterminate	low	few-flowered raceme on scape; genus-level inference
+KYNE	Cyanella orchidiformis	compound	2	indeterminate	medium	lax branched raceme (sparsely branched panicle)
+SART	Xeronema callistemon	simple_indeterminate	1	indeterminate	high	dense one-sided bottlebrush raceme
+TPEM	Platyspermation crassifolium	simple_indeterminate	1	indeterminate	low	axillary few-flowered racemes or fascicles; family-level inference
+GIOY	Corokia cotoneaster	solitary	0	determinate	medium	flowers solitary or 2-4 at tips of short branchlets
+GUMF	Anthemis tinctoria	simple_indeterminate	1	indeterminate	high	capitula solitary on long peduncles
+XRCX	Aster tataricus	compound	3	indeterminate	high	many capitula in compound corymbs
+NGCF021521415	Bidens hawaiensis	compound	3	indeterminate	low	capitula in open corymbose cymose arrays of several to many heads
+CFRN	Carthamus lanatus	simple_indeterminate	1	indeterminate	medium	capitula solitary at ends of branches
+NGCA030169165	Centaurea solstitialis	simple_indeterminate	1	indeterminate	medium	capitula borne singly at tips of many branches
+JNKW	Cicerbita plumieri	compound	3	indeterminate	medium	many capitula in corymbose panicle
+NGCA023525715	Cichorium intybus	compound	2	indeterminate	medium	capitula sessile in clusters of 1-3 along branches and terminal
+MHYG	Conyza canadensis	compound	3	indeterminate	high	hundreds of small capitula in large elongate panicle
+NGCF001531365	Cynara cardunculus	simple_indeterminate	1	indeterminate	high	large capitula solitary terminal on stem and branches
+NGCA039602395	Deinandra increscens	compound	3	indeterminate	low	capitula in open corymbiform to paniculiform arrays
+eca	Erigeron canadensis	compound	3	indeterminate	high	hundreds of small capitula in large elongate panicle
+YRBQ	Flaveria angustifolia	compound	3	indeterminate	low	small capitula in corymbose cymose arrays; genus-level inference
+JEPE	Flaveria bidentis	compound	3	indeterminate	medium	small capitula in tight glomerules arranged in scorpioid cymiform arrays
+JYMN	Flaveria brownii	compound	3	indeterminate	low	capitula in glomerules in corymbiform arrays
+BIDT	Flaveria cronquistii	compound	3	indeterminate	low	capitula in corymbose cymose arrays; genus-level inference
+QXWF	Flaveria kochiana	compound	3	indeterminate	low	capitula in glomerules in cymose arrays; genus-level inference
+NVSO	Flaveria palmeri	compound	3	indeterminate	low	capitula in glomerules in corymbiform cymes; genus-level inference
+AQZD	Flaveria pringlei	compound	3	indeterminate	low	capitula in loose corymbose cymes; genus-level inference
+LYPZ	Flaveria pubescens	compound	3	indeterminate	low	capitula in congested cymose arrays; genus-level inference
+UYED	Flaveria sonorensis	compound	3	indeterminate	low	capitula in glomerules in cymose arrays; genus-level inference
+ZCUA	Flaveria trinervia	compound	2	indeterminate	medium	1-2-flowered capitula in dense sessile axillary glomerules
+HXCD	Flaveria vaginata	compound	3	indeterminate	low	capitula in dense glomerules in cymose arrays; genus-level inference
+DUNJ	Helenium autumnale	compound	3	indeterminate	medium	many capitula in leafy paniculiform-corymbiform arrays
+han	Helianthus annuus	simple_indeterminate	1	indeterminate	medium	capitula solitary, 1 in cultivars, 1-9 on branches in wild plants
+NGCA047456115	Helianthus anomalus	simple_indeterminate	1	indeterminate	medium	capitula 1-few, borne singly on long peduncles
+NGCA052426805	Helianthus debilis	simple_indeterminate	1	indeterminate	medium	capitula borne singly on long peduncles
+NGCA980990915	Helichrysum odoratissimum	compound	3	indeterminate	medium	small capitula in dense terminal compound corymbs
+AFQQ	Inula helenium	compound	2	indeterminate	medium	few large capitula in loose corymb
+RFSD	Lactuca graminifolia	compound	3	indeterminate	medium	capitula in open paniculiform arrays
+NGCF052625555	Lactuca saligna	compound	2	indeterminate	medium	capitula sessile or short-stalked along branches of narrow spike-like panicle
+lsa	Lactuca sativa	compound	3	indeterminate	medium	many capitula in dense corymbose panicle
+NGCF051521515	Lactuca serriola	compound	3	indeterminate	high	many capitula in large pyramidal panicle
+NGCF052849685	Lactuca virosa	compound	3	indeterminate	high	many capitula in large pyramidal panicle
+DOVJ	Leontopodium alpinum	compound	2	indeterminate	medium	2-12 capitula in dense terminal cluster surrounded by woolly bract-leaves
+OAGK	Matricaria matricarioides	simple_indeterminate	1	indeterminate	medium	discoid capitula solitary at branch tips on short peduncles
+NGCA051903795	Mikania cordata	compound	3	indeterminate	medium	4-flowered capitula in axillary and terminal corymbose panicles
+NGCA009363875	Mikania micrantha	compound	3	indeterminate	medium	4-flowered capitula in axillary and terminal corymbose panicles
+NGCF046630445	Rutidosis leptorrhynchoides	simple_indeterminate	1	indeterminate	medium	capitula solitary at ends of long peduncles
+BMSE	Senecio rowleyanus	simple_indeterminate	1	indeterminate	medium	capitula solitary or 2-3 on long peduncles
+EYKJ	Silybum marianum	simple_indeterminate	1	indeterminate	high	large capitula solitary terminal on stem and branches
+NGCA023525975	Smallanthus sonchifolius	compound	2	indeterminate	medium	capitula in terminal corymbose groups of 3-5
+TEZA	Solidago canadensis	compound	3	indeterminate	high	many capitula in pyramidal panicle with secund recurved branches
+NGCA030867185	Tagetes erecta	simple_indeterminate	1	indeterminate	high	capitula solitary on long swollen peduncles
+NGCA059696495	Tanacetum cinerariifolium	simple_indeterminate	1	indeterminate	high	capitula solitary on long peduncles
+NGCA026074375	Tanacetum coccineum	simple_indeterminate	1	indeterminate	high	capitula solitary on long stems
+DUQG	Tanacetum parthenium	compound	3	indeterminate	medium	5-30 capitula in lax compound corymbs
+NGCA047496595	Taraxacum kok-saghyz	simple_indeterminate	1	indeterminate	high	single capitulum on hollow scape
+KFZY	Tragopogon castellanus	simple_indeterminate	1	indeterminate	high	capitula solitary at ends of long peduncles
+DDRL	Tragopogon dubius	simple_indeterminate	1	indeterminate	high	capitula solitary at ends of inflated peduncles
+KGJF	Tragopogon porrifolius	simple_indeterminate	1	indeterminate	high	capitula solitary at ends of inflated peduncles
+FUPX	Tragopogon pratensis	simple_indeterminate	1	indeterminate	high	capitula solitary at ends of long peduncles
+UBLN	Xanthium strumarium	compound	2	indeterminate	medium	staminate capitula in terminal spike-like clusters, pistillate burs in axillary clusters
+NGCA062016112	Campanula americana	simple_indeterminate	1	indeterminate	high	elongate terminal spike-like raceme, flowers 1-3 per bract axil
+IZLO	Lobelia siphilitica	simple_indeterminate	1	indeterminate	high	dense leafy-bracted terminal raceme
+IHPC	Platycodon grandiflorus	solitary	0	determinate	medium	flowers solitary terminal or 2-few in lax terminal group
+IXVJ	Menyanthes trifoliata	simple_indeterminate	1	indeterminate	high	raceme of 10-20 flowers on long scape
+AUIP	Phelline lucida	simple_indeterminate	1	indeterminate	low	axillary racemes of small unisexual flowers; genus-level inference
+FXGI	Stylidium adnatum	simple_indeterminate	1	indeterminate	low	raceme of small white flowers on scape; genus-level inference
+FZJL	Austrobaileya scandens	solitary	0	determinate	high	flowers solitary in leaf axils, pendent
+VZCI	Illicium floridanum	solitary	0	determinate	high	flowers solitary (rarely 2-3) axillary
+ROAP	Illicium parviflorum	solitary	0	determinate	high	flowers solitary axillary or in small clusters
+NWMY	Kadsura heteroclita	solitary	0	determinate	high	flowers solitary in leaf axils
+QUTB	Aextoxicon punctatum	simple_indeterminate	1	indeterminate	medium	short axillary racemes, dioecious
+HAEU	Berberidopsis beckleri	simple_indeterminate	1	indeterminate	low	short few-flowered axillary or terminal racemes, sometimes flowers solitary
+NGCA019722365	Lithospermum erythrorhizon	cymose	1	determinate	medium	leafy-bracteate terminal scorpioid cymes on stem and branches
+DKFZ	Mertensia paniculata	cymose	3	determinate	medium	loose terminal panicle-like cluster of several branched scorpioid cymes
+EMAL	Ehretia acuminata	compound	3	mixed	medium	terminal and axillary thyrsoid panicles of small cymes, 8-15 cm
+XVRU	Heliotropium calcicola	cymose	1	determinate	low	single bracteate scorpioid cyme; genus-level (Euploca) inference
+OUER	Heliotropium convolvulaceum	solitary	0	determinate	medium	large flowers solitary, extra-axillary along stems
+OEKO	Heliotropium filiforme	cymose	1	determinate	low	single bracteate scorpioid cyme; genus-level (Euploca) inference
+ABEH	Heliotropium greggii	cymose	1	determinate	low	terminal few-flowered bracteate scorpioid cyme
+NIGS	Heliotropium karwinskyi	cymose	1	determinate	low	single bracteate scorpioid cyme; genus-level (Euploca) inference
+MZOB	Heliotropium mendocinum	cymose	1	determinate	low	terminal bracteate scorpioid cyme; genus-level (Euploca) inference
+IDGE	Heliotropium racemosum	cymose	1	determinate	low	elongate bracteate scorpioid cyme; genus-level (Euploca) inference
+DIHD	Heliotropium tenellum	cymose	1	determinate	low	lax few-flowered leafy-bracteate scorpioid cyme, flowers appearing solitary
+JWEY	Heliotropium tenuifolium	cymose	1	determinate	low	single bracteate scorpioid cyme; genus-level (Euploca) inference
+MDJK	Heliotropium texanum	cymose	1	determinate	low	terminal bracteate scorpioid cyme; genus-level (Euploca) inference
+YQIJ	Phacelia campanularia	cymose	2	determinate	medium	loose few-flowered helicoid cymes, usually several per stem
+SMUR	Lennoa madreporoides	cymose	2	determinate	low	dense coral-like cluster of compact cymes on fleshy stem
+HANM	Pholisma arenarium	compound	2	mixed	low	dense spike-like thyrse of compact cymes on fleshy stem
+HYZL	Akania lucens	compound	2	indeterminate	low	terminal and axillary panicles 10-30 cm
+DZTK	Batis maritima	simple_indeterminate	1	indeterminate	high	axillary cone-like catkin spikes, dioecious
+aar	Aethionema arabicum	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+NGCA964263825	Arabidopsis arenicola	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+NGCA905216605	Arabidopsis arenosa	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+aly	Arabidopsis lyrata	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+NGCA019202805	Arabidopsis suecica	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+ath	Arabidopsis thaliana	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+TZWR	Arabis alpina	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+NGCA964264145	Arabis caerulea	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+NGCA964264135	Arabis ciliata	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+bca	Brassica carinata	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+NGCA003260655	Brassica cretica	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+NGCA062043729	Brassica fruticulosa	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+bna	Brassica napus	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+IPWB	Brassica nigra	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+bol	Brassica oleracea	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+bra	Brassica rapa	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+NGCF030686135	Camelina sativa	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+cru	Capsella rubella	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+NGCA056512385	Cardamine amara	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+chi	Cardamine hirsuta	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+NGCA964263995	Cardamine resedifolia	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+CSUV	Cochlearia officinalis	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+NGCA062020486	Descurainia sophia	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+HABV	Draba aizoides	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+UVQL	Draba magellanica	simple_indeterminate	1	indeterminate	medium	ebracteate raceme, corymbose at anthesis, elongating in fruit
+LAPO	Draba oligosperma	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+NGCA932364175	Eruca vesicaria	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+NGCA060229225	Eutrema heterophyllum	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+esa	Eutrema salsugineum	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+NGCA902728155	Microthlaspi erraticum	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+NGCA964264125	Noccaea brachypetala	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+NGCA964264115	Noccaea rotundifolia	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+NGCF000801105	Raphanus sativus	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+spa	Schrenkiella parvula	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+NGCA012274485	Sinapis alba	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+NGCA056508005	Thlaspi arvense	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit
+cpa	Carica papaya	cymose	3	determinate	low	male: long pendulous axillary cymose panicles; female: 1-few-flowered axillary cymes
+LVUS	Cleome violacea	simple_indeterminate	1	indeterminate	medium	terminal leafy-bracteate raceme
+tha	Tarenaya hassleriana	simple_indeterminate	1	indeterminate	high	terminal bracteate raceme elongating in fruit
+UAXP	Gyrostemon ramulosus	solitary	0	determinate	medium	unisexual flowers solitary in leaf axils
+JOIS	Koeberlinia spinosa	simple_indeterminate	1	indeterminate	medium	short axillary racemes of 2-10 flowers
