@@ -1,0 +1,212 @@
+sp	species	infl_type	branching_order	determinacy	confidence	note
+CRNC	Limnanthes douglasii	solitary	0	indeterminate	high	flowers solitary in leaf axils on long pedicels
+CZPV	Moringa oleifera	compound	3	indeterminate	medium	large axillary drooping much-branched panicles
+SWPE	Reseda odorata	simple_indeterminate	1	indeterminate	high	terminal spike-like raceme
+MYZV	Tropaeolum peregrinum	solitary	0	indeterminate	high	flowers solitary in leaf axils on long pedicels
+IWMW	Buxus sempervirens	cymose	1	determinate	medium	axillary glomerules: terminal female flower surrounded by sessile male flowers
+SJEV	Canella winterana	compound	3	mixed	medium	terminal subcorymbose panicle composed of dichotomously branched cymes
+WKSU	Drimys winteri	cymose	2	determinate	low	umbel-like cymose clusters (pseudumbels) of long-pedicelled flowers, simple or compound
+NGCF043159265	Tasmannia lanceolata	simple_indeterminate	1	indeterminate	low	pseudoterminal umbel-like fascicles of pedicelled flowers in bract axils; apex continues vegetatively
+GJNX	Cypselea humifusa	solitary	0	indeterminate	medium	tiny flowers solitary in leaf axils of prostrate stems
+BJKT	Delosperma echinatum	solitary	0	determinate	medium	flowers solitary, terminal on short branches
+HZTS	Sesuvium portulacastrum	solitary	0	indeterminate	high	flowers solitary in leaf axils
+EDIT	Sesuvium verrucosum	solitary	0	indeterminate	high	flowers solitary (rarely 2-3) in leaf axils
+TNVE	Trianthema portulacastrum	solitary	0	indeterminate	high	flowers solitary, sessile in leaf axils, partly hidden by petiole base
+BERS	Zaleya pentandra	cymose	1	determinate	medium	sessile flowers in few-flowered axillary clusters (contracted cymes)
+PDQH	Aerva lanata	simple_indeterminate	1	indeterminate	high	dense sessile woolly spikes, solitary or clustered in leaf axils
+HDSY	Aerva persica	compound	2	indeterminate	medium	dense woolly spikes aggregated into terminal leafless panicles
+ZBPY	Alternanthera brasiliana	compound	2	indeterminate	medium	pedunculate globose to cylindric heads/spikes arranged in terminal panicles
+OHKC	Alternanthera caracasana	simple_indeterminate	1	indeterminate	medium	sessile axillary heads (short spikes)
+OYST	Alternanthera sessilis	simple_indeterminate	1	indeterminate	high	sessile axillary heads (short spikes), 1-5 per axil
+EYRD	Alternanthera tenella	simple_indeterminate	1	indeterminate	high	sessile axillary heads (short spikes)
+XSSD	Amaranthus cruentus	compound	3	mixed	high	large terminal panicle of spike-like branches bearing cymose glomerules
+amhyb	Amaranthus hybridus	compound	3	mixed	high	terminal panicle of spike-like branches bearing cymose glomerules
+NGCA977020195	Amaranthus hypochondriacus	compound	3	mixed	high	large terminal panicle of spike-like branches bearing cymose glomerules
+NGCF026212465	Amaranthus tricolor	compound	2	mixed	medium	axillary glomerules and a terminal mostly unbranched spike of cymose glomerules
+ONLQ	Atriplex hortensis	compound	3	mixed	medium	glomerules in terminal and axillary spikes forming panicles
+AAXJ	Atriplex prostrata	compound	3	mixed	medium	glomerules in interrupted spikes, terminal and axillary, forming panicles
+CBJR	Atriplex rosea	compound	2	mixed	low	staminate glomerules in terminal spikes; pistillate flowers in axillary clusters
+FVXD	Beta maritima	compound	3	mixed	high	large leafy panicle; flowers in 2-5-flowered glomerules along spike-like branches
+bvu	Beta vulgaris	compound	3	mixed	high	large leafy panicle; flowers in 2-5-flowered glomerules along spike-like branches
+NGCA044505025	Bienertia sinuspersici	cymose	1	determinate	low	flowers 1-3 in small axillary clusters (cymules) in axils of upper leaves
+CUTE	Blutaparon vermiculare	simple_indeterminate	1	indeterminate	medium	terminal long-pedunculate globose to cylindric spikes (heads)
+NGCF948465745	Chenopodium album	compound	3	mixed	high	glomerules in spikes arranged in terminal and axillary panicles
+cqu	Chenopodium quinoa	compound	3	mixed	high	terminal panicle with glomerules on secondary branches
+NGCA059995475	Kalidium schrenkianum	simple_indeterminate	1	indeterminate	medium	cylindric terminal spikes on branchlets; flowers sunk in rachis, mostly 1 per bract
+NGCF020520425	Spinacia oleracea	compound	2	mixed	medium	staminate glomerules in terminal spikes/spicate panicles; pistillate in axillary clusters
+NGCA054771515	Ancistrocladus abbreviatus	cymose	3	determinate	medium	terminal or leaf-opposed dichotomously branched cymose panicles
+HSXO	Ancistrocladus tectorius	cymose	3	determinate	medium	terminal or lateral dichotomously branched cymose inflorescences
+NGCA029747015	Carnegiea gigantea	solitary	0	indeterminate	high	flowers solitary from areoles near stem apex
+CPKP	Lophophora williamsii	solitary	0	indeterminate	high	flowers solitary from areoles near stem apex
+JLOV	Pereskia aculeata	compound	2	indeterminate	medium	terminal or lateral panicles of up to 70 flowers
+sun	Selenicereus undatus	solitary	0	indeterminate	high	flowers solitary, lateral from areoles
+SHEZ	Dianthus caryophyllus	cymose	1	determinate	medium	flowers solitary or in 2-5-flowered loose terminal cymes
+NGCA045678815	Gypsophila vaccaria	cymose	3	determinate	high	lax corymbose many-flowered dichasial cymes
+NGCA022085475	Heliosperma pusillum	cymose	2	determinate	medium	loose few-flowered (1-7) dichasial cymes
+NGCA040167595	Saponaria officinalis	cymose	3	determinate	high	dense terminal and axillary corymbose compound cymes
+NGCF048544455	Silene latifolia	cymose	3	determinate	high	lax many-flowered paniculate dichasial cymes
+NGCA059738685	Triphyophyllum peltatum	cymose	3	determinate	medium	axillary branched cymes of few to ca. 80 flowers
+NGCA054771495	Dionaea muscipula	cymose	2	determinate	medium	scapose umbelliform/corymbose cyme of 2-15 flowers
+NGCA054661215	Drosera rotundifolia	cymose	1	determinate	high	scapose one-sided scorpioid cyme (cincinnus) of 2-15 flowers
+YNFJ	Microtea debilis	simple_indeterminate	1	indeterminate	medium	terminal or leaf-opposed slender racemes, rarely branched
+SCAO	Mollugo nudicaulis	cymose	3	determinate	medium	leafless scapes with repeatedly dichotomous cymes
+KJAA	Mollugo pentaphylla	cymose	3	determinate	medium	terminal and pseudoaxillary lax paniculate dichasial cymes
+NXTS	Mollugo verticillata	cymose	1	determinate	medium	axillary umbel-like fascicles of 2-5 pedicelled flowers (reduced cymes)
+WQUF	Nepenthes alata	simple_indeterminate	1	indeterminate	medium	dioecious terminal racemes, pedicels 1-2-flowered
+NGCA033239525	Nepenthes gracilis	simple_indeterminate	1	indeterminate	high	dioecious terminal racemes, pedicels 1-flowered
+HMFE	Allionia incarnata	cymose	1	determinate	medium	axillary pedunculate involucre of 3 bracts enclosing 3 flowers
+ZBTA	Boerhavia coccinea	cymose	3	determinate	medium	forked (dichasial) paniculate inflorescences ending in capitate flower clusters
+VJPU	Boerhavia dominii	cymose	2	determinate	low	axillary pedunculate sparingly branched cymes with umbels of few flowers
+JAFJ	Bougainvillea spectabilis	cymose	2	determinate	low	flowers in triads each adnate to a showy bract, triads in axillary cymose clusters
+JGAB	Mirabilis jalapa	cymose	2	determinate	medium	dense terminal cymose clusters, each flower in a calyx-like involucre
+AZBL	Petiveria alliacea	simple_indeterminate	1	indeterminate	high	long slender terminal and axillary spike-like racemes
+SFKQ	Hilleria latifolia	simple_indeterminate	1	indeterminate	medium	simple axillary and terminal many-flowered racemes
+NGCA059631505	Phytolacca americana	simple_indeterminate	1	indeterminate	high	terminal (leaf-opposed) erect to drooping racemes
+MRKX	Phytolacca bogotensis	simple_indeterminate	1	indeterminate	medium	terminal (leaf-opposed) simple racemes
+WOBD	Limonium spectabile	compound	3	mixed	medium	corymbose panicle of spikes of cymose spikelets
+CGGO	Plumbago auriculata	simple_indeterminate	1	indeterminate	high	short dense terminal spikes/racemes
+FYSJ	Polygonum convolvulus	compound	2	mixed	medium	axillary and terminal interrupted racemes of 2-6-flowered ocreate fascicles
+NGCA051903605	Rumex salicifolius	compound	3	mixed	medium	terminal panicle of racemose branches with whorled fascicles
+LDEL	Portulaca amilis	cymose	1	determinate	medium	flowers 1-several in terminal clusters subtended by involucral leaves
+LLQV	Portulaca cryptopetala	solitary	0	determinate	low	small flowers solitary at branch tips among leaves and hairs
+CPLT	Portulaca grandiflora	cymose	1	determinate	medium	flowers 1-4 in terminal clusters subtended by involucral leaves, often solitary
+UQCB	Portulaca molokiniensis	cymose	1	determinate	medium	flowers in dense terminal clusters subtended by leaves
+EZGR	Portulaca oleracea	cymose	1	determinate	medium	flowers 1-5 in terminal sessile clusters subtended by involucral leaves
+IWIS	Portulaca pilosa	cymose	1	determinate	medium	flowers 1-several in terminal clusters surrounded by hairs and leaves
+GCYL	Portulaca suffruticosa	cymose	1	determinate	low	flowers few in terminal clusters subtended by leaves
+BLWH	Portulaca umbraticola	cymose	1	determinate	medium	flowers 1-3 in terminal clusters subtended by involucral leaves
+sci	Simmondsia chinensis	simple_indeterminate	1	indeterminate	low	dioecious; staminate flowers in capitate axillary clusters, pistillate solitary in axils
+HTDC	Tamarix chinensis	compound	2	indeterminate	medium	racemes on old wood in spring and in large terminal panicles of racemes in summer
+IHCQ	Crossopetalum rhacoma	cymose	2	determinate	medium	axillary long-pedunculate few-many-flowered cymes
+MFEA	Stackhousia spathulata	simple_indeterminate	1	indeterminate	medium	terminal spike-like raceme
+twi	Tripterygium wilfordii	compound	3	mixed	medium	large terminal and axillary thyrses (paniculate cymes)
+cde	Ceratophyllum demersum	solitary	0	indeterminate	high	unisexual flowers solitary, sessile in leaf axils
+OSHQ	Sarcandra glabra	compound	2	indeterminate	medium	terminal spikes branched into 3 or more spikes
+NGCF030987335	Cornus florida	simple_indeterminate	1	indeterminate	medium	dense head of 15-30 flowers subtended by 4 petaloid bracts
+QURC	Dichroa febrifuga	cymose	3	determinate	medium	terminal corymbose many-branched cymes
+hma	Hydrangea macrophylla	cymose	3	determinate	high	terminal corymbose many-branched cymes with sterile marginal flowers
+ZETY	Hydrangea quercifolia	compound	3	mixed	high	terminal pyramidal panicle (thyrse) with sterile showy flowers
+BTZX	Philadelphus inodorus	cymose	1	determinate	medium	flowers solitary or in 3-flowered terminal cymes
+din	Davidia involucrata	simple_indeterminate	1	indeterminate	medium	dense globose head of many male flowers and one bisexual flower, with 2 large white bracts
+VUSY	Nyssa ogeche	simple_indeterminate	1	indeterminate	medium	staminate flowers in dense pedunculate heads; pistillate flowers solitary
+NGCA008638375	Nyssa sinensis	simple_indeterminate	1	indeterminate	medium	flowers in pedunculate heads/umbels or short racemes
+VYGG	Stachyurus praecox	simple_indeterminate	1	indeterminate	high	pendulous axillary racemes before leaves
+PTLU	Staphylea trifolia	compound	2	indeterminate	medium	drooping terminal raceme-like panicles
+NJJO	Pilostyles thurberi	solitary	0	determinate	medium	endoparasite; minute flowers solitary, emerging from host stems
+NNGU	Coriaria nepalensis	simple_indeterminate	1	indeterminate	high	axillary racemes on previous-year wood
+NGCF027475165	Benincasa hispida	solitary	0	indeterminate	high	monoecious; male and female flowers solitary in leaf axils
+cla	Citrullus lanatus	solitary	0	indeterminate	high	monoecious; male and female flowers solitary in leaf axils
+cme	Cucumis melo	simple_indeterminate	1	indeterminate	medium	male flowers in axillary fascicles (condensed racemes); female/hermaphrodite flowers solitary
+csa	Cucumis sativus	simple_indeterminate	1	indeterminate	medium	male flowers in axillary fascicles (condensed racemes); female flowers solitary
+NGCA018691285	Cucurbita argyrosperma	solitary	0	indeterminate	high	monoecious; male and female flowers solitary in leaf axils
+NGCF002738345	Cucurbita maxima	solitary	0	indeterminate	high	monoecious; male and female flowers solitary in leaf axils
+NGCF002738365	Cucurbita moschata	solitary	0	indeterminate	high	monoecious; male and female flowers solitary in leaf axils
+NGCF057944985	Cucurbita pepo	solitary	0	indeterminate	high	monoecious; male and female flowers solitary in leaf axils
+NGCF013281855	Momordica charantia	solitary	0	indeterminate	high	monoecious; male and female flowers solitary, axillary on long peduncles
+sed	Sechium edule	simple_indeterminate	1	indeterminate	medium	male flowers in axillary racemes; female flowers solitary
+AXAF	Thladiantha villosula	simple_indeterminate	1	indeterminate	medium	dioecious; male flowers in axillary racemes; female flowers solitary
+EHNF	Dillenia indica	solitary	0	determinate	high	large flowers solitary, terminal on short shoots
+NGCA037126225	Dillenia turbinata	simple_indeterminate	1	indeterminate	medium	terminal racemes of 2-4 flowers
+NGCF009730915	Dioscorea cayenensis	simple_indeterminate	1	indeterminate	medium	dioecious; male spikes clustered in leaf axils; female spikes solitary
+ddu	Dioscorea dumetorum	compound	3	mixed	low	dioecious; male flowers in clusters on axillary panicles; female spikes
+NGCA052858535	Dioscorea sansibarensis	simple_indeterminate	1	indeterminate	low	dioecious; long pendulous axillary spikes
+OCWZ	Dioscorea villosa	compound	2	indeterminate	medium	dioecious; staminate axillary panicles (rarely racemes); pistillate spikes
+NGCA026586065	Dioscorea zingiberensis	simple_indeterminate	1	indeterminate	medium	dioecious; axillary spike-like male inflorescences, female spikes
+ZJRC	Sambucus canadensis	cymose	3	determinate	high	large flat-topped terminal compound cymes
+HLJG	Viburnum odoratissimum	compound	3	mixed	medium	terminal pyramidal panicles (thyrses) of cymes
+JTRM	Dipsacus asper	simple_indeterminate	1	indeterminate	high	terminal long-pedunculate head (capitulum)
+lonja	Lonicera japonica	cymose	1	determinate	high	axillary paired flowers on common peduncle (reduced 2-flowered cyme)
+NGCA054790715	Lonicera macranthoides	compound	2	mixed	medium	paired flowers crowded in short axillary spikes or terminal panicles
+FFFY	Valeriana officinalis	cymose	3	determinate	high	terminal corymbose compound dichasial cymes
+ach	Actinidia chinensis	cymose	1	determinate	high	axillary cymes of 1-3 flowers
+NGCF982292455	Actinidia eriantha	cymose	1	determinate	medium	axillary cymes of 1-3 flowers
+NGCF907164915	Impatiens glandulifera	simple_indeterminate	1	indeterminate	high	axillary long-pedunculate racemes of 2-14 flowers
+UFHF	Galax urceolata	simple_indeterminate	1	indeterminate	high	dense spike-like raceme on leafless scape
+NGCF014633365	Diospyros lotus	cymose	1	determinate	medium	dioecious; male flowers in axillary 1-3-flowered cymes; female solitary
+KVFU	Diospyros malabarica	cymose	2	determinate	low	dioecious; male flowers in axillary cymes of 2-7; female solitary or few
+NGCA965153025	Calluna vulgaris	simple_indeterminate	1	indeterminate	high	terminal leafy raceme-like inflorescence of flowers on short lateral shoots
+AVJK	Cavendishia cuatrecasasii	simple_indeterminate	1	indeterminate	low	axillary racemes with conspicuous colored bracts (genus-based)
+WXVX	Ledum palustre	simple_indeterminate	1	indeterminate	high	terminal umbel-like corymbose raceme
+LRTN	Monotropa uniflora	solitary	0	determinate	high	single terminal nodding flower on scape
+NGCA018127125	Rhododendron griersonianum	simple_indeterminate	1	indeterminate	high	terminal loose racemose umbel (truss) of 5-12 flowers
+NGCA025413875	Rhododendron molle	simple_indeterminate	1	indeterminate	high	terminal many-flowered racemose umbel
+PPPZ	Rhododendron scopulorum	simple_indeterminate	1	indeterminate	medium	terminal few-flowered racemose umbel
+rsi	Rhododendron simsii	simple_indeterminate	1	indeterminate	high	terminal 2-6-flowered racemose umbel
+NGCF030253575	Rhododendron vialii	solitary	0	indeterminate	medium	flowers solitary from upper leaf axils (sect. Azaleastrum)
+NGCA009746105	Rhododendron williamsianum	simple_indeterminate	1	indeterminate	medium	terminal loose 2-5-flowered racemose umbel
+SERM	Sarcodes sanguinea	simple_indeterminate	1	indeterminate	high	dense spike-like raceme on fleshy stem
+NGCA020921065	Vaccinium darrowii	simple_indeterminate	1	indeterminate	medium	short axillary racemes/fascicles on old wood
+vma	Vaccinium macrocarpon	simple_indeterminate	1	indeterminate	medium	1-6 flowers in bract axils at base of current shoot, axis continuing vegetatively
+YSRZ	Fouquieria macdougalii	compound	2	mixed	low	terminal open panicles (thyrses)
+NGCA039639745	Bertholletia excelsa	compound	2	indeterminate	medium	terminal or axillary spikes/racemes, once-branched panicles
+BNTL	Souroubea exauriculata	simple_indeterminate	1	indeterminate	low	terminal raceme with saccate nectary bracts on pedicels (genus-based)
+NGRR	Ternstroemia gymnanthera	solitary	0	indeterminate	high	flowers solitary in leaf axils, often clustered at branch ends
+WVMY	Phlox drummondii	cymose	3	determinate	medium	terminal compact many-flowered corymbose cymes
+NGCA982319215	Androsace septentrionalis	simple_indeterminate	1	indeterminate	high	scapose simple umbel of 5-30 flowers
+NGCA982374595	Androsace vitaliana	solitary	0	indeterminate	medium	flowers solitary, subsessile in upper leaf axils of rosettes
+NGCA982374465	Androsace wulfeniana	solitary	0	indeterminate	medium	flowers solitary on short pedicels from cushion rosettes
+ODDO	Ardisia humilis	compound	3	indeterminate	medium	terminal pyramidal panicles of subumbellate or cymose clusters
+DAAD	Ardisia revoluta	compound	3	indeterminate	low	terminal panicles of umbellate/corymbose clusters (genus-based)
+NGCA982374445	Hottonia inflata	simple_indeterminate	1	indeterminate	medium	clustered inflated peduncles each bearing whorls of flowers (verticillate racemes)
+NGCA982319205	Hottonia palustris	simple_indeterminate	1	indeterminate	high	emergent raceme with flowers in whorls
+DTOA	Maesa lanceolata	compound	2	indeterminate	medium	axillary and terminal panicles
+BEFC	Manilkara zapota	solitary	0	indeterminate	high	flowers solitary or paired in leaf axils near branch tips
+OXYP	Sideroxylon reclinatum	simple_indeterminate	1	indeterminate	medium	axillary fascicles of several flowers
+NGCA051027295	Sarracenia purpurea	solitary	0	determinate	high	single nodding flower on scape
+AXBO	Sinojackia xylocarpa	cymose	1	determinate	low	few-flowered (3-5) cymes terminal on short lateral branches
+NGCA051225905	Camellia fascicularis	solitary	0	indeterminate	low	flowers 1-3(-5) fascicled in upper leaf axils, each on own pedicel
+NGCA025200525	Camellia lanceoleosa	solitary	0	indeterminate	medium	flowers solitary, axillary or subterminal
+camsi	Camellia sinensis	solitary	0	indeterminate	high	flowers solitary or 2-3 in leaf axils
+NGCA033070095	Escallonia herrerae	simple_indeterminate	1	indeterminate	low	pendulous inflorescences ca. 15 cm (genus: terminal racemes, sometimes panicles)
+NGCA033065855	Escallonia rubra	compound	2	indeterminate	low	short loose few-flowered terminal panicles or racemes
+NGCF003935025	Abrus precatorius	compound	2	indeterminate	medium	axillary pseudoracemes with flowers clustered on swollen nodes
+ZCDJ	Acacia argyrophylla	compound	2	indeterminate	medium	globular heads in axillary racemes
+NGCA034222035	Acacia crassicarpa	simple_indeterminate	1	indeterminate	high	cylindric spikes, 1-2 per phyllode axil
+NGCA025563575	Acacia pycnantha	compound	2	indeterminate	high	globular heads in axillary racemes
+NXOH	Apios americana	compound	2	indeterminate	medium	dense axillary pseudoracemes, flowers 2-3 per swollen node
+NGCF000817695	Arachis duranensis	simple_indeterminate	1	indeterminate	medium	short axillary spikes of 1-5 sessile flowers
+arhy	Arachis hypogaea	simple_indeterminate	1	indeterminate	high	short axillary spikes of 1-5 sessile flowers
+NGCF059453495	Arachis ipaensis	simple_indeterminate	1	indeterminate	medium	short axillary spikes of 1-5 sessile flowers
+NGCF014773155	Arachis stenosperma	simple_indeterminate	1	indeterminate	medium	short axillary spikes of 1-5 sessile flowers
+HJMP	Astragalus membranaceus	simple_indeterminate	1	indeterminate	high	long-pedunculate axillary racemes of 10-25 flowers
+MYMP	Astragalus propinquus	simple_indeterminate	1	indeterminate	high	long-pedunculate axillary racemes
+JETM	Bauhinia tomentosa	simple_indeterminate	1	indeterminate	medium	flowers 1-3 in short leaf-opposed or axillary racemes
+NGCA022379115	Bauhinia variegata	simple_indeterminate	1	indeterminate	high	short few-flowered corymbose racemes, lateral or terminal
+TVSH	Bituminaria bituminosa	simple_indeterminate	1	indeterminate	high	dense capitate racemes on long axillary peduncles
+NGCF000230855	Cajanus cajan	simple_indeterminate	1	indeterminate	medium	axillary racemes, flowers crowded near top of peduncle
+NGCA037954105	Canavalia gladiata	compound	2	indeterminate	medium	long-pedunculate axillary pseudoracemes, flowers 2-3 per swollen node
+RKFX	Cercis canadensis	simple_indeterminate	1	indeterminate	high	short racemes/fascicles on old wood before leaves
+car	Cicer arietinum	solitary	0	indeterminate	high	flowers solitary on axillary peduncles ending in an awn
+SLYR	Cladrastis lutea	compound	2	indeterminate	high	drooping terminal panicles
+SUAK	Codariocalyx motorius	compound	3	indeterminate	medium	terminal panicles and axillary racemes, flowers 2 per node
+RKLL	Copaifera officinalis	compound	2	indeterminate	medium	axillary panicles with sessile flowers on spike-like branches
+NGCA037953625	Crotalaria pallida	simple_indeterminate	1	indeterminate	high	terminal many-flowered racemes
+XOOE	Desmanthus illinoensis	simple_indeterminate	1	indeterminate	high	globose heads on axillary peduncles
+NGCA043165305	Flemingia macrophylla	simple_indeterminate	1	indeterminate	medium	dense spike-like axillary racemes, often clustered
+NGCF033153095	Gastrolobium bilobum	simple_indeterminate	1	indeterminate	medium	short axillary and terminal racemes
+VHZV	Gleditsia sinensis	simple_indeterminate	1	indeterminate	high	axillary or terminal spike-like racemes
+GEHT	Gleditsia triacanthos	simple_indeterminate	1	indeterminate	high	axillary spike-like racemes on short shoots
+gma	Glycine max	simple_indeterminate	1	indeterminate	high	short axillary racemes of 3-15 flowers
+NGCF004193775	Glycine soja	simple_indeterminate	1	indeterminate	high	short axillary racemes
+PEZP	Glycyrrhiza glabra	simple_indeterminate	1	indeterminate	high	axillary dense spike-like racemes
+JTQQ	Glycyrrhiza lepidota	simple_indeterminate	1	indeterminate	high	axillary dense spike-like racemes
+VLNB	Gompholobium polymorphum	solitary	0	indeterminate	low	flowers solitary or paired in leaf axils
+QZXQ	Gymnocladus dioicus	compound	2	indeterminate	medium	dioecious; staminate terminal panicles, pistillate racemes
+NGCF024323335	Lathyrus oleraceus	simple_indeterminate	1	indeterminate	high	axillary long-pedunculate racemes of 1-3 flowers
+NGCA963859935	Lathyrus sativus	solitary	0	indeterminate	high	flowers solitary on axillary peduncles
+lja	Lotus japonicus	simple_indeterminate	1	indeterminate	high	axillary long-pedunculate umbels of 1-4 flowers with leaflike bract
+lal	Lupinus albus	simple_indeterminate	1	indeterminate	high	terminal raceme with alternate flowers
+NGCF001865875	Lupinus angustifolius	simple_indeterminate	1	indeterminate	high	terminal raceme
+NGCA964019355	Lupinus luteus	simple_indeterminate	1	indeterminate	high	terminal raceme with whorled flowers
+CMFF	Lupinus polyphyllus	simple_indeterminate	1	indeterminate	high	long dense terminal raceme
+NGCF051527215	Medicago sativa	simple_indeterminate	1	indeterminate	high	dense axillary racemes of 5-30 flowers
+mtr	Medicago truncatula	simple_indeterminate	1	indeterminate	high	axillary pedunculate racemes of 1-5 flowers
+NGCF004799145	Neltuma alba	simple_indeterminate	1	indeterminate	high	cylindric axillary spike-like racemes
+NGCA037954025	Phaseolus coccineus	compound	2	indeterminate	medium	long axillary pseudoracemes, flowers paired on nodes
+NGCF051622355	Phaseolus vulgaris	compound	2	indeterminate	medium	axillary few-flowered pseudoracemes, flowers paired on nodes
+psa	Pisum sativum	simple_indeterminate	1	indeterminate	high	axillary long-pedunculate racemes of 1-3 flowers
+NGCF029017545	Prosopis cineraria	simple_indeterminate	1	indeterminate	medium	cylindric axillary spikes, sometimes clustered at branch ends
+KZED	Senna hebecarpa	simple_indeterminate	1	indeterminate	medium	axillary racemes, upper ones aggregated toward stem tip
+NGCA014851425	Senna tora	simple_indeterminate	1	indeterminate	medium	flowers 1-3 (usually paired) in short axillary racemes
+NGCA026901365	Sesbania bispinosa	simple_indeterminate	1	indeterminate	high	axillary few-flowered racemes
+NGCA004329165	Spatholobus suberectus	compound	3	indeterminate	medium	large terminal and axillary panicles, flowers fascicled on nodes
