@@ -6,7 +6,7 @@ calibrated against the matched null traits of 16_branch_tests.py, in
   genomes / 1KP transcriptomes (independent species) / genomes without the leading families;
 plus a within-order permutation test (genomes, orders containing both states).
 Output: results/regulators/checks.tsv and checks_summary.txt
-Usage: python3 18_regulator_checks.py [n_perm]
+Usage: python3 18_regulator_checks.py [n_perm] [trait ...]   (traits default to the leaf traits)
 """
 import pathlib, sys
 import numpy as np, pandas as pd
@@ -16,7 +16,9 @@ from statsmodels.stats.multitest import multipletests
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 RES = ROOT / "results/regulators"
 N_PERM = int(sys.argv[1]) if len(sys.argv) > 1 else 2000
-TRAITS = ["dissected_angio", "compound_angio", "divided_angio", "fractal_angio", "fractal"]
+DEFAULT = ["dissected_angio", "compound_angio", "divided_angio", "fractal_angio", "fractal"]
+TRAITS = sys.argv[2:] or DEFAULT
+SUFFIX = "" if TRAITS == DEFAULT else "_" + "_".join(TRAITS)[:60]
 cn = pd.read_csv(RES / "copy_number.tsv", sep="\t").set_index("sp")
 st = pd.read_csv(ROOT / "data/processed/species_table.tsv", sep="\t").set_index("sp")
 rng = np.random.default_rng(5)
@@ -56,8 +58,8 @@ for trait in TRAITS:
 res = pd.DataFrame(rows, columns=["trait", "subclade", "z_genomes", "p_genomes", "z_transcriptomes", "p_transcriptomes",
                                   "left_out_families", "z_genomes_leftout", "p_genomes_leftout", "n_orders", "p_within_order"])
 res["q_genomes"] = multipletests(res.p_genomes.fillna(1), method="fdr_bh")[1]  # across all traits x subclades
-res = res.sort_values("p_genomes"); res.to_csv(RES / "checks.tsv", sep="\t", index=False)
-lines = [f"{len(res)} tests (5 traits x {cn.shape[1]} subclades); copy number relative to background duplication level",
+res = res.sort_values("p_genomes"); res.to_csv(RES / f"checks{SUFFIX}.tsv", sep="\t", index=False)
+lines = [f"{len(res)} tests ({len(TRAITS)} traits x {cn.shape[1]} subclades); copy number relative to background duplication level",
          f"q<0.1 (genomes, BH over all tests): {(res.q_genomes < 0.1).sum()}", "",
          res.head(12).round(4).to_string(index=False)]
-(RES / "checks_summary.txt").write_text("\n".join(lines) + "\n"); print("\n".join(lines))
+(RES / f"checks{SUFFIX}_summary.txt").write_text("\n".join(lines) + "\n"); print("\n".join(lines))
