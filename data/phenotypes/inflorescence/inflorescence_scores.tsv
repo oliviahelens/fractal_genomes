@@ -1,0 +1,1054 @@
+sp	species	infl_type	branching_order	determinacy	confidence	note	family	class
+MTII	Acorus americanus	simple_indeterminate	1	indeterminate	high	spadix on leaf-like scape with leaf-like spathe	Acoraceae	Magnoliopsida
+NGCA030737845	Acorus calamus	simple_indeterminate	1	indeterminate	high	spadix on leaf-like scape with leaf-like spathe	Acoraceae	Magnoliopsida
+NGCA030737835	Acorus gramineus	simple_indeterminate	1	indeterminate	high	slender spadix on leaf-like scape with leaf-like spathe	Acoraceae	Magnoliopsida
+DWZT	Sagittaria latifolia	simple_indeterminate	1	indeterminate	medium	raceme of 2-15 whorls of 3 flowers, rarely paniculate at base	Alismataceae	Magnoliopsida
+MFIN	Pistia stratiotes	simple_indeterminate	1	indeterminate	medium	small spadix enclosed in spathe; 1 female flower below whorl of male flowers	Araceae	Magnoliopsida
+NGCA902729315	Spirodela intermedia	simple_indeterminate	1	indeterminate	low	flowering rare; highly reduced spadix-like group of 2 staminate and 1 pistillate flower in membranous spathe	Araceae	Magnoliopsida
+spo	Spirodela polyrhiza	simple_indeterminate	1	indeterminate	low	flowering rare; highly reduced spadix-like group of 2 staminate and 1 pistillate flower in membranous spathe	Araceae	Magnoliopsida
+NGCF029677425	Wolffia australiana	simple_indeterminate	1	indeterminate	low	flowering rare; reduced inflorescence of 1 staminate and 1 pistillate flower in frond cavity	Araceae	Magnoliopsida
+COCP	Triglochin maritima	simple_indeterminate	1	indeterminate	high	elongate spike-like ebracteate raceme on scape	Juncaginaceae	Magnoliopsida
+BYQM	Posidonia australis	compound	2	indeterminate	medium	2-4 or more bracteate 3-5-flowered spikes arranged racemosely on peduncle	Posidoniaceae	Magnoliopsida
+zosmarina	Zostera marina	simple_indeterminate	1	indeterminate	medium	flattened spadix enclosed in leaf-sheath spathe; generative shoot bears several spathes	Zosteraceae	Magnoliopsida
+atr	Amborella trichopoda	cymose	2	determinate	medium	axillary few-flowered branched cymes	Amborellaceae	Magnoliopsida
+TQKZ	Angelica archangelica	compound	2	indeterminate	high	large compound umbel of 20-40 rays	Apiaceae	Magnoliopsida
+NGCF009905375	Apium graveolens	compound	2	indeterminate	high	compound umbels, short-pedunculate, 4-12 rays	Apiaceae	Magnoliopsida
+WEQK	Centella asiatica	simple_indeterminate	1	indeterminate	high	axillary simple umbel of 2-4 subsessile flowers	Apiaceae	Magnoliopsida
+dca	Daucus carota	compound	2	indeterminate	high	compound umbel with many rays and pinnatifid bracts	Apiaceae	Magnoliopsida
+CWYJ	Heracleum lanatum	compound	2	indeterminate	high	large compound umbel of 15-30 rays	Apiaceae	Magnoliopsida
+NGCA030848705	Heracleum sosnowskyi	compound	2	indeterminate	high	very large compound umbel of many rays	Apiaceae	Magnoliopsida
+JBYE	Hedera helix	compound	2	indeterminate	medium	globose simple umbels arranged in terminal racemes or small panicles	Araliaceae	Magnoliopsida
+OINM	Hydrocotyle umbellata	simple_indeterminate	1	indeterminate	high	simple many-flowered umbel on long peduncle, occasionally proliferous	Araliaceae	Magnoliopsida
+EDBB	Polyscias fruticosa	compound	3	indeterminate	medium	large terminal panicle of umbellules, decompound	Araliaceae	Magnoliopsida
+MVSE	Griselinia littoralis	compound	2	indeterminate	medium	axillary panicles (male) or racemes (female)	Griseliniaceae	Magnoliopsida
+QIKZ	Griselinia racemosa	simple_indeterminate	1	indeterminate	low	axillary racemes, male sometimes branched	Griseliniaceae	Magnoliopsida
+SBZH	Pennantia corymbosa	compound	2	indeterminate	low	terminal corymbose panicles of small flowers	Pennantiaceae	Magnoliopsida
+SALZ	Pittosporum resiniferum	compound	2	indeterminate	low	terminal corymbose or umbel-like clusters; genus-level inference	Pittosporaceae	Magnoliopsida
+NGCA963454935	Ilex paraguariensis	cymose	2	determinate	low	axillary fascicled cymes; male dichasia 3-11-flowered, female 1-3-flowered	Aquifoliaceae	Magnoliopsida
+ASMV	Ilex vomitoria	cymose	1	determinate	medium	fascicled axillary cymes; male 1-3-flowered, female mostly 1-flowered	Aquifoliaceae	Magnoliopsida
+QACK	Helwingia japonica	cymose	1	determinate	medium	epiphyllous umbel-like cymes on leaf midrib; male 4-20, female 1-4 flowers	Helwingiaceae	Magnoliopsida
+calsi	Calamus simplicifolius	compound	3	indeterminate	medium	long flagellate inflorescence with partial inflorescences bearing rachillae; branched to 2-3 orders	Arecaceae	Magnoliopsida
+QGLJ	Cocos nucifera	compound	2	indeterminate	high	interfoliar, branched to 1 order; rachillae bearing basal triads and distal male flowers	Arecaceae	Magnoliopsida
+egu	Elaeis guineensis	compound	2	indeterminate	high	unisexual interfoliar inflorescences branched to 1 order; dense finger-like rachillae	Arecaceae	Magnoliopsida
+NSPR	Nypa fruticans	compound	3	indeterminate	medium	erect, branched to several orders; terminal head of female flowers, lateral catkin-like male rachillae	Arecaceae	Magnoliopsida
+NGCF051530095	Phoenix dactylifera	compound	2	indeterminate	high	interfoliar, branched to 1 order; many rachillae bearing flowers	Arecaceae	Magnoliopsida
+HWUP	Sabal bermudana	compound	3	indeterminate	medium	arching interfoliar panicle branched to 3 orders	Arecaceae	Magnoliopsida
+HXJE	Serenoa repens	compound	3	indeterminate	medium	interfoliar panicle branched to 2-3 orders	Arecaceae	Magnoliopsida
+PRFO	Agapanthus africanus	simple_indeterminate	1	indeterminate	high	many-flowered umbel (pseudo-umbel) on tall scape	Amaryllidaceae	Magnoliopsida
+KBXS	Allium commutatum	simple_indeterminate	1	indeterminate	high	dense many-flowered spherical umbel, no bulbils	Amaryllidaceae	Magnoliopsida
+asa	Allium sativum	simple_indeterminate	1	indeterminate	medium	umbel of few often sterile flowers mixed with bulbils; long-beaked spathe	Amaryllidaceae	Magnoliopsida
+LDME	Amaryllis belladonna	simple_indeterminate	1	indeterminate	high	umbel of 6-12 flowers on solid scape	Amaryllidaceae	Magnoliopsida
+XEUV	Narcissus viridiflorus	simple_indeterminate	1	indeterminate	medium	umbel of 2-5 green flowers on scape, rarely 1	Amaryllidaceae	Magnoliopsida
+DMIN	Phycella cyrtanthoides	simple_indeterminate	1	indeterminate	medium	umbel of 4-12 tubular flowers on scape	Amaryllidaceae	Magnoliopsida
+JDTY	Rhodophiala pratensis	simple_indeterminate	1	indeterminate	medium	umbel of 2-5 flowers on scape	Amaryllidaceae	Magnoliopsida
+ZKPF	Traubia modesta	simple_indeterminate	1	indeterminate	medium	umbel of few to several white flowers on scape	Amaryllidaceae	Magnoliopsida
+DPFW	Zephyranthes treatiae	solitary	0	determinate	high	single erect flower terminal on scape	Amaryllidaceae	Magnoliopsida
+KXSK	Agave tequilana	compound	3	indeterminate	medium	tall panicle with 20-25 lateral branches ending in umbellate flower clusters	Asparagaceae	Magnoliopsida
+FGRF	Asparagus densiflorus	simple_indeterminate	1	indeterminate	high	axillary simple many-flowered racemes	Asparagaceae	Magnoliopsida
+aof	Asparagus officinalis	solitary	0	determinate	medium	flowers solitary or 2-3 at nodes of branched cladode-bearing stems	Asparagaceae	Magnoliopsida
+IXEM	Brodiaea sierrae	simple_indeterminate	1	indeterminate	high	loose umbel of few to several flowers on scape	Asparagaceae	Magnoliopsida
+PLBZ	Chlorogalum pomeridianum	compound	3	indeterminate	medium	open much-branched panicle on tall scape	Asparagaceae	Magnoliopsida
+UZXL	Disporopsis pernyi	solitary	0	determinate	medium	flowers solitary, rarely 2-3, in leaf axils, pendent	Asparagaceae	Magnoliopsida
+SVTS	Drimia altissima	simple_indeterminate	1	indeterminate	high	tall dense many-flowered raceme	Asparagaceae	Magnoliopsida
+CMCY	Hesperaloe parviflora	compound	2	indeterminate	medium	sparingly branched panicle or raceme; flowers 2-6 per node	Asparagaceae	Magnoliopsida
+MUMD	Lomandra longifolia	compound	2	indeterminate	medium	branched spike-like panicle with sessile flower clusters along branches	Asparagaceae	Magnoliopsida
+XFJG	Maianthemum canadense	simple_indeterminate	1	indeterminate	high	terminal raceme of 10-25 flowers	Asparagaceae	Magnoliopsida
+HOKG	Nolina atopocarpa	compound	3	indeterminate	low	panicle with compound lateral branches; genus-level inference	Asparagaceae	Magnoliopsida
+RQZP	Nolina bigelovii	compound	3	indeterminate	medium	large panicle with compound branches bearing many small flowers	Asparagaceae	Magnoliopsida
+TCYS	Peliosanthes minor	simple_indeterminate	1	indeterminate	medium	raceme with 1-several flowers per bract	Asparagaceae	Magnoliopsida
+MVRF	Sansevieria trifasciata	simple_indeterminate	1	indeterminate	high	simple spike-like raceme with flowers in fascicles along axis	Asparagaceae	Magnoliopsida
+KOFB	Urginea maritima	simple_indeterminate	1	indeterminate	high	tall dense many-flowered raceme	Asparagaceae	Magnoliopsida
+YBML	Yucca brevifolia	compound	2	indeterminate	medium	dense compact ovoid panicle	Asparagaceae	Magnoliopsida
+ICNN	Yucca filamentosa	compound	2	indeterminate	high	tall open panicle, branches bearing pendent flowers	Asparagaceae	Magnoliopsida
+JVBR	Aloe vera	compound	2	indeterminate	low	raceme 60-90 cm, simple or with 1-2(-3) branches	Asphodelaceae	Magnoliopsida
+WTDE	Johnsonia pubescens	simple_indeterminate	1	indeterminate	medium	dense terminal spike with large imbricate papery bracts on scape	Asphodelaceae	Magnoliopsida
+FCEL	Phormium tenax	compound	2	indeterminate	medium	tall panicle, branches bearing many tubular flowers	Asphodelaceae	Magnoliopsida
+EMJJ	Borya sphaerocephala	simple_indeterminate	1	indeterminate	medium	dense globose head of flowers on scape, subtended by bracts	Boryaceae	Magnoliopsida
+NGCA029216955	Iris pallida	cymose	2	determinate	medium	stem with 2-3 short branches each ending in rhipidium of 2-3 flowers in spathes	Iridaceae	Magnoliopsida
+LTZF	Sisyrinchium angustifolium	cymose	2	determinate	medium	branched flattened stem bearing 2 or more rhipidia of few flowers in spathes	Iridaceae	Magnoliopsida
+NGCA002786265	Apostasia shenzhenica	simple_indeterminate	1	indeterminate	medium	terminal nodding raceme, sometimes with 1-2 branches	Orchidaceae	Magnoliopsida
+NGCF001605985	Dendrobium catenatum	simple_indeterminate	1	indeterminate	high	short racemes of 2-3 flowers from nodes of leafless canes	Orchidaceae	Magnoliopsida
+NGCA019925795	Dendrobium chrysotoxum	simple_indeterminate	1	indeterminate	high	pendulous many-flowered raceme	Orchidaceae	Magnoliopsida
+NGCA062074677	Dendrobium moniliforme	simple_indeterminate	1	indeterminate	medium	racemes of 1-3 flowers from upper nodes of old stems	Orchidaceae	Magnoliopsida
+NGCA022539455	Dendrobium nobile	simple_indeterminate	1	indeterminate	medium	racemes of 1-4 flowers from nodes of leafless stems	Orchidaceae	Magnoliopsida
+NGCA040670175	Dendrobium thyrsiflorum	simple_indeterminate	1	indeterminate	high	dense pendulous many-flowered raceme	Orchidaceae	Magnoliopsida
+XZME	Drakaea elastica	solitary	0	determinate	high	single flower terminal on slender scape	Orchidaceae	Magnoliopsida
+VTUS	Goodyera pubescens	simple_indeterminate	1	indeterminate	high	dense cylindrical terminal spike-like raceme	Orchidaceae	Magnoliopsida
+LELS	Haemaria discolor	simple_indeterminate	1	indeterminate	high	erect terminal raceme	Orchidaceae	Magnoliopsida
+CNTZ	Oncidium sphacelatum	compound	2	indeterminate	medium	tall branched many-flowered panicle	Orchidaceae	Magnoliopsida
+NGCF001263595	Phalaenopsis equestris	simple_indeterminate	1	indeterminate	medium	arching many-flowered raceme, sometimes branched	Orchidaceae	Magnoliopsida
+MTHW	Platanthera clavellata	simple_indeterminate	1	indeterminate	high	short terminal raceme of 5-15 flowers	Orchidaceae	Magnoliopsida
+NGCA039583875	Platanthera guangdongensis	simple_indeterminate	1	indeterminate	low	terminal raceme; scored from genus	Orchidaceae	Magnoliopsida
+NGCA039513925	Platanthera zijinensis	simple_indeterminate	1	indeterminate	low	terminal raceme; scored from genus	Orchidaceae	Magnoliopsida
+vpl	Vanilla planifolia	simple_indeterminate	1	indeterminate	high	short axillary racemes of up to 20 flowers	Orchidaceae	Magnoliopsida
+RDYY	Cyanastrum cordifolium	simple_indeterminate	1	indeterminate	low	few-flowered raceme on scape; genus-level inference	Tecophilaeaceae	Magnoliopsida
+KYNE	Cyanella orchidiformis	compound	2	indeterminate	medium	lax branched raceme (sparsely branched panicle)	Tecophilaeaceae	Magnoliopsida
+SART	Xeronema callistemon	simple_indeterminate	1	indeterminate	high	dense one-sided bottlebrush raceme	Xeronemataceae	Magnoliopsida
+TPEM	Platyspermation crassifolium	simple_indeterminate	1	indeterminate	low	axillary few-flowered racemes or fascicles; family-level inference	Alseuosmiaceae	Magnoliopsida
+GIOY	Corokia cotoneaster	solitary	0	determinate	medium	flowers solitary or 2-4 at tips of short branchlets	Argophyllaceae	Magnoliopsida
+GUMF	Anthemis tinctoria	simple_indeterminate	1	indeterminate	high	capitula solitary on long peduncles	Asteraceae	Magnoliopsida
+XRCX	Aster tataricus	compound	3	indeterminate	high	many capitula in compound corymbs	Asteraceae	Magnoliopsida
+NGCF021521415	Bidens hawaiensis	compound	3	indeterminate	low	capitula in open corymbose cymose arrays of several to many heads	Asteraceae	Magnoliopsida
+CFRN	Carthamus lanatus	simple_indeterminate	1	indeterminate	medium	capitula solitary at ends of branches	Asteraceae	Magnoliopsida
+NGCA030169165	Centaurea solstitialis	simple_indeterminate	1	indeterminate	medium	capitula borne singly at tips of many branches	Asteraceae	Magnoliopsida
+JNKW	Cicerbita plumieri	compound	3	indeterminate	medium	many capitula in corymbose panicle	Asteraceae	Magnoliopsida
+NGCA023525715	Cichorium intybus	compound	2	indeterminate	medium	capitula sessile in clusters of 1-3 along branches and terminal	Asteraceae	Magnoliopsida
+MHYG	Conyza canadensis	compound	3	indeterminate	high	hundreds of small capitula in large elongate panicle	Asteraceae	Magnoliopsida
+NGCF001531365	Cynara cardunculus	simple_indeterminate	1	indeterminate	high	large capitula solitary terminal on stem and branches	Asteraceae	Magnoliopsida
+NGCA039602395	Deinandra increscens	compound	3	indeterminate	low	capitula in open corymbiform to paniculiform arrays	Asteraceae	Magnoliopsida
+eca	Erigeron canadensis	compound	3	indeterminate	high	hundreds of small capitula in large elongate panicle	Asteraceae	Magnoliopsida
+YRBQ	Flaveria angustifolia	compound	3	indeterminate	low	small capitula in corymbose cymose arrays; genus-level inference	Asteraceae	Magnoliopsida
+JEPE	Flaveria bidentis	compound	3	indeterminate	medium	small capitula in tight glomerules arranged in scorpioid cymiform arrays	Asteraceae	Magnoliopsida
+JYMN	Flaveria brownii	compound	3	indeterminate	low	capitula in glomerules in corymbiform arrays	Asteraceae	Magnoliopsida
+BIDT	Flaveria cronquistii	compound	3	indeterminate	low	capitula in corymbose cymose arrays; genus-level inference	Asteraceae	Magnoliopsida
+QXWF	Flaveria kochiana	compound	3	indeterminate	low	capitula in glomerules in cymose arrays; genus-level inference	Asteraceae	Magnoliopsida
+NVSO	Flaveria palmeri	compound	3	indeterminate	low	capitula in glomerules in corymbiform cymes; genus-level inference	Asteraceae	Magnoliopsida
+AQZD	Flaveria pringlei	compound	3	indeterminate	low	capitula in loose corymbose cymes; genus-level inference	Asteraceae	Magnoliopsida
+LYPZ	Flaveria pubescens	compound	3	indeterminate	low	capitula in congested cymose arrays; genus-level inference	Asteraceae	Magnoliopsida
+UYED	Flaveria sonorensis	compound	3	indeterminate	low	capitula in glomerules in cymose arrays; genus-level inference	Asteraceae	Magnoliopsida
+ZCUA	Flaveria trinervia	compound	2	indeterminate	medium	1-2-flowered capitula in dense sessile axillary glomerules	Asteraceae	Magnoliopsida
+HXCD	Flaveria vaginata	compound	3	indeterminate	low	capitula in dense glomerules in cymose arrays; genus-level inference	Asteraceae	Magnoliopsida
+DUNJ	Helenium autumnale	compound	3	indeterminate	medium	many capitula in leafy paniculiform-corymbiform arrays	Asteraceae	Magnoliopsida
+han	Helianthus annuus	simple_indeterminate	1	indeterminate	medium	capitula solitary, 1 in cultivars, 1-9 on branches in wild plants	Asteraceae	Magnoliopsida
+NGCA047456115	Helianthus anomalus	simple_indeterminate	1	indeterminate	medium	capitula 1-few, borne singly on long peduncles	Asteraceae	Magnoliopsida
+NGCA052426805	Helianthus debilis	simple_indeterminate	1	indeterminate	medium	capitula borne singly on long peduncles	Asteraceae	Magnoliopsida
+NGCA980990915	Helichrysum odoratissimum	compound	3	indeterminate	medium	small capitula in dense terminal compound corymbs	Asteraceae	Magnoliopsida
+AFQQ	Inula helenium	compound	2	indeterminate	medium	few large capitula in loose corymb	Asteraceae	Magnoliopsida
+RFSD	Lactuca graminifolia	compound	3	indeterminate	medium	capitula in open paniculiform arrays	Asteraceae	Magnoliopsida
+NGCF052625555	Lactuca saligna	compound	2	indeterminate	medium	capitula sessile or short-stalked along branches of narrow spike-like panicle	Asteraceae	Magnoliopsida
+lsa	Lactuca sativa	compound	3	indeterminate	medium	many capitula in dense corymbose panicle	Asteraceae	Magnoliopsida
+NGCF051521515	Lactuca serriola	compound	3	indeterminate	high	many capitula in large pyramidal panicle	Asteraceae	Magnoliopsida
+NGCF052849685	Lactuca virosa	compound	3	indeterminate	high	many capitula in large pyramidal panicle	Asteraceae	Magnoliopsida
+DOVJ	Leontopodium alpinum	compound	2	indeterminate	medium	2-12 capitula in dense terminal cluster surrounded by woolly bract-leaves	Asteraceae	Magnoliopsida
+OAGK	Matricaria matricarioides	simple_indeterminate	1	indeterminate	medium	discoid capitula solitary at branch tips on short peduncles	Asteraceae	Magnoliopsida
+NGCA051903795	Mikania cordata	compound	3	indeterminate	medium	4-flowered capitula in axillary and terminal corymbose panicles	Asteraceae	Magnoliopsida
+NGCA009363875	Mikania micrantha	compound	3	indeterminate	medium	4-flowered capitula in axillary and terminal corymbose panicles	Asteraceae	Magnoliopsida
+NGCF046630445	Rutidosis leptorrhynchoides	simple_indeterminate	1	indeterminate	medium	capitula solitary at ends of long peduncles	Asteraceae	Magnoliopsida
+BMSE	Senecio rowleyanus	simple_indeterminate	1	indeterminate	medium	capitula solitary or 2-3 on long peduncles	Asteraceae	Magnoliopsida
+EYKJ	Silybum marianum	simple_indeterminate	1	indeterminate	high	large capitula solitary terminal on stem and branches	Asteraceae	Magnoliopsida
+NGCA023525975	Smallanthus sonchifolius	compound	2	indeterminate	medium	capitula in terminal corymbose groups of 3-5	Asteraceae	Magnoliopsida
+TEZA	Solidago canadensis	compound	3	indeterminate	high	many capitula in pyramidal panicle with secund recurved branches	Asteraceae	Magnoliopsida
+NGCA030867185	Tagetes erecta	simple_indeterminate	1	indeterminate	high	capitula solitary on long swollen peduncles	Asteraceae	Magnoliopsida
+NGCA059696495	Tanacetum cinerariifolium	simple_indeterminate	1	indeterminate	high	capitula solitary on long peduncles	Asteraceae	Magnoliopsida
+NGCA026074375	Tanacetum coccineum	simple_indeterminate	1	indeterminate	high	capitula solitary on long stems	Asteraceae	Magnoliopsida
+DUQG	Tanacetum parthenium	compound	3	indeterminate	medium	5-30 capitula in lax compound corymbs	Asteraceae	Magnoliopsida
+NGCA047496595	Taraxacum kok-saghyz	simple_indeterminate	1	indeterminate	high	single capitulum on hollow scape	Asteraceae	Magnoliopsida
+KFZY	Tragopogon castellanus	simple_indeterminate	1	indeterminate	high	capitula solitary at ends of long peduncles	Asteraceae	Magnoliopsida
+DDRL	Tragopogon dubius	simple_indeterminate	1	indeterminate	high	capitula solitary at ends of inflated peduncles	Asteraceae	Magnoliopsida
+KGJF	Tragopogon porrifolius	simple_indeterminate	1	indeterminate	high	capitula solitary at ends of inflated peduncles	Asteraceae	Magnoliopsida
+FUPX	Tragopogon pratensis	simple_indeterminate	1	indeterminate	high	capitula solitary at ends of long peduncles	Asteraceae	Magnoliopsida
+UBLN	Xanthium strumarium	compound	2	indeterminate	medium	staminate capitula in terminal spike-like clusters, pistillate burs in axillary clusters	Asteraceae	Magnoliopsida
+NGCA062016112	Campanula americana	simple_indeterminate	1	indeterminate	high	elongate terminal spike-like raceme, flowers 1-3 per bract axil	Campanulaceae	Magnoliopsida
+IZLO	Lobelia siphilitica	simple_indeterminate	1	indeterminate	high	dense leafy-bracted terminal raceme	Campanulaceae	Magnoliopsida
+IHPC	Platycodon grandiflorus	solitary	0	determinate	medium	flowers solitary terminal or 2-few in lax terminal group	Campanulaceae	Magnoliopsida
+IXVJ	Menyanthes trifoliata	simple_indeterminate	1	indeterminate	high	raceme of 10-20 flowers on long scape	Menyanthaceae	Magnoliopsida
+AUIP	Phelline lucida	simple_indeterminate	1	indeterminate	low	axillary racemes of small unisexual flowers; genus-level inference	Phellinaceae	Magnoliopsida
+FXGI	Stylidium adnatum	simple_indeterminate	1	indeterminate	low	raceme of small white flowers on scape; genus-level inference	Stylidiaceae	Magnoliopsida
+FZJL	Austrobaileya scandens	solitary	0	determinate	high	flowers solitary in leaf axils, pendent	Austrobaileyaceae	Magnoliopsida
+VZCI	Illicium floridanum	solitary	0	determinate	high	flowers solitary (rarely 2-3) axillary	Schisandraceae	Magnoliopsida
+ROAP	Illicium parviflorum	solitary	0	determinate	high	flowers solitary axillary or in small clusters	Schisandraceae	Magnoliopsida
+NWMY	Kadsura heteroclita	solitary	0	determinate	high	flowers solitary in leaf axils	Schisandraceae	Magnoliopsida
+QUTB	Aextoxicon punctatum	simple_indeterminate	1	indeterminate	medium	short axillary racemes, dioecious	Aextoxicaceae	Magnoliopsida
+HAEU	Berberidopsis beckleri	simple_indeterminate	1	indeterminate	low	short few-flowered axillary or terminal racemes, sometimes flowers solitary	Berberidopsidaceae	Magnoliopsida
+NGCA019722365	Lithospermum erythrorhizon	cymose	1	determinate	medium	leafy-bracteate terminal scorpioid cymes on stem and branches	Boraginaceae	Magnoliopsida
+DKFZ	Mertensia paniculata	cymose	3	determinate	medium	loose terminal panicle-like cluster of several branched scorpioid cymes	Boraginaceae	Magnoliopsida
+EMAL	Ehretia acuminata	compound	3	mixed	medium	terminal and axillary thyrsoid panicles of small cymes, 8-15 cm	Ehretiaceae	Magnoliopsida
+XVRU	Heliotropium calcicola	cymose	1	determinate	low	single bracteate scorpioid cyme; genus-level (Euploca) inference	Heliotropiaceae	Magnoliopsida
+OUER	Heliotropium convolvulaceum	solitary	0	determinate	medium	large flowers solitary, extra-axillary along stems	Heliotropiaceae	Magnoliopsida
+OEKO	Heliotropium filiforme	cymose	1	determinate	low	single bracteate scorpioid cyme; genus-level (Euploca) inference	Heliotropiaceae	Magnoliopsida
+ABEH	Heliotropium greggii	cymose	1	determinate	low	terminal few-flowered bracteate scorpioid cyme	Heliotropiaceae	Magnoliopsida
+NIGS	Heliotropium karwinskyi	cymose	1	determinate	low	single bracteate scorpioid cyme; genus-level (Euploca) inference	Heliotropiaceae	Magnoliopsida
+MZOB	Heliotropium mendocinum	cymose	1	determinate	low	terminal bracteate scorpioid cyme; genus-level (Euploca) inference	Heliotropiaceae	Magnoliopsida
+IDGE	Heliotropium racemosum	cymose	1	determinate	low	elongate bracteate scorpioid cyme; genus-level (Euploca) inference	Heliotropiaceae	Magnoliopsida
+DIHD	Heliotropium tenellum	cymose	1	determinate	low	lax few-flowered leafy-bracteate scorpioid cyme, flowers appearing solitary	Heliotropiaceae	Magnoliopsida
+JWEY	Heliotropium tenuifolium	cymose	1	determinate	low	single bracteate scorpioid cyme; genus-level (Euploca) inference	Heliotropiaceae	Magnoliopsida
+MDJK	Heliotropium texanum	cymose	1	determinate	low	terminal bracteate scorpioid cyme; genus-level (Euploca) inference	Heliotropiaceae	Magnoliopsida
+YQIJ	Phacelia campanularia	cymose	2	determinate	medium	loose few-flowered helicoid cymes, usually several per stem	Hydrophyllaceae	Magnoliopsida
+SMUR	Lennoa madreporoides	cymose	2	determinate	low	dense coral-like cluster of compact cymes on fleshy stem	Lennoaceae	Magnoliopsida
+HANM	Pholisma arenarium	compound	2	mixed	low	dense spike-like thyrse of compact cymes on fleshy stem	Lennoaceae	Magnoliopsida
+HYZL	Akania lucens	compound	2	indeterminate	low	terminal and axillary panicles 10-30 cm	Akaniaceae	Magnoliopsida
+DZTK	Batis maritima	simple_indeterminate	1	indeterminate	high	axillary cone-like catkin spikes, dioecious	Bataceae	Magnoliopsida
+aar	Aethionema arabicum	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+NGCA964263825	Arabidopsis arenicola	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+NGCA905216605	Arabidopsis arenosa	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+aly	Arabidopsis lyrata	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+NGCA019202805	Arabidopsis suecica	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+ath	Arabidopsis thaliana	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+TZWR	Arabis alpina	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+NGCA964264145	Arabis caerulea	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+NGCA964264135	Arabis ciliata	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+bca	Brassica carinata	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+NGCA003260655	Brassica cretica	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+NGCA062043729	Brassica fruticulosa	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+bna	Brassica napus	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+IPWB	Brassica nigra	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+bol	Brassica oleracea	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+bra	Brassica rapa	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+NGCF030686135	Camelina sativa	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+cru	Capsella rubella	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+NGCA056512385	Cardamine amara	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+chi	Cardamine hirsuta	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+NGCA964263995	Cardamine resedifolia	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+CSUV	Cochlearia officinalis	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+NGCA062020486	Descurainia sophia	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+HABV	Draba aizoides	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+UVQL	Draba magellanica	simple_indeterminate	1	indeterminate	medium	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+LAPO	Draba oligosperma	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+NGCA932364175	Eruca vesicaria	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+NGCA060229225	Eutrema heterophyllum	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+esa	Eutrema salsugineum	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+NGCA902728155	Microthlaspi erraticum	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+NGCA964264125	Noccaea brachypetala	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+NGCA964264115	Noccaea rotundifolia	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+NGCF000801105	Raphanus sativus	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+spa	Schrenkiella parvula	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+NGCA012274485	Sinapis alba	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+NGCA056508005	Thlaspi arvense	simple_indeterminate	1	indeterminate	high	ebracteate raceme, corymbose at anthesis, elongating in fruit	Brassicaceae	Magnoliopsida
+cpa	Carica papaya	cymose	3	determinate	low	male: long pendulous axillary cymose panicles; female: 1-few-flowered axillary cymes	Caricaceae	Magnoliopsida
+LVUS	Cleome violacea	simple_indeterminate	1	indeterminate	medium	terminal leafy-bracteate raceme	Cleomaceae	Magnoliopsida
+tha	Tarenaya hassleriana	simple_indeterminate	1	indeterminate	high	terminal bracteate raceme elongating in fruit	Cleomaceae	Magnoliopsida
+UAXP	Gyrostemon ramulosus	solitary	0	determinate	medium	unisexual flowers solitary in leaf axils	Gyrostemonaceae	Magnoliopsida
+JOIS	Koeberlinia spinosa	simple_indeterminate	1	indeterminate	medium	short axillary racemes of 2-10 flowers	Koeberliniaceae	Magnoliopsida
+CRNC	Limnanthes douglasii	solitary	0	indeterminate	high	flowers solitary in leaf axils on long pedicels	Limnanthaceae	Magnoliopsida
+CZPV	Moringa oleifera	compound	3	indeterminate	medium	large axillary drooping much-branched panicles	Moringaceae	Magnoliopsida
+SWPE	Reseda odorata	simple_indeterminate	1	indeterminate	high	terminal spike-like raceme	Resedaceae	Magnoliopsida
+MYZV	Tropaeolum peregrinum	solitary	0	indeterminate	high	flowers solitary in leaf axils on long pedicels	Tropaeolaceae	Magnoliopsida
+IWMW	Buxus sempervirens	cymose	1	determinate	medium	axillary glomerules: terminal female flower surrounded by sessile male flowers	Buxaceae	Magnoliopsida
+SJEV	Canella winterana	compound	3	mixed	medium	terminal subcorymbose panicle composed of dichotomously branched cymes	Canellaceae	Magnoliopsida
+WKSU	Drimys winteri	cymose	2	determinate	low	umbel-like cymose clusters (pseudumbels) of long-pedicelled flowers, simple or compound	Winteraceae	Magnoliopsida
+NGCF043159265	Tasmannia lanceolata	simple_indeterminate	1	indeterminate	low	pseudoterminal umbel-like fascicles of pedicelled flowers in bract axils; apex continues vegetatively	Winteraceae	Magnoliopsida
+GJNX	Cypselea humifusa	solitary	0	indeterminate	medium	tiny flowers solitary in leaf axils of prostrate stems	Aizoaceae	Magnoliopsida
+BJKT	Delosperma echinatum	solitary	0	determinate	medium	flowers solitary, terminal on short branches	Aizoaceae	Magnoliopsida
+HZTS	Sesuvium portulacastrum	solitary	0	indeterminate	high	flowers solitary in leaf axils	Aizoaceae	Magnoliopsida
+EDIT	Sesuvium verrucosum	solitary	0	indeterminate	high	flowers solitary (rarely 2-3) in leaf axils	Aizoaceae	Magnoliopsida
+TNVE	Trianthema portulacastrum	solitary	0	indeterminate	high	flowers solitary, sessile in leaf axils, partly hidden by petiole base	Aizoaceae	Magnoliopsida
+BERS	Zaleya pentandra	cymose	1	determinate	medium	sessile flowers in few-flowered axillary clusters (contracted cymes)	Aizoaceae	Magnoliopsida
+PDQH	Aerva lanata	simple_indeterminate	1	indeterminate	high	dense sessile woolly spikes, solitary or clustered in leaf axils	Amaranthaceae	Magnoliopsida
+HDSY	Aerva persica	compound	2	indeterminate	medium	dense woolly spikes aggregated into terminal leafless panicles	Amaranthaceae	Magnoliopsida
+ZBPY	Alternanthera brasiliana	compound	2	indeterminate	medium	pedunculate globose to cylindric heads/spikes arranged in terminal panicles	Amaranthaceae	Magnoliopsida
+OHKC	Alternanthera caracasana	simple_indeterminate	1	indeterminate	medium	sessile axillary heads (short spikes)	Amaranthaceae	Magnoliopsida
+OYST	Alternanthera sessilis	simple_indeterminate	1	indeterminate	high	sessile axillary heads (short spikes), 1-5 per axil	Amaranthaceae	Magnoliopsida
+EYRD	Alternanthera tenella	simple_indeterminate	1	indeterminate	high	sessile axillary heads (short spikes)	Amaranthaceae	Magnoliopsida
+XSSD	Amaranthus cruentus	compound	3	mixed	high	large terminal panicle of spike-like branches bearing cymose glomerules	Amaranthaceae	Magnoliopsida
+amhyb	Amaranthus hybridus	compound	3	mixed	high	terminal panicle of spike-like branches bearing cymose glomerules	Amaranthaceae	Magnoliopsida
+NGCA977020195	Amaranthus hypochondriacus	compound	3	mixed	high	large terminal panicle of spike-like branches bearing cymose glomerules	Amaranthaceae	Magnoliopsida
+NGCF026212465	Amaranthus tricolor	compound	2	mixed	medium	axillary glomerules and a terminal mostly unbranched spike of cymose glomerules	Amaranthaceae	Magnoliopsida
+ONLQ	Atriplex hortensis	compound	3	mixed	medium	glomerules in terminal and axillary spikes forming panicles	Amaranthaceae	Magnoliopsida
+AAXJ	Atriplex prostrata	compound	3	mixed	medium	glomerules in interrupted spikes, terminal and axillary, forming panicles	Amaranthaceae	Magnoliopsida
+CBJR	Atriplex rosea	compound	2	mixed	low	staminate glomerules in terminal spikes; pistillate flowers in axillary clusters	Amaranthaceae	Magnoliopsida
+FVXD	Beta maritima	compound	3	mixed	high	large leafy panicle; flowers in 2-5-flowered glomerules along spike-like branches	Amaranthaceae	Magnoliopsida
+bvu	Beta vulgaris	compound	3	mixed	high	large leafy panicle; flowers in 2-5-flowered glomerules along spike-like branches	Amaranthaceae	Magnoliopsida
+NGCA044505025	Bienertia sinuspersici	cymose	1	determinate	low	flowers 1-3 in small axillary clusters (cymules) in axils of upper leaves	Amaranthaceae	Magnoliopsida
+CUTE	Blutaparon vermiculare	simple_indeterminate	1	indeterminate	medium	terminal long-pedunculate globose to cylindric spikes (heads)	Amaranthaceae	Magnoliopsida
+NGCF948465745	Chenopodium album	compound	3	mixed	high	glomerules in spikes arranged in terminal and axillary panicles	Amaranthaceae	Magnoliopsida
+cqu	Chenopodium quinoa	compound	3	mixed	high	terminal panicle with glomerules on secondary branches	Amaranthaceae	Magnoliopsida
+NGCA059995475	Kalidium schrenkianum	simple_indeterminate	1	indeterminate	medium	cylindric terminal spikes on branchlets; flowers sunk in rachis, mostly 1 per bract	Amaranthaceae	Magnoliopsida
+NGCF020520425	Spinacia oleracea	compound	2	mixed	medium	staminate glomerules in terminal spikes/spicate panicles; pistillate in axillary clusters	Amaranthaceae	Magnoliopsida
+NGCA054771515	Ancistrocladus abbreviatus	cymose	3	determinate	medium	terminal or leaf-opposed dichotomously branched cymose panicles	Ancistrocladaceae	Magnoliopsida
+HSXO	Ancistrocladus tectorius	cymose	3	determinate	medium	terminal or lateral dichotomously branched cymose inflorescences	Ancistrocladaceae	Magnoliopsida
+NGCA029747015	Carnegiea gigantea	solitary	0	indeterminate	high	flowers solitary from areoles near stem apex	Cactaceae	Magnoliopsida
+CPKP	Lophophora williamsii	solitary	0	indeterminate	high	flowers solitary from areoles near stem apex	Cactaceae	Magnoliopsida
+JLOV	Pereskia aculeata	compound	2	indeterminate	medium	terminal or lateral panicles of up to 70 flowers	Cactaceae	Magnoliopsida
+sun	Selenicereus undatus	solitary	0	indeterminate	high	flowers solitary, lateral from areoles	Cactaceae	Magnoliopsida
+SHEZ	Dianthus caryophyllus	cymose	1	determinate	medium	flowers solitary or in 2-5-flowered loose terminal cymes	Caryophyllaceae	Magnoliopsida
+NGCA045678815	Gypsophila vaccaria	cymose	3	determinate	high	lax corymbose many-flowered dichasial cymes	Caryophyllaceae	Magnoliopsida
+NGCA022085475	Heliosperma pusillum	cymose	2	determinate	medium	loose few-flowered (1-7) dichasial cymes	Caryophyllaceae	Magnoliopsida
+NGCA040167595	Saponaria officinalis	cymose	3	determinate	high	dense terminal and axillary corymbose compound cymes	Caryophyllaceae	Magnoliopsida
+NGCF048544455	Silene latifolia	cymose	3	determinate	high	lax many-flowered paniculate dichasial cymes	Caryophyllaceae	Magnoliopsida
+NGCA059738685	Triphyophyllum peltatum	cymose	3	determinate	medium	axillary branched cymes of few to ca. 80 flowers	Dioncophyllaceae	Magnoliopsida
+NGCA054771495	Dionaea muscipula	cymose	2	determinate	medium	scapose umbelliform/corymbose cyme of 2-15 flowers	Droseraceae	Magnoliopsida
+NGCA054661215	Drosera rotundifolia	cymose	1	determinate	high	scapose one-sided scorpioid cyme (cincinnus) of 2-15 flowers	Droseraceae	Magnoliopsida
+YNFJ	Microtea debilis	simple_indeterminate	1	indeterminate	medium	terminal or leaf-opposed slender racemes, rarely branched	Microteaceae	Magnoliopsida
+SCAO	Mollugo nudicaulis	cymose	3	determinate	medium	leafless scapes with repeatedly dichotomous cymes	Molluginaceae	Magnoliopsida
+KJAA	Mollugo pentaphylla	cymose	3	determinate	medium	terminal and pseudoaxillary lax paniculate dichasial cymes	Molluginaceae	Magnoliopsida
+NXTS	Mollugo verticillata	cymose	1	determinate	medium	axillary umbel-like fascicles of 2-5 pedicelled flowers (reduced cymes)	Molluginaceae	Magnoliopsida
+WQUF	Nepenthes alata	simple_indeterminate	1	indeterminate	medium	dioecious terminal racemes, pedicels 1-2-flowered	Nepenthaceae	Magnoliopsida
+NGCA033239525	Nepenthes gracilis	simple_indeterminate	1	indeterminate	high	dioecious terminal racemes, pedicels 1-flowered	Nepenthaceae	Magnoliopsida
+HMFE	Allionia incarnata	cymose	1	determinate	medium	axillary pedunculate involucre of 3 bracts enclosing 3 flowers	Nyctaginaceae	Magnoliopsida
+ZBTA	Boerhavia coccinea	cymose	3	determinate	medium	forked (dichasial) paniculate inflorescences ending in capitate flower clusters	Nyctaginaceae	Magnoliopsida
+VJPU	Boerhavia dominii	cymose	2	determinate	low	axillary pedunculate sparingly branched cymes with umbels of few flowers	Nyctaginaceae	Magnoliopsida
+JAFJ	Bougainvillea spectabilis	cymose	2	determinate	low	flowers in triads each adnate to a showy bract, triads in axillary cymose clusters	Nyctaginaceae	Magnoliopsida
+JGAB	Mirabilis jalapa	cymose	2	determinate	medium	dense terminal cymose clusters, each flower in a calyx-like involucre	Nyctaginaceae	Magnoliopsida
+AZBL	Petiveria alliacea	simple_indeterminate	1	indeterminate	high	long slender terminal and axillary spike-like racemes	Petiveriaceae	Magnoliopsida
+SFKQ	Hilleria latifolia	simple_indeterminate	1	indeterminate	medium	simple axillary and terminal many-flowered racemes	Phytolaccaceae	Magnoliopsida
+NGCA059631505	Phytolacca americana	simple_indeterminate	1	indeterminate	high	terminal (leaf-opposed) erect to drooping racemes	Phytolaccaceae	Magnoliopsida
+MRKX	Phytolacca bogotensis	simple_indeterminate	1	indeterminate	medium	terminal (leaf-opposed) simple racemes	Phytolaccaceae	Magnoliopsida
+WOBD	Limonium spectabile	compound	3	mixed	medium	corymbose panicle of spikes of cymose spikelets	Plumbaginaceae	Magnoliopsida
+CGGO	Plumbago auriculata	simple_indeterminate	1	indeterminate	high	short dense terminal spikes/racemes	Plumbaginaceae	Magnoliopsida
+FYSJ	Polygonum convolvulus	compound	2	mixed	medium	axillary and terminal interrupted racemes of 2-6-flowered ocreate fascicles	Polygonaceae	Magnoliopsida
+NGCA051903605	Rumex salicifolius	compound	3	mixed	medium	terminal panicle of racemose branches with whorled fascicles	Polygonaceae	Magnoliopsida
+LDEL	Portulaca amilis	cymose	1	determinate	medium	flowers 1-several in terminal clusters subtended by involucral leaves	Portulacaceae	Magnoliopsida
+LLQV	Portulaca cryptopetala	solitary	0	determinate	low	small flowers solitary at branch tips among leaves and hairs	Portulacaceae	Magnoliopsida
+CPLT	Portulaca grandiflora	cymose	1	determinate	medium	flowers 1-4 in terminal clusters subtended by involucral leaves, often solitary	Portulacaceae	Magnoliopsida
+UQCB	Portulaca molokiniensis	cymose	1	determinate	medium	flowers in dense terminal clusters subtended by leaves	Portulacaceae	Magnoliopsida
+EZGR	Portulaca oleracea	cymose	1	determinate	medium	flowers 1-5 in terminal sessile clusters subtended by involucral leaves	Portulacaceae	Magnoliopsida
+IWIS	Portulaca pilosa	cymose	1	determinate	medium	flowers 1-several in terminal clusters surrounded by hairs and leaves	Portulacaceae	Magnoliopsida
+GCYL	Portulaca suffruticosa	cymose	1	determinate	low	flowers few in terminal clusters subtended by leaves	Portulacaceae	Magnoliopsida
+BLWH	Portulaca umbraticola	cymose	1	determinate	medium	flowers 1-3 in terminal clusters subtended by involucral leaves	Portulacaceae	Magnoliopsida
+sci	Simmondsia chinensis	simple_indeterminate	1	indeterminate	low	dioecious; staminate flowers in capitate axillary clusters, pistillate solitary in axils	Simmondsiaceae	Magnoliopsida
+HTDC	Tamarix chinensis	compound	2	indeterminate	medium	racemes on old wood in spring and in large terminal panicles of racemes in summer	Tamaricaceae	Magnoliopsida
+IHCQ	Crossopetalum rhacoma	cymose	2	determinate	medium	axillary long-pedunculate few-many-flowered cymes	Celastraceae	Magnoliopsida
+MFEA	Stackhousia spathulata	simple_indeterminate	1	indeterminate	medium	terminal spike-like raceme	Celastraceae	Magnoliopsida
+twi	Tripterygium wilfordii	compound	3	mixed	medium	large terminal and axillary thyrses (paniculate cymes)	Celastraceae	Magnoliopsida
+cde	Ceratophyllum demersum	solitary	0	indeterminate	high	unisexual flowers solitary, sessile in leaf axils	Ceratophyllaceae	Magnoliopsida
+OSHQ	Sarcandra glabra	compound	2	indeterminate	medium	terminal spikes branched into 3 or more spikes	Chloranthaceae	Magnoliopsida
+NGCF030987335	Cornus florida	simple_indeterminate	1	indeterminate	medium	dense head of 15-30 flowers subtended by 4 petaloid bracts	Cornaceae	Magnoliopsida
+QURC	Dichroa febrifuga	cymose	3	determinate	medium	terminal corymbose many-branched cymes	Hydrangeaceae	Magnoliopsida
+hma	Hydrangea macrophylla	cymose	3	determinate	high	terminal corymbose many-branched cymes with sterile marginal flowers	Hydrangeaceae	Magnoliopsida
+ZETY	Hydrangea quercifolia	compound	3	mixed	high	terminal pyramidal panicle (thyrse) with sterile showy flowers	Hydrangeaceae	Magnoliopsida
+BTZX	Philadelphus inodorus	cymose	1	determinate	medium	flowers solitary or in 3-flowered terminal cymes	Hydrangeaceae	Magnoliopsida
+din	Davidia involucrata	simple_indeterminate	1	indeterminate	medium	dense globose head of many male flowers and one bisexual flower, with 2 large white bracts	Nyssaceae	Magnoliopsida
+VUSY	Nyssa ogeche	simple_indeterminate	1	indeterminate	medium	staminate flowers in dense pedunculate heads; pistillate flowers solitary	Nyssaceae	Magnoliopsida
+NGCA008638375	Nyssa sinensis	simple_indeterminate	1	indeterminate	medium	flowers in pedunculate heads/umbels or short racemes	Nyssaceae	Magnoliopsida
+VYGG	Stachyurus praecox	simple_indeterminate	1	indeterminate	high	pendulous axillary racemes before leaves	Stachyuraceae	Magnoliopsida
+PTLU	Staphylea trifolia	compound	2	indeterminate	medium	drooping terminal raceme-like panicles	Staphyleaceae	Magnoliopsida
+NJJO	Pilostyles thurberi	solitary	0	determinate	medium	endoparasite; minute flowers solitary, emerging from host stems	Apodanthaceae	Magnoliopsida
+NNGU	Coriaria nepalensis	simple_indeterminate	1	indeterminate	high	axillary racemes on previous-year wood	Coriariaceae	Magnoliopsida
+NGCF027475165	Benincasa hispida	solitary	0	indeterminate	high	monoecious; male and female flowers solitary in leaf axils	Cucurbitaceae	Magnoliopsida
+cla	Citrullus lanatus	solitary	0	indeterminate	high	monoecious; male and female flowers solitary in leaf axils	Cucurbitaceae	Magnoliopsida
+cme	Cucumis melo	simple_indeterminate	1	indeterminate	medium	male flowers in axillary fascicles (condensed racemes); female/hermaphrodite flowers solitary	Cucurbitaceae	Magnoliopsida
+csa	Cucumis sativus	simple_indeterminate	1	indeterminate	medium	male flowers in axillary fascicles (condensed racemes); female flowers solitary	Cucurbitaceae	Magnoliopsida
+NGCA018691285	Cucurbita argyrosperma	solitary	0	indeterminate	high	monoecious; male and female flowers solitary in leaf axils	Cucurbitaceae	Magnoliopsida
+NGCF002738345	Cucurbita maxima	solitary	0	indeterminate	high	monoecious; male and female flowers solitary in leaf axils	Cucurbitaceae	Magnoliopsida
+NGCF002738365	Cucurbita moschata	solitary	0	indeterminate	high	monoecious; male and female flowers solitary in leaf axils	Cucurbitaceae	Magnoliopsida
+NGCF057944985	Cucurbita pepo	solitary	0	indeterminate	high	monoecious; male and female flowers solitary in leaf axils	Cucurbitaceae	Magnoliopsida
+NGCF013281855	Momordica charantia	solitary	0	indeterminate	high	monoecious; male and female flowers solitary, axillary on long peduncles	Cucurbitaceae	Magnoliopsida
+sed	Sechium edule	simple_indeterminate	1	indeterminate	medium	male flowers in axillary racemes; female flowers solitary	Cucurbitaceae	Magnoliopsida
+AXAF	Thladiantha villosula	simple_indeterminate	1	indeterminate	medium	dioecious; male flowers in axillary racemes; female flowers solitary	Cucurbitaceae	Magnoliopsida
+EHNF	Dillenia indica	solitary	0	determinate	high	large flowers solitary, terminal on short shoots	Dilleniaceae	Magnoliopsida
+NGCA037126225	Dillenia turbinata	simple_indeterminate	1	indeterminate	medium	terminal racemes of 2-4 flowers	Dilleniaceae	Magnoliopsida
+NGCF009730915	Dioscorea cayenensis	simple_indeterminate	1	indeterminate	medium	dioecious; male spikes clustered in leaf axils; female spikes solitary	Dioscoreaceae	Magnoliopsida
+ddu	Dioscorea dumetorum	compound	3	mixed	low	dioecious; male flowers in clusters on axillary panicles; female spikes	Dioscoreaceae	Magnoliopsida
+NGCA052858535	Dioscorea sansibarensis	simple_indeterminate	1	indeterminate	low	dioecious; long pendulous axillary spikes	Dioscoreaceae	Magnoliopsida
+OCWZ	Dioscorea villosa	compound	2	indeterminate	medium	dioecious; staminate axillary panicles (rarely racemes); pistillate spikes	Dioscoreaceae	Magnoliopsida
+NGCA026586065	Dioscorea zingiberensis	simple_indeterminate	1	indeterminate	medium	dioecious; axillary spike-like male inflorescences, female spikes	Dioscoreaceae	Magnoliopsida
+ZJRC	Sambucus canadensis	cymose	3	determinate	high	large flat-topped terminal compound cymes	Adoxaceae	Magnoliopsida
+HLJG	Viburnum odoratissimum	compound	3	mixed	medium	terminal pyramidal panicles (thyrses) of cymes	Adoxaceae	Magnoliopsida
+JTRM	Dipsacus asper	simple_indeterminate	1	indeterminate	high	terminal long-pedunculate head (capitulum)	Caprifoliaceae	Magnoliopsida
+lonja	Lonicera japonica	cymose	1	determinate	high	axillary paired flowers on common peduncle (reduced 2-flowered cyme)	Caprifoliaceae	Magnoliopsida
+NGCA054790715	Lonicera macranthoides	compound	2	mixed	medium	paired flowers crowded in short axillary spikes or terminal panicles	Caprifoliaceae	Magnoliopsida
+FFFY	Valeriana officinalis	cymose	3	determinate	high	terminal corymbose compound dichasial cymes	Caprifoliaceae	Magnoliopsida
+ach	Actinidia chinensis	cymose	1	determinate	high	axillary cymes of 1-3 flowers	Actinidiaceae	Magnoliopsida
+NGCF982292455	Actinidia eriantha	cymose	1	determinate	medium	axillary cymes of 1-3 flowers	Actinidiaceae	Magnoliopsida
+NGCF907164915	Impatiens glandulifera	simple_indeterminate	1	indeterminate	high	axillary long-pedunculate racemes of 2-14 flowers	Balsaminaceae	Magnoliopsida
+UFHF	Galax urceolata	simple_indeterminate	1	indeterminate	high	dense spike-like raceme on leafless scape	Diapensiaceae	Magnoliopsida
+NGCF014633365	Diospyros lotus	cymose	1	determinate	medium	dioecious; male flowers in axillary 1-3-flowered cymes; female solitary	Ebenaceae	Magnoliopsida
+KVFU	Diospyros malabarica	cymose	2	determinate	low	dioecious; male flowers in axillary cymes of 2-7; female solitary or few	Ebenaceae	Magnoliopsida
+NGCA965153025	Calluna vulgaris	simple_indeterminate	1	indeterminate	high	terminal leafy raceme-like inflorescence of flowers on short lateral shoots	Ericaceae	Magnoliopsida
+AVJK	Cavendishia cuatrecasasii	simple_indeterminate	1	indeterminate	low	axillary racemes with conspicuous colored bracts (genus-based)	Ericaceae	Magnoliopsida
+WXVX	Ledum palustre	simple_indeterminate	1	indeterminate	high	terminal umbel-like corymbose raceme	Ericaceae	Magnoliopsida
+LRTN	Monotropa uniflora	solitary	0	determinate	high	single terminal nodding flower on scape	Ericaceae	Magnoliopsida
+NGCA018127125	Rhododendron griersonianum	simple_indeterminate	1	indeterminate	high	terminal loose racemose umbel (truss) of 5-12 flowers	Ericaceae	Magnoliopsida
+NGCA025413875	Rhododendron molle	simple_indeterminate	1	indeterminate	high	terminal many-flowered racemose umbel	Ericaceae	Magnoliopsida
+PPPZ	Rhododendron scopulorum	simple_indeterminate	1	indeterminate	medium	terminal few-flowered racemose umbel	Ericaceae	Magnoliopsida
+rsi	Rhododendron simsii	simple_indeterminate	1	indeterminate	high	terminal 2-6-flowered racemose umbel	Ericaceae	Magnoliopsida
+NGCF030253575	Rhododendron vialii	solitary	0	indeterminate	medium	flowers solitary from upper leaf axils (sect. Azaleastrum)	Ericaceae	Magnoliopsida
+NGCA009746105	Rhododendron williamsianum	simple_indeterminate	1	indeterminate	medium	terminal loose 2-5-flowered racemose umbel	Ericaceae	Magnoliopsida
+SERM	Sarcodes sanguinea	simple_indeterminate	1	indeterminate	high	dense spike-like raceme on fleshy stem	Ericaceae	Magnoliopsida
+NGCA020921065	Vaccinium darrowii	simple_indeterminate	1	indeterminate	medium	short axillary racemes/fascicles on old wood	Ericaceae	Magnoliopsida
+vma	Vaccinium macrocarpon	simple_indeterminate	1	indeterminate	medium	1-6 flowers in bract axils at base of current shoot, axis continuing vegetatively	Ericaceae	Magnoliopsida
+YSRZ	Fouquieria macdougalii	compound	2	mixed	low	terminal open panicles (thyrses)	Fouquieriaceae	Magnoliopsida
+NGCA039639745	Bertholletia excelsa	compound	2	indeterminate	medium	terminal or axillary spikes/racemes, once-branched panicles	Lecythidaceae	Magnoliopsida
+BNTL	Souroubea exauriculata	simple_indeterminate	1	indeterminate	low	terminal raceme with saccate nectary bracts on pedicels (genus-based)	Marcgraviaceae	Magnoliopsida
+NGRR	Ternstroemia gymnanthera	solitary	0	indeterminate	high	flowers solitary in leaf axils, often clustered at branch ends	Pentaphylacaceae	Magnoliopsida
+WVMY	Phlox drummondii	cymose	3	determinate	medium	terminal compact many-flowered corymbose cymes	Polemoniaceae	Magnoliopsida
+NGCA982319215	Androsace septentrionalis	simple_indeterminate	1	indeterminate	high	scapose simple umbel of 5-30 flowers	Primulaceae	Magnoliopsida
+NGCA982374595	Androsace vitaliana	solitary	0	indeterminate	medium	flowers solitary, subsessile in upper leaf axils of rosettes	Primulaceae	Magnoliopsida
+NGCA982374465	Androsace wulfeniana	solitary	0	indeterminate	medium	flowers solitary on short pedicels from cushion rosettes	Primulaceae	Magnoliopsida
+ODDO	Ardisia humilis	compound	3	indeterminate	medium	terminal pyramidal panicles of subumbellate or cymose clusters	Primulaceae	Magnoliopsida
+DAAD	Ardisia revoluta	compound	3	indeterminate	low	terminal panicles of umbellate/corymbose clusters (genus-based)	Primulaceae	Magnoliopsida
+NGCA982374445	Hottonia inflata	simple_indeterminate	1	indeterminate	medium	clustered inflated peduncles each bearing whorls of flowers (verticillate racemes)	Primulaceae	Magnoliopsida
+NGCA982319205	Hottonia palustris	simple_indeterminate	1	indeterminate	high	emergent raceme with flowers in whorls	Primulaceae	Magnoliopsida
+DTOA	Maesa lanceolata	compound	2	indeterminate	medium	axillary and terminal panicles	Primulaceae	Magnoliopsida
+BEFC	Manilkara zapota	solitary	0	indeterminate	high	flowers solitary or paired in leaf axils near branch tips	Sapotaceae	Magnoliopsida
+OXYP	Sideroxylon reclinatum	simple_indeterminate	1	indeterminate	medium	axillary fascicles of several flowers	Sapotaceae	Magnoliopsida
+NGCA051027295	Sarracenia purpurea	solitary	0	determinate	high	single nodding flower on scape	Sarraceniaceae	Magnoliopsida
+AXBO	Sinojackia xylocarpa	cymose	1	determinate	low	few-flowered (3-5) cymes terminal on short lateral branches	Styracaceae	Magnoliopsida
+NGCA051225905	Camellia fascicularis	solitary	0	indeterminate	low	flowers 1-3(-5) fascicled in upper leaf axils, each on own pedicel	Theaceae	Magnoliopsida
+NGCA025200525	Camellia lanceoleosa	solitary	0	indeterminate	medium	flowers solitary, axillary or subterminal	Theaceae	Magnoliopsida
+camsi	Camellia sinensis	solitary	0	indeterminate	high	flowers solitary or 2-3 in leaf axils	Theaceae	Magnoliopsida
+NGCA033070095	Escallonia herrerae	simple_indeterminate	1	indeterminate	low	pendulous inflorescences ca. 15 cm (genus: terminal racemes, sometimes panicles)	Escalloniaceae	Magnoliopsida
+NGCA033065855	Escallonia rubra	compound	2	indeterminate	low	short loose few-flowered terminal panicles or racemes	Escalloniaceae	Magnoliopsida
+NGCF003935025	Abrus precatorius	compound	2	indeterminate	medium	axillary pseudoracemes with flowers clustered on swollen nodes	Fabaceae	Magnoliopsida
+ZCDJ	Acacia argyrophylla	compound	2	indeterminate	medium	globular heads in axillary racemes	Fabaceae	Magnoliopsida
+NGCA034222035	Acacia crassicarpa	simple_indeterminate	1	indeterminate	high	cylindric spikes, 1-2 per phyllode axil	Fabaceae	Magnoliopsida
+NGCA025563575	Acacia pycnantha	compound	2	indeterminate	high	globular heads in axillary racemes	Fabaceae	Magnoliopsida
+NXOH	Apios americana	compound	2	indeterminate	medium	dense axillary pseudoracemes, flowers 2-3 per swollen node	Fabaceae	Magnoliopsida
+NGCF000817695	Arachis duranensis	simple_indeterminate	1	indeterminate	medium	short axillary spikes of 1-5 sessile flowers	Fabaceae	Magnoliopsida
+arhy	Arachis hypogaea	simple_indeterminate	1	indeterminate	high	short axillary spikes of 1-5 sessile flowers	Fabaceae	Magnoliopsida
+NGCF059453495	Arachis ipaensis	simple_indeterminate	1	indeterminate	medium	short axillary spikes of 1-5 sessile flowers	Fabaceae	Magnoliopsida
+NGCF014773155	Arachis stenosperma	simple_indeterminate	1	indeterminate	medium	short axillary spikes of 1-5 sessile flowers	Fabaceae	Magnoliopsida
+HJMP	Astragalus membranaceus	simple_indeterminate	1	indeterminate	high	long-pedunculate axillary racemes of 10-25 flowers	Fabaceae	Magnoliopsida
+MYMP	Astragalus propinquus	simple_indeterminate	1	indeterminate	high	long-pedunculate axillary racemes	Fabaceae	Magnoliopsida
+JETM	Bauhinia tomentosa	simple_indeterminate	1	indeterminate	medium	flowers 1-3 in short leaf-opposed or axillary racemes	Fabaceae	Magnoliopsida
+NGCA022379115	Bauhinia variegata	simple_indeterminate	1	indeterminate	high	short few-flowered corymbose racemes, lateral or terminal	Fabaceae	Magnoliopsida
+TVSH	Bituminaria bituminosa	simple_indeterminate	1	indeterminate	high	dense capitate racemes on long axillary peduncles	Fabaceae	Magnoliopsida
+NGCF000230855	Cajanus cajan	simple_indeterminate	1	indeterminate	medium	axillary racemes, flowers crowded near top of peduncle	Fabaceae	Magnoliopsida
+NGCA037954105	Canavalia gladiata	compound	2	indeterminate	medium	long-pedunculate axillary pseudoracemes, flowers 2-3 per swollen node	Fabaceae	Magnoliopsida
+RKFX	Cercis canadensis	simple_indeterminate	1	indeterminate	high	short racemes/fascicles on old wood before leaves	Fabaceae	Magnoliopsida
+car	Cicer arietinum	solitary	0	indeterminate	high	flowers solitary on axillary peduncles ending in an awn	Fabaceae	Magnoliopsida
+SLYR	Cladrastis lutea	compound	2	indeterminate	high	drooping terminal panicles	Fabaceae	Magnoliopsida
+SUAK	Codariocalyx motorius	compound	3	indeterminate	medium	terminal panicles and axillary racemes, flowers 2 per node	Fabaceae	Magnoliopsida
+RKLL	Copaifera officinalis	compound	2	indeterminate	medium	axillary panicles with sessile flowers on spike-like branches	Fabaceae	Magnoliopsida
+NGCA037953625	Crotalaria pallida	simple_indeterminate	1	indeterminate	high	terminal many-flowered racemes	Fabaceae	Magnoliopsida
+XOOE	Desmanthus illinoensis	simple_indeterminate	1	indeterminate	high	globose heads on axillary peduncles	Fabaceae	Magnoliopsida
+NGCA043165305	Flemingia macrophylla	simple_indeterminate	1	indeterminate	medium	dense spike-like axillary racemes, often clustered	Fabaceae	Magnoliopsida
+NGCF033153095	Gastrolobium bilobum	simple_indeterminate	1	indeterminate	medium	short axillary and terminal racemes	Fabaceae	Magnoliopsida
+VHZV	Gleditsia sinensis	simple_indeterminate	1	indeterminate	high	axillary or terminal spike-like racemes	Fabaceae	Magnoliopsida
+GEHT	Gleditsia triacanthos	simple_indeterminate	1	indeterminate	high	axillary spike-like racemes on short shoots	Fabaceae	Magnoliopsida
+gma	Glycine max	simple_indeterminate	1	indeterminate	high	short axillary racemes of 3-15 flowers	Fabaceae	Magnoliopsida
+NGCF004193775	Glycine soja	simple_indeterminate	1	indeterminate	high	short axillary racemes	Fabaceae	Magnoliopsida
+PEZP	Glycyrrhiza glabra	simple_indeterminate	1	indeterminate	high	axillary dense spike-like racemes	Fabaceae	Magnoliopsida
+JTQQ	Glycyrrhiza lepidota	simple_indeterminate	1	indeterminate	high	axillary dense spike-like racemes	Fabaceae	Magnoliopsida
+VLNB	Gompholobium polymorphum	solitary	0	indeterminate	low	flowers solitary or paired in leaf axils	Fabaceae	Magnoliopsida
+QZXQ	Gymnocladus dioicus	compound	2	indeterminate	medium	dioecious; staminate terminal panicles, pistillate racemes	Fabaceae	Magnoliopsida
+NGCF024323335	Lathyrus oleraceus	simple_indeterminate	1	indeterminate	high	axillary long-pedunculate racemes of 1-3 flowers	Fabaceae	Magnoliopsida
+NGCA963859935	Lathyrus sativus	solitary	0	indeterminate	high	flowers solitary on axillary peduncles	Fabaceae	Magnoliopsida
+lja	Lotus japonicus	simple_indeterminate	1	indeterminate	high	axillary long-pedunculate umbels of 1-4 flowers with leaflike bract	Fabaceae	Magnoliopsida
+lal	Lupinus albus	simple_indeterminate	1	indeterminate	high	terminal raceme with alternate flowers	Fabaceae	Magnoliopsida
+NGCF001865875	Lupinus angustifolius	simple_indeterminate	1	indeterminate	high	terminal raceme	Fabaceae	Magnoliopsida
+NGCA964019355	Lupinus luteus	simple_indeterminate	1	indeterminate	high	terminal raceme with whorled flowers	Fabaceae	Magnoliopsida
+CMFF	Lupinus polyphyllus	simple_indeterminate	1	indeterminate	high	long dense terminal raceme	Fabaceae	Magnoliopsida
+NGCF051527215	Medicago sativa	simple_indeterminate	1	indeterminate	high	dense axillary racemes of 5-30 flowers	Fabaceae	Magnoliopsida
+mtr	Medicago truncatula	simple_indeterminate	1	indeterminate	high	axillary pedunculate racemes of 1-5 flowers	Fabaceae	Magnoliopsida
+NGCF004799145	Neltuma alba	simple_indeterminate	1	indeterminate	high	cylindric axillary spike-like racemes	Fabaceae	Magnoliopsida
+NGCA037954025	Phaseolus coccineus	compound	2	indeterminate	medium	long axillary pseudoracemes, flowers paired on nodes	Fabaceae	Magnoliopsida
+NGCF051622355	Phaseolus vulgaris	compound	2	indeterminate	medium	axillary few-flowered pseudoracemes, flowers paired on nodes	Fabaceae	Magnoliopsida
+psa	Pisum sativum	simple_indeterminate	1	indeterminate	high	axillary long-pedunculate racemes of 1-3 flowers	Fabaceae	Magnoliopsida
+NGCF029017545	Prosopis cineraria	simple_indeterminate	1	indeterminate	medium	cylindric axillary spikes, sometimes clustered at branch ends	Fabaceae	Magnoliopsida
+KZED	Senna hebecarpa	simple_indeterminate	1	indeterminate	medium	axillary racemes, upper ones aggregated toward stem tip	Fabaceae	Magnoliopsida
+NGCA014851425	Senna tora	simple_indeterminate	1	indeterminate	medium	flowers 1-3 (usually paired) in short axillary racemes	Fabaceae	Magnoliopsida
+NGCA026901365	Sesbania bispinosa	simple_indeterminate	1	indeterminate	high	axillary few-flowered racemes	Fabaceae	Magnoliopsida
+NGCA004329165	Spatholobus suberectus	compound	3	indeterminate	medium	large terminal and axillary panicles, flowers fascicled on nodes	Fabaceae	Magnoliopsida
+NGCA963425845	Sphenostylis stenocarpa	simple_indeterminate	1	indeterminate	medium	axillary long-pedunculate pseudoraceme with flowers clustered at apex	Fabaceae	Magnoliopsida
+NGCA036250425	Stylosanthes scabra	simple_indeterminate	1	indeterminate	medium	dense short terminal and axillary spikes	Fabaceae	Magnoliopsida
+NGCA003490085	Trifolium medium	simple_indeterminate	1	indeterminate	high	globose terminal head, usually solitary	Fabaceae	Magnoliopsida
+tpr	Trifolium pratense	simple_indeterminate	1	indeterminate	high	dense globose terminal head, often paired, subtended by leaves	Fabaceae	Magnoliopsida
+NGCA030408175	Trifolium repens	simple_indeterminate	1	indeterminate	high	globose umbel-like head on long axillary peduncle	Fabaceae	Magnoliopsida
+NGCA048183575	Vicia faba	simple_indeterminate	1	indeterminate	high	short axillary raceme of 1-6 flowers	Fabaceae	Magnoliopsida
+NGCF029867415	Vicia villosa	simple_indeterminate	1	indeterminate	high	axillary one-sided pedunculate raceme of 10-40 flowers	Fabaceae	Magnoliopsida
+NGCF016808095	Vigna angularis	simple_indeterminate	1	indeterminate	high	axillary long-pedunculate pseudoraceme, flowers clustered on nodes near apex	Fabaceae	Magnoliopsida
+vmu	Vigna mungo	simple_indeterminate	1	indeterminate	high	axillary long-pedunculate pseudoraceme, flowers clustered on nodes near apex	Fabaceae	Magnoliopsida
+NGCF000741045	Vigna radiata	simple_indeterminate	1	indeterminate	high	axillary long-pedunculate pseudoraceme, flowers clustered on nodes near apex	Fabaceae	Magnoliopsida
+NGCF029865625	Vigna umbellata	simple_indeterminate	1	indeterminate	high	axillary long-pedunculate pseudoraceme, flowers clustered on nodes near apex	Fabaceae	Magnoliopsida
+NGCF037176805	Vigna unguiculata	simple_indeterminate	1	indeterminate	high	axillary long-pedunculate pseudoraceme, flowers clustered on nodes near apex	Fabaceae	Magnoliopsida
+RMWJ	Wisteria floribunda	simple_indeterminate	1	indeterminate	high	long pendent terminal raceme	Fabaceae	Magnoliopsida
+ZSSR	Xanthocercis zambesiaca	simple_indeterminate	1	indeterminate	medium	axillary or terminal pendent racemes to 10 cm	Fabaceae	Magnoliopsida
+OHAE	Polygala lutea	simple_indeterminate	1	indeterminate	high	dense head-like terminal raceme	Polygalaceae	Magnoliopsida
+NGCA029379385	Quillaja saponaria	cymose	1	determinate	medium	small terminal or axillary corymbose cymes of 3-5 flowers, central flower bisexual	Quillajaceae	Magnoliopsida
+NGCF958979055	Alnus glutinosa	compound	2	indeterminate	medium	staminate catkins and pistillate cones in racemose clusters of 2-8	Betulaceae	Magnoliopsida
+cfa	Carpinus fangiana	simple_indeterminate	1	indeterminate	high	pendulous catkins; female catkin very long	Betulaceae	Magnoliopsida
+cav	Corylus avellana	simple_indeterminate	1	indeterminate	high	pendulous male catkins 1-4 together; female bud-like spikes	Betulaceae	Magnoliopsida
+LNER	Casuarina equisetifolia	simple_indeterminate	1	indeterminate	high	male terminal spikes on branchlets; female short-stalked globose heads	Casuarinaceae	Magnoliopsida
+NHUA	Castanea crenata	simple_indeterminate	1	indeterminate	high	erect catkins of staminate glomerules; female cupules at base of androgynous catkins	Fagaceae	Magnoliopsida
+NGCA047496805	Castanea dentata	simple_indeterminate	1	indeterminate	high	erect catkins of staminate glomerules; female cupules at base of androgynous catkins	Fagaceae	Magnoliopsida
+NGCA053895485	Castanea mollissima	simple_indeterminate	1	indeterminate	high	erect catkins of staminate glomerules; female cupules at base of androgynous catkins	Fagaceae	Magnoliopsida
+UZWG	Castanea pumila	simple_indeterminate	1	indeterminate	high	erect catkins of staminate glomerules; female cupules at base of androgynous catkins	Fagaceae	Magnoliopsida
+NGCF040712315	Castanea sativa	simple_indeterminate	1	indeterminate	high	erect catkins of staminate glomerules; female cupules at base of androgynous catkins	Fagaceae	Magnoliopsida
+SVVG	Fagus sylvatica	simple_indeterminate	1	indeterminate	medium	male flowers in long-stalked pendulous globose heads; female pair in cupule	Fagaceae	Magnoliopsida
+NGCA040182985	Lithocarpus litseifolius	compound	2	indeterminate	medium	erect spikes; male spikes often paniculate at branch tips	Fagaceae	Magnoliopsida
+qlo	Quercus lobata	simple_indeterminate	1	indeterminate	high	pendulous male catkins; female flowers solitary or few on short spike	Fagaceae	Magnoliopsida
+NGCF932294415	Quercus robur	simple_indeterminate	1	indeterminate	high	pendulous male catkins; female flowers solitary or few on short spike	Fagaceae	Magnoliopsida
+NGCA035136125	Quercus rubra	simple_indeterminate	1	indeterminate	high	pendulous male catkins; female flowers solitary or few on short spike	Fagaceae	Magnoliopsida
+HENI	Quercus shumardii	simple_indeterminate	1	indeterminate	high	pendulous male catkins; female flowers solitary or few on short spike	Fagaceae	Magnoliopsida
+NGCF002906115	Quercus suber	simple_indeterminate	1	indeterminate	high	pendulous male catkins; female flowers solitary or few on short spike	Fagaceae	Magnoliopsida
+cil	Carya illinoinensis	compound	2	indeterminate	medium	staminate catkins in pendent 3s on common peduncle; pistillate spikes of 2-10	Juglandaceae	Magnoliopsida
+NGCF004785595	Juglans microcarpa	simple_indeterminate	1	indeterminate	high	pendulous unbranched male catkins; female flowers 1-5 in short terminal spike	Juglandaceae	Magnoliopsida
+DXQW	Juglans nigra	simple_indeterminate	1	indeterminate	high	pendulous unbranched male catkins; female flowers 1-5 in short terminal spike	Juglandaceae	Magnoliopsida
+NGCF001411555	Juglans regia	simple_indeterminate	1	indeterminate	high	pendulous unbranched male catkins; female flowers 1-5 in short terminal spike	Juglandaceae	Magnoliopsida
+INSP	Myrica cerifera	simple_indeterminate	1	indeterminate	high	short axillary catkins	Myricaceae	Magnoliopsida
+SZUO	Eucommia ulmoides	solitary	0	indeterminate	medium	naked flowers in bract axils at base of new shoots; male fascicled, female solitary	Eucommiaceae	Magnoliopsida
+GIPR	Aucuba japonica	compound	2	indeterminate	high	terminal panicles, male larger than female	Garryaceae	Magnoliopsida
+MGVU	Allamanda cathartica	cymose	1	determinate	medium	few-flowered terminal cymes	Apocynaceae	Magnoliopsida
+YFQX	Apocynum androsaemifolium	cymose	2	determinate	high	terminal and axillary loose corymbose cymes	Apocynaceae	Magnoliopsida
+DSUV	Asclepias curassavica	cymose	1	determinate	medium	extra-axillary umbelliform cymes (pseudo-umbels) of 6-15 flowers	Apocynaceae	Magnoliopsida
+YADI	Asclepias syriaca	cymose	1	determinate	medium	extra-axillary umbelliform cymes (pseudo-umbels) of 20-130 flowers	Apocynaceae	Magnoliopsida
+UOYN	Catharanthus roseus	cymose	1	determinate	medium	axillary 1-3-flowered cymes, flowers often paired	Apocynaceae	Magnoliopsida
+JGYZ	Holarrhena pubescens	cymose	2	determinate	medium	terminal and axillary many-flowered corymbose cymes	Apocynaceae	Magnoliopsida
+NGCA062020490	Nerium oleander	cymose	3	determinate	high	terminal repeatedly branched corymbose cymes	Apocynaceae	Magnoliopsida
+NGCA062009544	Periploca sepium	cymose	2	determinate	medium	axillary or terminal long-pedunculate several-flowered cymes	Apocynaceae	Magnoliopsida
+QEHE	Rauvolfia tetraphylla	cymose	2	determinate	medium	terminal or pseudo-axillary umbelliform-corymbose cymes	Apocynaceae	Magnoliopsida
+EDEQ	Wrightia natalensis	cymose	2	determinate	low	terminal corymbose dichasial cymes (genus level)	Apocynaceae	Magnoliopsida
+HGSM	Gelsemium sempervirens	cymose	1	determinate	medium	flowers solitary or in 1-6-flowered axillary cymes	Gelsemiaceae	Magnoliopsida
+KPUM	Exacum affine	cymose	2	determinate	medium	terminal leafy dichasial cymes, many flowers	Gentianaceae	Magnoliopsida
+ECTD	Gentiana acaulis	solitary	0	determinate	high	solitary terminal flower on very short stem	Gentianaceae	Magnoliopsida
+GGJD	Strychnos spinosa	cymose	2	determinate	medium	dense terminal cymes	Loganiaceae	Magnoliopsida
+NGCA046055965	Cinchona calisaya	compound	3	mixed	medium	large terminal panicle of cymes	Rubiaceae	Magnoliopsida
+NGCF036785885	Coffea arabica	cymose	1	determinate	medium	axillary glomerules of reduced few-flowered cymes	Rubiaceae	Magnoliopsida
+ccan	Coffea canephora	cymose	1	determinate	medium	axillary glomerules of reduced few-flowered cymes	Rubiaceae	Magnoliopsida
+NGCF003713205	Coffea eugenioides	cymose	1	determinate	medium	axillary glomerules of reduced few-flowered cymes	Rubiaceae	Magnoliopsida
+WQRD	Galium boreale	compound	3	mixed	medium	terminal pyramidal panicle of trichotomous cymes	Rubiaceae	Magnoliopsida
+NGCA949775105	Oldenlandia corymbosa	cymose	1	determinate	high	axillary pedunculate umbel-like cymes of 2-5 flowers	Rubiaceae	Magnoliopsida
+DNQA	Psychotria douarrei	cymose	2	determinate	low	terminal cymose inflorescence (genus level)	Rubiaceae	Magnoliopsida
+BQEQ	Psychotria ipecacuanha	simple_indeterminate	1	indeterminate	medium	terminal pedunculate involucrate head of 8-20 flowers	Rubiaceae	Magnoliopsida
+PCNH	Psychotria marginata	compound	3	mixed	medium	terminal pyramidal panicle with cymose branches	Rubiaceae	Magnoliopsida
+HDWF	Francoa appendiculata	simple_indeterminate	1	indeterminate	medium	dense terminal raceme on leafless scape, sometimes branched at base	Francoaceae	Magnoliopsida
+VKGP	Geranium carolinianum	cymose	2	determinate	medium	2-flowered cymules crowded in compact terminal clusters	Geraniaceae	Magnoliopsida
+NGCA056362535	Myrothamnus flabellifolius	simple_indeterminate	1	indeterminate	medium	terminal catkin-like spikes on short shoots, dioecious	Myrothamnaceae	Magnoliopsida
+NGCF009805555	Andrographis paniculata	compound	2	indeterminate	high	terminal and axillary lax panicles of secund racemes	Acanthaceae	Magnoliopsida
+PCGJ	Anisacanthus quadrifidus	simple_indeterminate	1	indeterminate	medium	loose terminal secund spikes or racemes	Acanthaceae	Magnoliopsida
+ama	Avicennia marina	compound	2	mixed	medium	dense pedunculate capitate heads in terminal and axillary cymose clusters	Acanthaceae	Magnoliopsida
+AYIY	Ruellia brittoniana	cymose	2	determinate	medium	axillary pedunculate dichasial cymes	Acanthaceae	Magnoliopsida
+WEAC	Strobilanthes dyeriana	simple_indeterminate	1	indeterminate	medium	dense axillary and terminal spikes	Acanthaceae	Magnoliopsida
+NGCA002762385	Handroanthus impetiginosus	compound	2	mixed	medium	terminal congested dichotomously branched panicle	Bignoniaceae	Magnoliopsida
+XAYK	Kigelia africana	compound	2	mixed	medium	long pendulous lax panicle on rope-like peduncle	Bignoniaceae	Magnoliopsida
+TKEK	Mansoa alliacea	compound	2	mixed	low	axillary or terminal few-flowered racemose panicle	Bignoniaceae	Magnoliopsida
+UTQR	Tabebuia umbellata	compound	2	mixed	low	contracted fasciculate terminal cluster (reduced panicle) of 3-12 flowers	Bignoniaceae	Magnoliopsida
+GDZS	Byblis gigantea	solitary	0	indeterminate	high	flowers solitary on long axillary pedicels	Byblidaceae	Magnoliopsida
+NGCA001598015	Dorcoceras hygrometricum	cymose	2	determinate	high	axillary scapose pair-flowered cymes, 2-3-branched, 4-20 flowers	Gesneriaceae	Magnoliopsida
+NGCF033568475	Henckelia pumila	cymose	1	determinate	low	axillary few-flowered (1-4) cymes	Gesneriaceae	Magnoliopsida
+NGCF022965805	Primulina eburnea	cymose	2	determinate	medium	axillary pedunculate cymes 1-2-branched, with 2 large bracts	Gesneriaceae	Magnoliopsida
+NGCF012295235	Primulina huaijiensis	cymose	2	determinate	medium	axillary pedunculate cymes 1-3-branched, 3-15 flowers	Gesneriaceae	Magnoliopsida
+NGCF025594145	Primulina tabacum	cymose	2	determinate	medium	axillary pedunculate branched cymes	Gesneriaceae	Magnoliopsida
+RWKR	Saintpaulia ionantha	cymose	2	determinate	medium	axillary pair-flowered cymes, 2-10 flowers	Gesneriaceae	Magnoliopsida
+DTNC	Sinningia tuberosa	cymose	1	determinate	low	flowers 1-few in axillary fascicles (reduced pair-flowered cymes), genus level	Gesneriaceae	Magnoliopsida
+PUCW	Agastache rugosa	compound	2	mixed	high	dense terminal cylindrical thyrse of many-flowered verticillasters	Lamiaceae	Magnoliopsida
+UCNM	Ajuga reptans	compound	2	mixed	high	terminal spike-like thyrse of 2-6-flowered verticillasters with leafy bracts	Lamiaceae	Magnoliopsida
+NGCA978856865	Coleus comosus	compound	2	mixed	medium	terminal raceme-like thyrse of verticillasters	Lamiaceae	Magnoliopsida
+FYUH	Lavandula angustifolia	compound	2	mixed	high	long-pedunculate terminal spike of verticillasters (cymes 3-9-flowered)	Lamiaceae	Magnoliopsida
+SNNC	Leonurus japonicus	compound	2	mixed	high	many-flowered axillary verticillasters in long interrupted leafy spike	Lamiaceae	Magnoliopsida
+EAAA	Marrubium vulgare	compound	2	mixed	high	dense globose axillary verticillasters along stem	Lamiaceae	Magnoliopsida
+TAGM	Melissa officinalis	compound	2	mixed	medium	few-flowered axillary verticillasters along leafy stem	Lamiaceae	Magnoliopsida
+WHNV	Micromeria fruticosa	compound	2	mixed	medium	verticillasters of pedunculate cymes in lax terminal thyrse	Lamiaceae	Magnoliopsida
+FUMQ	Nepeta cataria	compound	2	mixed	high	dense terminal spike-like thyrse of many-flowered verticillasters	Lamiaceae	Magnoliopsida
+GNPX	Oxera neriifolia	cymose	2	determinate	low	axillary pendent dichasial cymes (loose thyrses), genus level	Lamiaceae	Magnoliopsida
+RTNA	Oxera pulchella	cymose	2	determinate	medium	axillary pendent cymes of large white flowers	Lamiaceae	Magnoliopsida
+NGCA051938595	Phlomoides rotata	compound	2	mixed	medium	dense head-like cluster of many-flowered verticillasters in rosette	Lamiaceae	Magnoliopsida
+XMBA	Poliomintha bustamanta	compound	2	mixed	low	few-flowered axillary verticillasters along leafy shoots (genus level)	Lamiaceae	Magnoliopsida
+PHCE	Prunella vulgaris	compound	2	mixed	high	dense terminal spike of 6-flowered verticillasters	Lamiaceae	Magnoliopsida
+FDMM	Rosmarinus officinalis	compound	2	mixed	medium	few-flowered verticillasters in short axillary racemes	Lamiaceae	Magnoliopsida
+sbo	Salvia bowleyana	compound	2	mixed	medium	terminal racemes or panicles of 8-many-flowered verticillasters	Lamiaceae	Magnoliopsida
+NGCF029641045	Salvia hispanica	compound	2	mixed	high	dense terminal spike-like thyrses of verticillasters	Lamiaceae	Magnoliopsida
+NGCF028751815	Salvia miltiorrhiza	compound	2	mixed	high	terminal and axillary racemes of 6-many-flowered verticillasters	Lamiaceae	Magnoliopsida
+NGCF004379255	Salvia splendens	compound	2	mixed	high	terminal racemes of 2-6-flowered verticillasters with red bracts	Lamiaceae	Magnoliopsida
+ATYL	Scutellaria montana	simple_indeterminate	1	indeterminate	high	terminal raceme, flowers single in bract axils	Lamiaceae	Magnoliopsida
+BAHE	Solenostemon scutellarioides	compound	2	mixed	high	terminal raceme-like thyrse of verticillasters	Lamiaceae	Magnoliopsida
+NGCA062087892	Stachys geobombycis	compound	2	mixed	medium	terminal spike of distant 4-6-flowered verticillasters	Lamiaceae	Magnoliopsida
+LRRR	Teucrium chamaedrys	compound	2	mixed	high	terminal loose secund raceme of 2-6-flowered verticillasters	Lamiaceae	Magnoliopsida
+IYDF	Thymus vulgaris	compound	2	mixed	high	verticillasters in terminal head-like or interrupted spikes	Lamiaceae	Magnoliopsida
+DMLT	Vitex agnus-castus	compound	3	mixed	high	terminal panicles of spike-like thyrses of sessile cymes	Lamiaceae	Magnoliopsida
+NGCA000441915	Genlisea aurea	simple_indeterminate	1	indeterminate	high	scapose few-flowered raceme	Lentibulariaceae	Magnoliopsida
+MXFG	Pinguicula agnata	solitary	0	indeterminate	high	flowers solitary on axillary scapes from rosette	Lentibulariaceae	Magnoliopsida
+JCMU	Pinguicula caudata	solitary	0	indeterminate	high	flowers solitary on axillary scapes from rosette	Lentibulariaceae	Magnoliopsida
+NGCA056322005	Utricularia aurea	simple_indeterminate	1	indeterminate	high	emergent scapose raceme of 3-10 flowers	Lentibulariaceae	Magnoliopsida
+ugi	Utricularia gibba	simple_indeterminate	1	indeterminate	high	scapose raceme of 1-6 flowers	Lentibulariaceae	Magnoliopsida
+NGCA043235775	Abeliophyllum distichum	simple_indeterminate	1	indeterminate	medium	short axillary racemes on old wood before leaves	Oleaceae	Magnoliopsida
+KTAR	Chionanthus retusus	compound	2	mixed	medium	terminal lax cymose panicles on new shoots	Oleaceae	Magnoliopsida
+UEEN	Forestiera segregata	simple_indeterminate	1	indeterminate	medium	axillary fascicles or short racemes on old wood	Oleaceae	Magnoliopsida
+NGCA043237855	Forsythia ovata	solitary	0	indeterminate	medium	flowers solitary (rarely paired) in axils of old wood	Oleaceae	Magnoliopsida
+MZLD	Ligustrum sinense	compound	3	mixed	medium	terminal and axillary many-flowered thyrsoid panicles	Oleaceae	Magnoliopsida
+oeu	Olea europaea	compound	2	mixed	high	axillary short panicles (thyrses) of 10-40 flowers	Oleaceae	Magnoliopsida
+NGCA061082575	Agalinis fasciculata	simple_indeterminate	1	indeterminate	high	terminal leafy-bracteate racemes	Orobanchaceae	Magnoliopsida
+NGCA046119335	Castilleja foliolosa	simple_indeterminate	1	indeterminate	high	terminal bracteate spike with coloured bracts	Orobanchaceae	Magnoliopsida
+NGCA057673745	Castilleja lassenensis	simple_indeterminate	1	indeterminate	high	terminal bracteate spike with coloured bracts	Orobanchaceae	Magnoliopsida
+NGCA056748445	Castilleja lemmonii	simple_indeterminate	1	indeterminate	high	terminal bracteate spike with coloured bracts	Orobanchaceae	Magnoliopsida
+NGCA057673765	Castilleja parviflora	simple_indeterminate	1	indeterminate	high	terminal bracteate spike with coloured bracts	Orobanchaceae	Magnoliopsida
+NGCA058382185	Conopholis americana	simple_indeterminate	1	indeterminate	high	dense terminal spike on scaly stem	Orobanchaceae	Magnoliopsida
+NGCA058382195	Epifagus virginiana	compound	2	indeterminate	medium	loose spikes or racemes on much-branched stem; lower flowers cleistogamous	Orobanchaceae	Magnoliopsida
+EJCM	Lindenbergia philippensis	simple_indeterminate	1	indeterminate	medium	terminal spike-like racemes, flowers in upper axils	Orobanchaceae	Magnoliopsida
+NGCA059927905	Orobanche cernua	simple_indeterminate	1	indeterminate	high	dense terminal spike	Orobanchaceae	Magnoliopsida
+VTOK	Orobanche fasciculata	simple_indeterminate	1	indeterminate	medium	few long-pedicellate flowers in corymbose terminal cluster (contracted raceme)	Orobanchaceae	Magnoliopsida
+NGCA050575165	Orobanche gracilis	simple_indeterminate	1	indeterminate	high	lax terminal spike	Orobanchaceae	Magnoliopsida
+NGCA050575125	Orobanche minor	simple_indeterminate	1	indeterminate	high	terminal spike	Orobanchaceae	Magnoliopsida
+NGCA014905375	Phtheirospermum japonicum	simple_indeterminate	1	indeterminate	medium	flowers solitary in upper leaf axils forming a loose raceme	Orobanchaceae	Magnoliopsida
+NGCA016081115	Rehmannia glutinosa	simple_indeterminate	1	indeterminate	high	terminal raceme on scape	Orobanchaceae	Magnoliopsida
+sas	Striga asiatica	simple_indeterminate	1	indeterminate	high	terminal spike	Orobanchaceae	Magnoliopsida
+NGCA902706635	Striga hermonthica	simple_indeterminate	1	indeterminate	high	terminal spike	Orobanchaceae	Magnoliopsida
+UMUL	Paulownia fargesii	compound	3	mixed	high	large broadly pyramidal terminal thyrse of pedunculate 3-5-flowered cymes	Paulowniaceae	Magnoliopsida
+NGCA034509735	Sesamum alatum	solitary	0	indeterminate	medium	flowers solitary in leaf axils, lateral flowers reduced to nectary glands	Pedaliaceae	Magnoliopsida
+NGCA034509725	Sesamum angolense	solitary	0	indeterminate	medium	flowers solitary in leaf axils, lateral flowers reduced to nectary glands	Pedaliaceae	Magnoliopsida
+NGCA040285695	Sesamum angustifolium	solitary	0	indeterminate	medium	flowers solitary in leaf axils, lateral flowers reduced to nectary glands	Pedaliaceae	Magnoliopsida
+NGCA040285715	Sesamum calycinum	solitary	0	indeterminate	medium	flowers solitary in leaf axils, lateral flowers reduced to nectary glands	Pedaliaceae	Magnoliopsida
+NGCF026168435	Sesamum indicum	solitary	0	indeterminate	high	flowers solitary in leaf axils, lateral flowers reduced to nectary glands	Pedaliaceae	Magnoliopsida
+NGCA040286105	Sesamum latifolium	solitary	0	indeterminate	medium	flowers solitary in leaf axils, lateral flowers reduced to nectary glands	Pedaliaceae	Magnoliopsida
+NGCA040286145	Sesamum radiatum	solitary	0	indeterminate	medium	flowers solitary in leaf axils, lateral flowers reduced to nectary glands	Pedaliaceae	Magnoliopsida
+ZRIN	Uncarina grandidieri	solitary	0	indeterminate	low	flowers solitary or few in upper leaf axils (genus level)	Pedaliaceae	Magnoliopsida
+egut	Erythranthe guttata	simple_indeterminate	1	indeterminate	high	terminal bracteate raceme	Phrymaceae	Magnoliopsida
+NGCA051175675	Erythranthe nasuta	simple_indeterminate	1	indeterminate	high	terminal bracteate raceme	Phrymaceae	Magnoliopsida
+NGCA051175655	Erythranthe tilingii	simple_indeterminate	1	indeterminate	medium	few-flowered (1-5) terminal raceme	Phrymaceae	Magnoliopsida
+NGCA059927685	Antirrhinum majus	simple_indeterminate	1	indeterminate	high	terminal raceme	Plantaginaceae	Magnoliopsida
+CLRW	Bacopa caroliniana	solitary	0	indeterminate	high	flowers solitary in leaf axils	Plantaginaceae	Magnoliopsida
+GNRI	Digitalis purpurea	simple_indeterminate	1	indeterminate	high	terminal one-sided raceme	Plantaginaceae	Magnoliopsida
+NGCA034814905	Penstemon davidsonii	compound	2	mixed	medium	short thyrse of 1-4 verticillasters, cymes 1-2-flowered	Plantaginaceae	Magnoliopsida
+NGCA046254845	Penstemon smallii	compound	2	mixed	high	interrupted thyrse, cymes 2-6-flowered	Plantaginaceae	Magnoliopsida
+DCVZ	Plantago coronopus	simple_indeterminate	1	indeterminate	high	dense cylindrical spike on scape	Plantaginaceae	Magnoliopsida
+YKZB	Plantago maritima	simple_indeterminate	1	indeterminate	high	dense cylindrical spike on scape	Plantaginaceae	Magnoliopsida
+WOHL	Schlegelia parasitica	simple_indeterminate	1	indeterminate	low	axillary short racemes or fascicles	Schlegeliaceae	Magnoliopsida
+EJBY	Anticharis glandulosa	solitary	0	indeterminate	low	flowers solitary in leaf axils	Scrophulariaceae	Magnoliopsida
+NGCA019426215	Buddleja alternifolia	compound	2	mixed	medium	dense short thyrsoid clusters on previous year's wood	Scrophulariaceae	Magnoliopsida
+XRLM	Buddleja lindleyana	compound	2	mixed	high	terminal spike-like thyrses of few-flowered cymes	Scrophulariaceae	Magnoliopsida
+SIBR	Celsia arcturus	simple_indeterminate	1	indeterminate	medium	lax terminal raceme, flowers solitary per bract	Scrophulariaceae	Magnoliopsida
+COBX	Polypremum procumbens	solitary	0	determinate	medium	flowers solitary, sessile, terminal and in forks of dichotomous stems	Tetrachondraceae	Magnoliopsida
+PSHB	Lantana camara	simple_indeterminate	1	indeterminate	high	axillary pedunculate dense flat-topped heads	Verbenaceae	Magnoliopsida
+MQIV	Phyla dulcis	simple_indeterminate	1	indeterminate	high	axillary pedunculate dense ovoid spikes	Verbenaceae	Magnoliopsida
+GCFE	Verbena hastata	compound	2	indeterminate	high	terminal panicle of slender spikes	Verbenaceae	Magnoliopsida
+FALI	Calycanthus floridus	solitary	0	determinate	high	solitary terminal flowers on short leafy shoots	Calycanthaceae	Magnoliopsida
+MAQO	Gomortega keule	simple_indeterminate	1	indeterminate	medium	short axillary and terminal racemes	Gomortegaceae	Magnoliopsida
+BSVG	Gyrocarpus americanus	cymose	3	determinate	medium	terminal long-pedunculate dichotomously branched cymes	Hernandiaceae	Magnoliopsida
+NGCA003546025	Camphora micrantha	compound	3	mixed	medium	axillary and subterminal panicles with cymose ultimate branches	Lauraceae	Magnoliopsida
+VYLQ	Cassytha filiformis	simple_indeterminate	1	indeterminate	high	short few-flowered spikes on twining stems	Lauraceae	Magnoliopsida
+BCGB	Cinnamomum camphora	compound	3	mixed	high	axillary panicles, ultimate branches 2-3-flowered cymes	Lauraceae	Magnoliopsida
+KAYP	Lindera benzoin	simple_indeterminate	1	indeterminate	medium	sessile umbel-like clusters at nodes before leaves	Lauraceae	Magnoliopsida
+NGCA051132755	Persea americana	compound	3	mixed	high	axillary panicles near branch tips with cymose ultimate branches	Lauraceae	Magnoliopsida
+ABSS	Sassafras albidum	simple_indeterminate	1	indeterminate	medium	loose drooping racemes clustered at base of new shoots	Lauraceae	Magnoliopsida
+KRJP	Peumus boldus	cymose	2	determinate	medium	short axillary and terminal cymes, dioecious	Monimiaceae	Magnoliopsida
+QNPH	Colchicum autumnale	cymose	1	determinate	low	1-6 flowers from corm in a reduced cyme	Colchicaceae	Magnoliopsida
+GDKK	Gloriosa superba	solitary	0	indeterminate	high	flowers solitary in upper leaf axils on long pedicels	Colchicaceae	Magnoliopsida
+THEW	Lilium sargentiae	simple_indeterminate	1	indeterminate	medium	terminal raceme of 1-5 trumpet flowers	Liliaceae	Magnoliopsida
+OOSO	Helonias bullata	simple_indeterminate	1	indeterminate	high	dense terminal raceme on scape	Melanthiaceae	Magnoliopsida
+AFLV	Xerophyllum asphodeloides	simple_indeterminate	1	indeterminate	high	dense terminal raceme on tall scape	Melanthiaceae	Magnoliopsida
+MWYQ	Smilax bona-nox	simple_indeterminate	1	indeterminate	high	axillary pedunculate umbel	Smilacaceae	Magnoliopsida
+YZRI	Annona muricata	solitary	0	indeterminate	medium	flowers solitary or paired on twigs and old wood	Annonaceae	Magnoliopsida
+NGCA049466995	Asimina triloba	solitary	0	indeterminate	high	flowers solitary, axillary on previous year's wood	Annonaceae	Magnoliopsida
+PSJT	Uvaria microcarpa	cymose	1	determinate	low	1-few-flowered leaf-opposed or terminal cymes	Annonaceae	Magnoliopsida
+DHPO	Eupomatia bennettii	solitary	0	determinate	medium	flowers solitary, terminal	Eupomatiaceae	Magnoliopsida
+mbi	Magnolia biondii	solitary	0	determinate	high	solitary terminal flower	Magnoliaceae	Magnoliopsida
+WBOD	Magnolia grandiflora	solitary	0	determinate	high	solitary terminal flower	Magnoliaceae	Magnoliopsida
+NGCF029962835	Magnolia sinica	solitary	0	determinate	high	solitary terminal flower	Magnoliaceae	Magnoliopsida
+XQWC	Michelia maudiae	solitary	0	indeterminate	high	flowers solitary in leaf axils (on short axillary shoots)	Magnoliaceae	Magnoliopsida
+OBPL	Myristica fragrans	simple_indeterminate	1	indeterminate	medium	axillary umbelliform racemes, male 1-10-flowered, female 1-3-flowered	Myristicaceae	Magnoliopsida
+NFXV	Mammea americana	solitary	0	indeterminate	medium	flowers solitary or 2-3 in axils or on old wood	Calophyllaceae	Magnoliopsida
+ZBVT	Chrysobalanus icaco	cymose	2	determinate	medium	short axillary and terminal few-flowered cymes	Chrysobalanaceae	Magnoliopsida
+HBUQ	Licania michauxii	compound	2	mixed	medium	terminal paniculate cymes	Chrysobalanaceae	Magnoliopsida
+OSIP	Garcinia livingstonei	cymose	1	determinate	medium	axillary fascicles (condensed cymes) on old wood	Clusiaceae	Magnoliopsida
+FWCQ	Garcinia oblongifolia	cymose	1	determinate	medium	male flowers in fascicles of 3-10, female solitary	Clusiaceae	Magnoliopsida
+RPPC	Erythroxylum coca	simple_indeterminate	1	indeterminate	medium	axillary fascicles of 1-8 flowers	Erythroxylaceae	Magnoliopsida
+NGCA029891385	Erythroxylum novogranatense	simple_indeterminate	1	indeterminate	medium	axillary fascicles of 1-8 flowers	Erythroxylaceae	Magnoliopsida
+NGCF963576675	Euphorbia lathyris	cymose	3	determinate	high	terminal pseudumbel of 2-4 rays, repeatedly forked, bearing cyathia	Euphorbiaceae	Magnoliopsida
+RHAU	Euphorbia mesembryanthemifolia	cymose	2	determinate	low	cyathia solitary at nodes or in small cymose clusters on lateral branches	Euphorbiaceae	Magnoliopsida
+PXYR	Euphorbia pekinensis	cymose	3	determinate	high	terminal pseudumbel of 4-7 dichotomously forked rays bearing cyathia	Euphorbiaceae	Magnoliopsida
+NGCA028411795	Euphorbia peplus	cymose	3	determinate	high	terminal 3-rayed pseudumbel, rays repeatedly dichotomous, bearing cyathia	Euphorbiaceae	Magnoliopsida
+NGCF030052815	Hevea brasiliensis	compound	3	mixed	medium	axillary panicles of cymules; pistillate flowers terminating branches	Euphorbiaceae	Magnoliopsida
+NGCF041381405	Jatropha curcas	cymose	3	determinate	high	terminal corymbose dichasial cymes, female flowers central	Euphorbiaceae	Magnoliopsida
+mes	Manihot esculenta	compound	2	indeterminate	medium	terminal racemes or panicles, female flowers at base	Euphorbiaceae	Magnoliopsida
+XNLP	Manihot grahamii	compound	2	indeterminate	low	terminal lax racemes or panicles	Euphorbiaceae	Magnoliopsida
+NGCF937616625	Mercurialis annua	simple_indeterminate	1	indeterminate	medium	male glomerules on long-pedunculate axillary spikes; female 1-3 axillary	Euphorbiaceae	Magnoliopsida
+NGCF019578655	Ricinus communis	compound	2	mixed	high	terminal paniculate thyrse, male cymules below, female above	Euphorbiaceae	Magnoliopsida
+BNDE	Hypericum perforatum	cymose	3	determinate	high	terminal many-flowered dichasial corymbose cyme	Hypericaceae	Magnoliopsida
+OODC	Linum bienne	cymose	2	determinate	medium	lax few-flowered terminal cyme	Linaceae	Magnoliopsida
+AXPJ	Linum flavum	cymose	3	determinate	medium	dense many-flowered corymbose cyme	Linaceae	Magnoliopsida
+MYVH	Linum grandiflorum	cymose	2	determinate	medium	loose terminal cyme	Linaceae	Magnoliopsida
+HNCF	Linum hirsutum	cymose	2	determinate	medium	loose terminal cyme	Linaceae	Magnoliopsida
+AEPI	Linum leonii	cymose	1	determinate	medium	few (1-5)-flowered terminal cyme	Linaceae	Magnoliopsida
+BHYC	Linum lewisii	cymose	2	determinate	medium	loose terminal cymes with monochasial branches	Linaceae	Magnoliopsida
+KCPT	Linum macraei	cymose	2	determinate	low	scored from genus: terminal cymes with monochasial branches	Linaceae	Magnoliopsida
+NGCA965231395	Linum perenne	cymose	2	determinate	medium	loose terminal cymes with monochasial branches	Linaceae	Magnoliopsida
+TXMP	Linum strictum	cymose	2	determinate	medium	dense corymbose cymes of subsessile flowers	Linaceae	Magnoliopsida
+NGCA946122785	Linum tenue	cymose	2	determinate	low	loose terminal cymes with monochasial branches	Linaceae	Magnoliopsida
+VXOD	Linum tenuifolium	cymose	2	determinate	medium	loose corymbose cymes	Linaceae	Magnoliopsida
+NGCA964030455	Linum trigynum	cymose	2	determinate	low	few-flowered loose terminal cymes	Linaceae	Magnoliopsida
+MJAV	Linum usitatissimum	cymose	2	determinate	high	loose terminal corymbose cyme	Linaceae	Magnoliopsida
+XPBC	Galphimia gracilis	simple_indeterminate	1	indeterminate	high	terminal raceme of yellow flowers	Malpighiaceae	Magnoliopsida
+TVCU	Ochna mossambicensis	simple_indeterminate	1	indeterminate	low	few- to many-flowered racemes on short lateral shoots	Ochnaceae	Magnoliopsida
+CKDK	Ochna serrulata	solitary	0	determinate	medium	flowers usually solitary (occasionally paired) on short leafless side shoots	Ochnaceae	Magnoliopsida
+COAQ	Malesherbia fasciculata	simple_indeterminate	1	indeterminate	medium	condensed head-like cluster (glomerule) of 3-7 flowers	Passifloraceae	Magnoliopsida
+SIZE	Passiflora caerulea	solitary	0	determinate	high	flowers solitary in leaf axils	Passifloraceae	Magnoliopsida
+EZZT	Passiflora edulis	solitary	0	determinate	high	flowers solitary in leaf axils	Passifloraceae	Magnoliopsida
+NGCA028386065	Turnera subulata	solitary	0	determinate	high	flowers solitary, axillary, peduncle adnate to petiole	Passifloraceae	Magnoliopsida
+VNMY	Bischofia javanica	compound	2	indeterminate	medium	axillary panicles, female pendulous	Phyllanthaceae	Magnoliopsida
+RVGH	Drypetes deplanchei	simple_indeterminate	1	indeterminate	low	scored from genus: flowers in axillary fascicles, female often solitary	Putranjivaceae	Magnoliopsida
+shi	Sapria himalayana	solitary	0	determinate	high	single large flower emerging from host root	Rafflesiaceae	Magnoliopsida
+NGCA963924115	Dovyalis caffra	simple_indeterminate	1	indeterminate	low	male flowers in axillary fascicles, female solitary or few	Salicaceae	Magnoliopsida
+NGCF005239225	Populus alba	simple_indeterminate	1	indeterminate	high	unisexual catkins (aments)	Salicaceae	Magnoliopsida
+NGCF000495115	Populus euphratica	simple_indeterminate	1	indeterminate	high	unisexual catkins (aments)	Salicaceae	Magnoliopsida
+NGCF951802175	Populus nigra	simple_indeterminate	1	indeterminate	high	unisexual catkins (aments)	Salicaceae	Magnoliopsida
+NGCA018804465	Populus tomentosa	simple_indeterminate	1	indeterminate	high	unisexual catkins (aments)	Salicaceae	Magnoliopsida
+ptr	Populus trichocarpa	simple_indeterminate	1	indeterminate	high	unisexual catkins (aments)	Salicaceae	Magnoliopsida
+NGCA051991645	Populus x canadensis	simple_indeterminate	1	indeterminate	high	unisexual catkins (aments)	Salicaceae	Magnoliopsida
+INQX	Salix acutifolia	simple_indeterminate	1	indeterminate	high	unisexual catkins (aments)	Salicaceae	Magnoliopsida
+sbr	Salix brachista	simple_indeterminate	1	indeterminate	high	catkins terminal on short leafy shoots	Salicaceae	Magnoliopsida
+IEPQ	Salix dasyclados	simple_indeterminate	1	indeterminate	high	unisexual catkins (aments)	Salicaceae	Magnoliopsida
+GLVK	Salix eriocephala	simple_indeterminate	1	indeterminate	high	unisexual catkins (aments)	Salicaceae	Magnoliopsida
+RZTJ	Salix fargesii	simple_indeterminate	1	indeterminate	high	catkins terminal on leafy shoots	Salicaceae	Magnoliopsida
+NGCA029228605	Salix koriyanagi	simple_indeterminate	1	indeterminate	high	unisexual catkins (aments)	Salicaceae	Magnoliopsida
+LFOG	Salix purpurea	simple_indeterminate	1	indeterminate	high	unisexual catkins (aments)	Salicaceae	Magnoliopsida
+TDTF	Salix sachalinensis	simple_indeterminate	1	indeterminate	high	unisexual catkins (aments)	Salicaceae	Magnoliopsida
+NGCA029030765	Salix suchowensis	simple_indeterminate	1	indeterminate	high	unisexual catkins (aments)	Salicaceae	Magnoliopsida
+NGCA029204005	Salix udensis	simple_indeterminate	1	indeterminate	high	unisexual catkins (aments)	Salicaceae	Magnoliopsida
+NGCA900750625	Salix viminalis	simple_indeterminate	1	indeterminate	high	unisexual catkins (aments)	Salicaceae	Magnoliopsida
+NJLF	Viola canadensis	solitary	0	determinate	high	flowers solitary on axillary peduncles	Violaceae	Magnoliopsida
+LPGY	Viola tricolor	solitary	0	determinate	high	flowers solitary on axillary peduncles	Violaceae	Magnoliopsida
+KPTE	Bixa orellana	compound	2	indeterminate	medium	terminal panicle	Bixaceae	Magnoliopsida
+NGCA054771815	Rubroshorea leprosula	compound	2	indeterminate	medium	axillary/terminal panicle with secund flowers on branchlets	Dipterocarpaceae	Magnoliopsida
+NGCA054771895	Shorea laevis	compound	2	indeterminate	medium	panicle with secund flowers on short branches	Dipterocarpaceae	Magnoliopsida
+NGCA001974805	Corchorus capsularis	cymose	1	determinate	high	few-flowered axillary or leaf-opposed cymes	Malvaceae	Magnoliopsida
+col	Corchorus olitorius	cymose	1	determinate	high	1-3-flowered axillary cymes	Malvaceae	Magnoliopsida
+NGCA051046955	Craigia yunnanensis	cymose	1	determinate	low	few-flowered axillary cymes	Malvaceae	Magnoliopsida
+WYIG	Dombeya burgessiae	cymose	2	determinate	medium	axillary long-pedunculate umbel-like compound cymes	Malvaceae	Magnoliopsida
+dzi	Durio zibethinus	cymose	2	determinate	medium	fascicled corymbose cymes of 3-30 flowers on older branches	Malvaceae	Magnoliopsida
+NGCF025698485	Gossypium arboreum	solitary	0	determinate	high	flowers solitary, terminal on sympodial fruiting branches (appearing leaf-opposed)	Malvaceae	Magnoliopsida
+NGCA013487665	Gossypium aridum	solitary	0	determinate	medium	flowers solitary, terminal on sympodial fruiting branches (appearing leaf-opposed)	Malvaceae	Magnoliopsida
+NGCA013677265	Gossypium armourianum	solitary	0	determinate	medium	flowers solitary, terminal on sympodial fruiting branches (appearing leaf-opposed)	Malvaceae	Magnoliopsida
+NGCA005393395	Gossypium australe	solitary	0	determinate	medium	flowers solitary, terminal on sympodial fruiting branches (appearing leaf-opposed)	Malvaceae	Magnoliopsida
+NGCA007990325	Gossypium darwinii	solitary	0	determinate	medium	flowers solitary, terminal on sympodial fruiting branches (appearing leaf-opposed)	Malvaceae	Magnoliopsida
+NGCA013677245	Gossypium davidsonii	solitary	0	determinate	medium	flowers solitary, terminal on sympodial fruiting branches (appearing leaf-opposed)	Malvaceae	Magnoliopsida
+NGCA013467495	Gossypium gossypioides	solitary	0	determinate	medium	flowers solitary, terminal on sympodial fruiting branches (appearing leaf-opposed)	Malvaceae	Magnoliopsida
+NGCA013677255	Gossypium harknessii	solitary	0	determinate	medium	flowers solitary, terminal on sympodial fruiting branches (appearing leaf-opposed)	Malvaceae	Magnoliopsida
+ghi	Gossypium hirsutum	solitary	0	determinate	high	flowers solitary, terminal on sympodial fruiting branches (appearing leaf-opposed)	Malvaceae	Magnoliopsida
+NGCA013677235	Gossypium klotzschianum	solitary	0	determinate	medium	flowers solitary, terminal on sympodial fruiting branches (appearing leaf-opposed)	Malvaceae	Magnoliopsida
+NGCA013511315	Gossypium laxum	solitary	0	determinate	medium	flowers solitary, terminal on sympodial fruiting branches (appearing leaf-opposed)	Malvaceae	Magnoliopsida
+NGCA013467485	Gossypium lobatum	solitary	0	determinate	medium	flowers solitary, terminal on sympodial fruiting branches (appearing leaf-opposed)	Malvaceae	Magnoliopsida
+gra	Gossypium raimondii	solitary	0	determinate	high	flowers solitary, terminal on sympodial fruiting branches (appearing leaf-opposed)	Malvaceae	Magnoliopsida
+NGCA013677275	Gossypium schwendimanii	solitary	0	determinate	medium	flowers solitary, terminal on sympodial fruiting branches (appearing leaf-opposed)	Malvaceae	Magnoliopsida
+NGCA020496765	Gossypium stocksii	solitary	0	determinate	medium	flowers solitary, terminal on sympodial fruiting branches (appearing leaf-opposed)	Malvaceae	Magnoliopsida
+NGCA013467465	Gossypium trilobum	solitary	0	determinate	medium	flowers solitary, terminal on sympodial fruiting branches (appearing leaf-opposed)	Malvaceae	Magnoliopsida
+NGCA047302245	Hibiscus cannabinus	solitary	0	determinate	high	flowers solitary in leaf axils	Malvaceae	Magnoliopsida
+NGCA038485145	Hibiscus sabdariffa	solitary	0	determinate	high	flowers solitary in leaf axils	Malvaceae	Magnoliopsida
+NGCF006381635	Hibiscus syriacus	solitary	0	determinate	high	flowers solitary in leaf axils	Malvaceae	Magnoliopsida
+NGCA030270665	Hibiscus trionum	solitary	0	determinate	high	flowers solitary in leaf axils	Malvaceae	Magnoliopsida
+ZSAB	Hoheria angustifolia	cymose	1	determinate	medium	flowers solitary or in axillary 2-5-flowered cymose fascicles	Malvaceae	Magnoliopsida
+NGCA051295405	Pityranthe trichosperma	compound	2	mixed	low	terminal and axillary panicles of cymes (as Diplodiscus trichospermus)	Malvaceae	Magnoliopsida
+NGCA051307295	Pterospermum kingtungense	solitary	0	determinate	medium	flowers solitary, nearly sessile	Malvaceae	Magnoliopsida
+NGCA050990945	Reevesia pubescens	cymose	3	determinate	medium	terminal corymbose many-flowered compound cymes	Malvaceae	Magnoliopsida
+NGCF053813885	Theobroma cacao	cymose	2	determinate	medium	cauliflorous fascicles of condensed dichasial cymes on cushions	Malvaceae	Magnoliopsida
+ATFX	Muntingia calabura	cymose	1	determinate	medium	1-3(-5) flowers in supra-axillary fascicles	Muntingiaceae	Magnoliopsida
+PUDI	Daphne giraldii	simple_indeterminate	1	indeterminate	medium	terminal capitate cluster of 3-8 flowers	Thymelaeaceae	Magnoliopsida
+AWJM	Edgeworthia papyrifera	simple_indeterminate	1	indeterminate	high	dense hemispherical head of 30-50 flowers, pendulous	Thymelaeaceae	Magnoliopsida
+AJJE	Terminalia neotaliala	simple_indeterminate	1	indeterminate	medium	axillary spikes	Combretaceae	Magnoliopsida
+RJNQ	Lagerstroemia indica	compound	3	indeterminate	medium	large terminal panicle	Lythraceae	Magnoliopsida
+pgr	Punica granatum	cymose	1	determinate	medium	flowers 1-5 in terminal few-flowered cymes	Lythraceae	Magnoliopsida
+NGCA035582545	Trapa natans	solitary	0	determinate	high	flowers solitary in axils of rosette leaves	Lythraceae	Magnoliopsida
+WWQZ	Medinilla magnifica	compound	3	mixed	medium	large pendent panicle of cymes with pink bracts	Melastomataceae	Magnoliopsida
+NGCA023653495	Melastoma candidum	cymose	2	determinate	medium	terminal umbel-like corymbose cyme of 3-7 flowers	Melastomataceae	Magnoliopsida
+SWGX	Tetrazygia bicolor	compound	3	mixed	medium	terminal panicle of cymes	Melastomataceae	Magnoliopsida
+NGCA046226855	Eucalyptus globulus	solitary	0	determinate	medium	buds solitary in leaf axils (subsp. globulus); 3-7 in other subspecies	Myrtaceae	Magnoliopsida
+egr	Eucalyptus grandis	simple_indeterminate	1	indeterminate	high	axillary umbel of 7-11 buds	Myrtaceae	Magnoliopsida
+AYMT	Eucalyptus leucoxylon	simple_indeterminate	1	indeterminate	high	axillary umbel of 3 buds	Myrtaceae	Magnoliopsida
+NGCF020921035	Rhodamnia argentea	cymose	1	determinate	medium	axillary cymes usually of 3 flowers	Myrtaceae	Magnoliopsida
+NGCA024733475	Syzygium grande	compound	3	mixed	medium	terminal or axillary panicle of triads	Myrtaceae	Magnoliopsida
+NEBM	Syzygium micranthum	compound	3	mixed	low	scored from genus: panicle of triads	Myrtaceae	Magnoliopsida
+NGCF021117445	Syzygium oleosum	compound	3	mixed	medium	terminal or upper-axillary panicle of triads	Myrtaceae	Magnoliopsida
+FGDU	Syzygium paniculatum	compound	3	mixed	medium	terminal and axillary panicles of triads	Myrtaceae	Magnoliopsida
+NGCA981131285	Ludwigia hexapetala	solitary	0	determinate	high	flowers solitary in upper leaf axils	Onagraceae	Magnoliopsida
+GVCB	Oenothera affinis	simple_indeterminate	1	indeterminate	medium	flowers in a terminal bracteate spike	Onagraceae	Magnoliopsida
+EQYT	Oenothera berlandieri	solitary	0	determinate	medium	flowers solitary in axils of distal leaves, buds nodding	Onagraceae	Magnoliopsida
+BZDF	Oenothera biennis	simple_indeterminate	1	indeterminate	high	flowers in a terminal bracteate spike	Onagraceae	Magnoliopsida
+KBRW	Oenothera clelandii	simple_indeterminate	1	indeterminate	medium	flowers in a terminal bracteate spike	Onagraceae	Magnoliopsida
+WBXY	Oenothera elata	simple_indeterminate	1	indeterminate	high	flowers in a terminal bracteate spike	Onagraceae	Magnoliopsida
+AXNH	Oenothera filiformis	compound	2	indeterminate	medium	many branched spikes (paniculate)	Onagraceae	Magnoliopsida
+PMTB	Oenothera gaura	compound	2	indeterminate	medium	branched spikes (paniculate)	Onagraceae	Magnoliopsida
+ZINQ	Oenothera grandiflora	simple_indeterminate	1	indeterminate	medium	flowers in a terminal bracteate spike	Onagraceae	Magnoliopsida
+IMZV	Oenothera grandis	solitary	0	determinate	medium	flowers solitary in axils of distal leaves	Onagraceae	Magnoliopsida
+ARYD	Oenothera laciniata	solitary	0	determinate	medium	flowers solitary in axils of distal leaves	Onagraceae	Magnoliopsida
+HPNZ	Oenothera longituba	simple_indeterminate	1	indeterminate	low	scored from genus: flowers in a terminal spike	Onagraceae	Magnoliopsida
+CJGZ	Oenothera nana	solitary	0	determinate	low	dwarf plant with sessile flowers in leaf axils	Onagraceae	Magnoliopsida
+DZLN	Oenothera picensis	simple_indeterminate	1	indeterminate	medium	flowers in a terminal bracteate spike	Onagraceae	Magnoliopsida
+YHLF	Oenothera rhombipetala	simple_indeterminate	1	indeterminate	high	dense terminal bracteate spike	Onagraceae	Magnoliopsida
+UJGI	Oenothera rosea	solitary	0	determinate	medium	flowers solitary in axils of distal leaves	Onagraceae	Magnoliopsida
+SJAN	Oenothera serrulata	solitary	0	determinate	medium	flowers solitary in leaf axils (Calylophus)	Onagraceae	Magnoliopsida
+XZAQ	Oenothera speciosa	solitary	0	determinate	medium	flowers solitary in axils of distal leaves, buds nodding	Onagraceae	Magnoliopsida
+JKNQ	Oenothera suffulta	simple_indeterminate	1	indeterminate	medium	terminal spike, usually unbranched	Onagraceae	Magnoliopsida
+HKMQ	Oenothera villaricae	simple_indeterminate	1	indeterminate	low	flowers in a terminal bracteate spike	Onagraceae	Magnoliopsida
+NGCF057512225	Brasenia schreberi	solitary	0	determinate	high	flowers solitary on long axillary peduncles	Cabombaceae	Magnoliopsida
+WTKZ	Nuphar advena	solitary	0	determinate	high	flowers solitary on long peduncles	Nymphaeaceae	Magnoliopsida
+NGCF984573655	Nuphar pumila	solitary	0	determinate	high	flowers solitary on long peduncles	Nymphaeaceae	Magnoliopsida
+NGCF008831285	Nymphaea colorata	solitary	0	determinate	high	flowers solitary on long peduncles	Nymphaeaceae	Magnoliopsida
+NGCF059791555	Nymphaea micrantha	solitary	0	determinate	high	flowers solitary on long peduncles	Nymphaeaceae	Magnoliopsida
+NGCA011799765	Nymphaea thermarum	solitary	0	determinate	high	flowers solitary on peduncles	Nymphaeaceae	Magnoliopsida
+NGCA965616825	Victoria cruziana	solitary	0	determinate	high	flowers solitary on long peduncles	Nymphaeaceae	Magnoliopsida
+NGCA001972305	Cephalotus follicularis	compound	2	mixed	medium	terminal panicle of small cymules on long scape	Cephalotaceae	Magnoliopsida
+TIUZ	Cunonia capensis	simple_indeterminate	1	indeterminate	high	paired dense spike-like axillary racemes	Cunoniaceae	Magnoliopsida
+THHD	Elaeocarpus sylvestris	simple_indeterminate	1	indeterminate	high	axillary racemes	Elaeocarpaceae	Magnoliopsida
+NGCA054471195	Oxalis oulophora	solitary	0	determinate	low	scored from Cape Oxalis: flowers solitary on 1-flowered peduncles	Oxalidaceae	Magnoliopsida
+DGXS	Freycinetia multiflora	compound	2	indeterminate	medium	terminal cluster of several spadices (cephalia) with colored bracts	Pandanaceae	Magnoliopsida
+NGCA055697745	Stemona tuberosa	solitary	0	determinate	low	flowers solitary or 2-3 on axillary peduncles	Stemonaceae	Magnoliopsida
+SILJ	Talbotia elegans	solitary	0	determinate	medium	flowers solitary, terminal on long peduncles	Velloziaceae	Magnoliopsida
+QOXT	Xerophyta villosa	solitary	0	determinate	medium	flowers solitary, terminal on long peduncles	Velloziaceae	Magnoliopsida
+NGCF029961685	Aristolochia californica	solitary	0	determinate	medium	flowers solitary in leaf axils	Aristolochiaceae	Magnoliopsida
+PAWA	Aristolochia elegans	solitary	0	determinate	high	flowers solitary in leaf axils	Aristolochiaceae	Magnoliopsida
+NGCA019845555	Aristolochia fimbriata	solitary	0	determinate	high	flowers solitary in leaf axils	Aristolochiaceae	Magnoliopsida
+QDVW	Saruma henryi	solitary	0	determinate	high	flowers solitary, terminal or axillary	Asaraceae	Magnoliopsida
+XSZI	Peperomia fraseri	compound	2	indeterminate	medium	numerous spikes arranged spirally on a long raceme	Piperaceae	Magnoliopsida
+MUNP	Piper auritum	simple_indeterminate	1	indeterminate	high	solitary leaf-opposed spike	Piperaceae	Magnoliopsida
+CSSK	Houttuynia cordata	simple_indeterminate	1	indeterminate	high	dense spike subtended by 4 white bracts	Saururaceae	Magnoliopsida
+OPDF	Saururus cernuus	simple_indeterminate	1	indeterminate	high	nodding spike-like raceme	Saururaceae	Magnoliopsida
+aco	Ananas comosus	simple_indeterminate	1	indeterminate	high	dense terminal spike (head) of flowers topped by leafy crown	Bromeliaceae	Magnoliopsida
+BYPY	Brocchinia reducta	compound	3	indeterminate	medium	bipinnate paniculate inflorescence	Bromeliaceae	Magnoliopsida
+NGCA011114355	Carex littledalei	compound	2	indeterminate	low	several spikes, terminal staminate, lateral pistillate	Cyperaceae	Magnoliopsida
+NGCF964058835	Carex rostrata	compound	2	indeterminate	high	2-4 staminate terminal spikes and 2-5 pistillate lateral spikes	Cyperaceae	Magnoliopsida
+PWSG	Cyperus papyrus	compound	3	indeterminate	high	umbel of numerous rays with raylets bearing digitate spikelet clusters	Cyperaceae	Magnoliopsida
+WBIB	Lepidosperma gibsonii	compound	2	indeterminate	low	scored from genus: narrow panicle of spikelets	Cyperaceae	Magnoliopsida
+XPAF	Mapania palustris	compound	2	indeterminate	medium	terminal globose head of spikelets with leafy bracts	Cyperaceae	Magnoliopsida
+NGCA027562975	Rhynchospora breviuscula	compound	3	indeterminate	low	anthela of corymbose spikelet clusters	Cyperaceae	Magnoliopsida
+NGCA028095005	Rhynchospora pubera	compound	3	indeterminate	low	terminal and lateral dense fascicles of spikelets	Cyperaceae	Magnoliopsida
+NGCA059642725	Joinvillea ascendens	compound	3	indeterminate	medium	terminal much-branched panicle	Joinvilleaceae	Magnoliopsida
+NGCA027726005	Juncus effusus	compound	3	mixed	medium	pseudolateral many-flowered decompound anthela (cymose panicle)	Juncaceae	Magnoliopsida
+CIEA	Juncus inflexus	compound	3	mixed	medium	pseudolateral decompound anthela (cymose panicle)	Juncaceae	Magnoliopsida
+NGCA053567775	Aegilops geniculata	compound	2	indeterminate	high	short spike of 2-4 spikelets	Poaceae	Magnoliopsida
+ata	Aegilops tauschii	compound	2	indeterminate	high	cylindrical spike of spikelets	Poaceae	Magnoliopsida
+NGCA964340505	Alopecurus aequalis	compound	2	indeterminate	high	dense cylindrical spike-like panicle of spikelets	Poaceae	Magnoliopsida
+NGCA060683985	Andropogon gerardi	compound	2	indeterminate	medium	2-7 digitate racemes of paired spikelets	Poaceae	Magnoliopsida
+NGCA050947905	Aristida adscensionis	compound	2	indeterminate	medium	narrow panicle of spikelets	Poaceae	Magnoliopsida
+HATH	Aristida stricta	compound	2	indeterminate	medium	narrow spike-like panicle of spikelets	Poaceae	Magnoliopsida
+RMVB	Avena fatua	compound	2	indeterminate	medium	open panicle, spikelets pendulous on whorled branches	Poaceae	Magnoliopsida
+NGCA965643865	Bambusa tulda	compound	3	indeterminate	medium	large leafless compound panicle of pseudospikelet clusters	Poaceae	Magnoliopsida
+bdi	Brachypodium distachyon	compound	2	indeterminate	high	raceme of 1-3(-5) spikelets	Poaceae	Magnoliopsida
+cpu	Cenchrus purpureus	compound	2	indeterminate	medium	bristly false spike of involucral fascicles of spikelets	Poaceae	Magnoliopsida
+ROEI	Cymbopogon nardus	compound	3	indeterminate	high	large decompound spatheate panicle of paired racemes	Poaceae	Magnoliopsida
+IADP	Deschampsia cespitosa	compound	3	indeterminate	high	open panicle with rebranched branches	Poaceae	Magnoliopsida
+NGCA001633215	Dichanthelium oligosanthes	compound	3	indeterminate	medium	open panicle with secondary branches	Poaceae	Magnoliopsida
+dex	Digitaria exilis	compound	2	indeterminate	high	2-5 digitate racemes of spikelets	Poaceae	Magnoliopsida
+NGCA032690845	Eleusine coracana	compound	2	indeterminate	high	4-10 digitate spikes of spikelets	Poaceae	Magnoliopsida
+ecu	Eragrostis curvula	compound	3	indeterminate	high	open much-branched panicle	Poaceae	Magnoliopsida
+NGCA052817425	Festuca glaucescens	compound	3	indeterminate	medium	panicle with branched lower branches	Poaceae	Magnoliopsida
+hvu	Hordeum vulgare	compound	2	indeterminate	high	spike of spikelet triplets	Poaceae	Magnoliopsida
+lpe	Lolium perenne	compound	2	indeterminate	high	spike of edgewise spikelets	Poaceae	Magnoliopsida
+NGCF022539505	Lolium rigidum	compound	2	indeterminate	high	spike of edgewise spikelets	Poaceae	Magnoliopsida
+YPIC	Microstegium vimineum	compound	2	indeterminate	medium	1-several subdigitate racemes of spikelets	Poaceae	Magnoliopsida
+NGCF019320115	Miscanthus floridulus	compound	2	indeterminate	medium	panicle of numerous racemes of paired spikelets	Poaceae	Magnoliopsida
+NGCA904845875	Miscanthus lutarioriparius	compound	2	indeterminate	medium	panicle of numerous racemes of paired spikelets	Poaceae	Magnoliopsida
+msi	Miscanthus sinensis	compound	2	indeterminate	medium	fan-shaped panicle of numerous racemes of paired spikelets	Poaceae	Magnoliopsida
+ZENX	Neurachne alopecuroidea	compound	2	indeterminate	medium	dense spike-like panicle of spikelets	Poaceae	Magnoliopsida
+BPKH	Neurachne annularis	compound	2	indeterminate	low	dense spike-like panicle of spikelets	Poaceae	Magnoliopsida
+BXAY	Neurachne minor	compound	2	indeterminate	low	dense spike-like panicle of spikelets	Poaceae	Magnoliopsida
+ZMGN	Neurachne munroi	compound	2	indeterminate	medium	dense spike-like panicle of spikelets	Poaceae	Magnoliopsida
+NNOK	Neurachne tenuifolia	compound	2	indeterminate	low	dense spike-like panicle of spikelets	Poaceae	Magnoliopsida
+oth	Oropetium thomaeum	compound	2	indeterminate	high	slender unilateral spike of spikelets	Poaceae	Magnoliopsida
+oal	Oryza alta	compound	3	indeterminate	medium	large panicle with primary and secondary branches	Poaceae	Magnoliopsida
+obr	Oryza brachyantha	compound	2	indeterminate	medium	narrow panicle, spikelets on unbranched primary branches	Poaceae	Magnoliopsida
+NGCF000147395	Oryza glaberrima	compound	3	indeterminate	medium	panicle with primary and few secondary branches	Poaceae	Magnoliopsida
+osa	Oryza sativa	compound	3	indeterminate	high	panicle with primary and secondary branches	Poaceae	Magnoliopsida
+pha	Panicum hallii	compound	3	indeterminate	medium	open panicle with secondary branches	Poaceae	Magnoliopsida
+SOHV	Panicum miliaceum	compound	3	indeterminate	high	much-branched panicle	Poaceae	Magnoliopsida
+NGCF016808335	Panicum virgatum	compound	3	indeterminate	high	open much-branched panicle	Poaceae	Magnoliopsida
+XUAB	Paraneurachne muelleri	compound	2	indeterminate	medium	spike-like panicle of spikelets	Poaceae	Magnoliopsida
+NGCA036689595	Paspalum saurae	compound	2	indeterminate	medium	several racemes along a central axis	Poaceae	Magnoliopsida
+NGCA059746145	Pharus latifolius	compound	2	indeterminate	medium	open panicle, paired spikelets along branches	Poaceae	Magnoliopsida
+NGCF958298935	Phragmites australis	compound	3	indeterminate	high	large plumose much-branched panicle	Poaceae	Magnoliopsida
+ped	Phyllostachys edulis	compound	3	indeterminate	medium	compound spicate clusters of pseudospikelets on flowering branches	Poaceae	Magnoliopsida
+ssp	Saccharum spontaneum	compound	3	indeterminate	high	panicle with whorled branches rebranched into racemes	Poaceae	Magnoliopsida
+sce	Secale cereale	compound	2	indeterminate	high	spike of spikelets	Poaceae	Magnoliopsida
+sit	Setaria italica	compound	3	indeterminate	medium	dense spike-like panicle, branches rebranched, with bristles	Poaceae	Magnoliopsida
+svi	Setaria viridis	compound	3	indeterminate	medium	dense cylindrical panicle, branches rebranched, with bristles	Poaceae	Magnoliopsida
+sbi	Sorghum bicolor	compound	3	indeterminate	high	panicle with primary branches rebranched into racemes	Poaceae	Magnoliopsida
+NGCA050613795	Stipagrostis hirtigluma	compound	2	indeterminate	low	narrow to loose panicle of spikelets	Poaceae	Magnoliopsida
+NGCA057662145	Themeda triandra	compound	3	indeterminate	high	compound spatheate panicle of raceme clusters	Poaceae	Magnoliopsida
+XBKS	Thyridolepis mitchelliana	compound	2	indeterminate	medium	narrow panicle of spikelets	Poaceae	Magnoliopsida
+WCOR	Thyridolepis multiculmis	compound	2	indeterminate	low	narrow panicle of spikelets	Poaceae	Magnoliopsida
+tae	Triticum aestivum	compound	2	indeterminate	high	spike of spikelets	Poaceae	Magnoliopsida
+tdi	Triticum dicoccoides	compound	2	indeterminate	high	spike of spikelets	Poaceae	Magnoliopsida
+ttu	Triticum turgidum	compound	2	indeterminate	high	spike of spikelets	Poaceae	Magnoliopsida
+NGCF056163025	Triticum urartu	compound	2	indeterminate	high	spike of spikelets	Poaceae	Magnoliopsida
+GZSF	Uniola paniculata	compound	2	indeterminate	medium	contracted panicle of large flattened spikelets	Poaceae	Magnoliopsida
+NGCA964030465	Urochloa decumbens	compound	2	indeterminate	high	2-5 racemes along a central axis	Poaceae	Magnoliopsida
+NGCA965614515	Urochloa humidicola	compound	2	indeterminate	high	2-5 racemes along a central axis	Poaceae	Magnoliopsida
+zma	Zea mays	compound	2	indeterminate	high	terminal tassel (panicle of paired spikelets) and lateral ears (spikes of paired spikelets)	Poaceae	Magnoliopsida
+NGCA019279435	Zizania palustris	compound	2	indeterminate	medium	panicle, pistillate upper branches and staminate lower branches	Poaceae	Magnoliopsida
+zjn	Zoysia japonica	compound	2	indeterminate	high	single raceme of 1-flowered spikelets	Poaceae	Magnoliopsida
+BSTR	Chondropetalum tectorum	compound	2	indeterminate	medium	dense terminal cluster of spikelets subtended by spathes	Restionaceae	Magnoliopsida
+NGCF048772165	Typha angustifolia	simple_indeterminate	1	indeterminate	high	dense cylindrical spike, staminate above pistillate	Typhaceae	Magnoliopsida
+NGCF019914945	Typha latifolia	simple_indeterminate	1	indeterminate	high	dense cylindrical spike, staminate above pistillate	Typhaceae	Magnoliopsida
+NGCF056320005	Nelumbo lutea	solitary	0	determinate	high	flowers solitary on long peduncles	Nelumbonaceae	Magnoliopsida
+nnu	Nelumbo nucifera	solitary	0	determinate	high	flowers solitary on long peduncles	Nelumbonaceae	Magnoliopsida
+VQFW	Platanus occidentalis	simple_indeterminate	1	indeterminate	high	unisexual globose heads, usually 1 per peduncle	Platanaceae	Magnoliopsida
+GRRW	Grevillea robusta	compound	2	indeterminate	medium	terminal secund racemose conflorescence simple to 4-branched; flowers paired	Proteaceae	Magnoliopsida
+SIIK	Hakea drupacea	simple_indeterminate	1	indeterminate	medium	axillary short raceme of c. 10-20 paired flowers	Proteaceae	Magnoliopsida
+NGCF041222555	Hakea prostrata	simple_indeterminate	1	indeterminate	medium	axillary short umbel-like raceme of 12-30 flowers	Proteaceae	Magnoliopsida
+NGCF013358625	Macadamia integrifolia	simple_indeterminate	1	indeterminate	high	pendulous axillary raceme 10-30 cm; flowers paired	Proteaceae	Magnoliopsida
+NGCA028583415	Protea cynaroides	simple_indeterminate	1	indeterminate	high	single large terminal head surrounded by coloured involucral bracts	Proteaceae	Magnoliopsida
+NGCF018873765	Telopea speciosissima	simple_indeterminate	1	indeterminate	high	dense terminal globose head-like raceme of paired flowers with red involucral bracts	Proteaceae	Magnoliopsida
+AALA	Meliosma cuneifolia	compound	3	indeterminate	medium	large terminal pyramidal panicle with c. 3 orders of branches	Sabiaceae	Magnoliopsida
+YHFG	Nandina domestica	compound	3	indeterminate	high	large terminal decompound panicle 20-35 cm	Berberidaceae	Magnoliopsida
+WFBF	Podophyllum peltatum	solitary	0	determinate	high	single nodding flower in the fork between two leaves (terminal)	Berberidaceae	Magnoliopsida
+NGCA014058105	Kingdonia uniflora	solitary	0	determinate	high	single terminal flower on scape	Circaeasteraceae	Magnoliopsida
+NGCF017979445	Akebia trifoliata	simple_indeterminate	1	indeterminate	high	axillary raceme with few basal female and many distal male flowers	Lardizabalaceae	Magnoliopsida
+NGCA059336085	Fibraurea recisa	compound	3	mixed	low	large cauliflorous panicle on old stems with small cymose flower clusters	Menispermaceae	Magnoliopsida
+NGCA039657325	Stephania cephalantha	cymose	2	determinate	medium	male: capitate cymes in umbels on long peduncles; female: single capitate cyme	Menispermaceae	Magnoliopsida
+NGCA039657345	Stephania japonica	cymose	2	determinate	medium	axillary compound umbelliform cyme	Menispermaceae	Magnoliopsida
+NGCA039657365	Stephania yunnanensis	cymose	2	determinate	low	compound umbelliform cymes; scored from genus	Menispermaceae	Magnoliopsida
+CCHG	Argemone mexicana	solitary	0	determinate	high	solitary terminal flowers on branch tips	Papaveraceae	Magnoliopsida
+AUGV	Capnoides sempervirens	compound	2	indeterminate	medium	few-flowered racemes terminating branches, forming loose panicle	Papaveraceae	Magnoliopsida
+XMVD	Chelidonium majus	simple_indeterminate	1	indeterminate	medium	axillary pedunculate umbel of 2-8 flowers	Papaveraceae	Magnoliopsida
+NGCF041429995	Eschscholzia californica	solitary	0	determinate	high	solitary terminal flowers on long peduncles	Papaveraceae	Magnoliopsida
+NMGG	Hypecoum procumbens	cymose	2	determinate	medium	few-several-flowered dichasial cymes on forked stems	Papaveraceae	Magnoliopsida
+NGCA002174775	Macleaya cordata	compound	3	indeterminate	medium	large terminal plume-like much-branched panicle	Papaveraceae	Magnoliopsida
+NGCA023531295	Papaver armeniacum	solitary	0	determinate	medium	solitary terminal flowers on long peduncles; genus uniform	Papaveraceae	Magnoliopsida
+NGCA023531105	Papaver atlanticum	solitary	0	determinate	high	solitary flowers on long scapes	Papaveraceae	Magnoliopsida
+NGCA023529315	Papaver bracteatum	solitary	0	determinate	high	solitary large terminal flower with bracts below calyx	Papaveraceae	Magnoliopsida
+NGCA023531435	Papaver californicum	solitary	0	determinate	medium	solitary terminal flowers on long peduncles	Papaveraceae	Magnoliopsida
+NGCA023529015	Papaver nudicaule	solitary	0	determinate	high	solitary flower on leafless scape	Papaveraceae	Magnoliopsida
+IORZ	Papaver rhoeas	solitary	0	determinate	high	solitary terminal flowers on long peduncles	Papaveraceae	Magnoliopsida
+EPRK	Papaver setigerum	solitary	0	determinate	high	solitary terminal flowers on long peduncles	Papaveraceae	Magnoliopsida
+pso	Papaver somniferum	solitary	0	determinate	high	solitary terminal flower on long peduncle	Papaveraceae	Magnoliopsida
+XHKT	Sanguinaria canadensis	solitary	0	determinate	high	single flower on scape	Papaveraceae	Magnoliopsida
+ZUHO	Anemone hupehensis	cymose	2	determinate	medium	compound dichasial cyme 2-3 times branched, 3-many flowers	Ranunculaceae	Magnoliopsida
+UPOG	Anemone pulsatilla	solitary	0	determinate	high	single terminal flower on scape above involucre	Ranunculaceae	Magnoliopsida
+NGCA002738505	Aquilegia coerulea	cymose	1	determinate	medium	few-flowered (1-3) terminal cyme	Ranunculaceae	Magnoliopsida
+aox	Aquilegia oxysepala	cymose	1	determinate	medium	terminal cyme of 3-5 flowers	Ranunculaceae	Magnoliopsida
+NGCF015680905	Coptis chinensis	cymose	2	determinate	medium	scape with monochasial or dichasial cyme of 3-8 flowers	Ranunculaceae	Magnoliopsida
+VGHH	Hydrastis canadensis	solitary	0	determinate	high	single terminal flower above two leaves	Ranunculaceae	Magnoliopsida
+NGCA049309505	Ranunculus cassubicifolius	cymose	2	determinate	low	loose few-several-flowered cyme on branched stems; auricomus group	Ranunculaceae	Magnoliopsida
+NGCA013358455	Thalictrum thalictroides	cymose	1	determinate	medium	umbel-like cyme of 2-6 flowers with central terminal flower above involucre	Ranunculaceae	Magnoliopsida
+cansat	Cannabis sativa	compound	2	mixed	medium	dioecious; male loose axillary panicles of cymes; female paired flowers in bracteate spike-like clusters	Cannabaceae	Magnoliopsida
+KYAD	Celtis occidentalis	cymose	1	determinate	medium	staminate flowers in small axillary cymes; pistillate solitary or paired in upper axils	Cannabaceae	Magnoliopsida
+NGCF963169125	Humulus lupulus	compound	2	mixed	medium	dioecious; male loose axillary panicles; female cone-like spikes of paired flowers	Cannabaceae	Magnoliopsida
+NGCA002914805	Trema andersonii	cymose	2	determinate	medium	small axillary dichasial cymes; scored from genus	Cannabaceae	Magnoliopsida
+NGCA002914845	Trema orientale	cymose	2	determinate	medium	dense axillary dichasial cymes	Cannabaceae	Magnoliopsida
+RBYC	Elaeagnus pungens	simple_indeterminate	1	indeterminate	low	1-3 flowers in leaf axils forming short racemes	Elaeagnaceae	Magnoliopsida
+EDHN	Ficus religiosa	simple_indeterminate	1	indeterminate	medium	paired axillary syconia (closed receptacle of flowers) scored as single head	Moraceae	Magnoliopsida
+XVJB	Morus nigra	simple_indeterminate	1	indeterminate	high	male catkins; female short dense spikes	Moraceae	Magnoliopsida
+NGCF000414095	Morus notabilis	simple_indeterminate	1	indeterminate	medium	male catkins; female short spikes; genus uniform	Moraceae	Magnoliopsida
+NGCA007844105	Rhamnella rubrinervis	cymose	1	determinate	low	few-flowered axillary cymes or fascicles; scored from genus	Rhamnaceae	Magnoliopsida
+WVEF	Rhamnus caroliniana	cymose	1	determinate	medium	axillary umbellate cymes of 2-10 flowers	Rhamnaceae	Magnoliopsida
+EILE	Rhamnus japonica	cymose	1	determinate	medium	unisexual flowers fascicled on short shoots	Rhamnaceae	Magnoliopsida
+NGCF031755915	Ziziphus jujuba	cymose	2	determinate	medium	subsessile axillary dichasial cymes of 2-8 flowers	Rhamnaceae	Magnoliopsida
+EAVM	Amelanchier canadensis	simple_indeterminate	1	indeterminate	high	erect terminal raceme of 4-10 flowers	Rosaceae	Magnoliopsida
+NGCF933775445	Argentina anserina	solitary	0	indeterminate	high	solitary flowers on long pedicels in axils of stolon nodes	Rosaceae	Magnoliopsida
+ZPKK	Aruncus dioicus	compound	3	indeterminate	medium	large terminal much-branched panicle of spike-like racemes	Rosaceae	Magnoliopsida
+XFFT	Cercocarpus ledifolius	solitary	0	determinate	medium	flowers solitary or 2-3 clustered at tips of short shoots	Rosaceae	Magnoliopsida
+QIEH	Cotoneaster transcaucasicus	cymose	1	determinate	low	small cyme/corymb of 2-5 flowers on short shoots	Rosaceae	Magnoliopsida
+NGCF963921425	Dryas octopetala	solitary	0	determinate	high	single terminal flower on scape	Rosaceae	Magnoliopsida
+fve	Fragaria vesca	cymose	2	determinate	medium	compound dichasial cyme with primary, secondary and tertiary flowers	Rosaceae	Magnoliopsida
+DHAW	Geum quellyon	cymose	2	determinate	low	loose few-several-flowered cyme on branched stems	Rosaceae	Magnoliopsida
+TJQY	Kerria japonica	solitary	0	determinate	high	solitary flowers terminal on short lateral leafy shoots	Rosaceae	Magnoliopsida
+VCIN	Malus baccata	cymose	1	determinate	medium	sessile umbel-like cluster of 4-6 flowers, terminal king flower opens first	Rosaceae	Magnoliopsida
+mdo	Malus domestica	cymose	1	determinate	medium	umbel-like determinate cyme of 5-6 flowers with terminal king flower	Rosaceae	Magnoliopsida
+NGCF916048215	Malus sylvestris	cymose	1	determinate	medium	umbel-like determinate cluster of 4-7 flowers with terminal flower	Rosaceae	Magnoliopsida
+SXCE	Physocarpus opulifolius	simple_indeterminate	1	indeterminate	medium	terminal hemispherical umbel-like corymb (raceme) of many flowers	Rosaceae	Magnoliopsida
+NGCF965620075	Prunus avium	simple_indeterminate	1	indeterminate	high	sessile umbel of 2-6 flowers from lateral buds	Rosaceae	Magnoliopsida
+NGCA964267205	Prunus brigantina	simple_indeterminate	1	indeterminate	low	flowers in clusters (sessile umbels) of 2-5	Rosaceae	Magnoliopsida
+NGCA050084535	Prunus campanulata	simple_indeterminate	1	indeterminate	medium	pendulous umbel-like corymb of 2-4 flowers	Rosaceae	Magnoliopsida
+NGCF902201215	Prunus dulcis	solitary	0	indeterminate	high	flowers solitary or paired from lateral buds, subsessile	Rosaceae	Magnoliopsida
+NGCF029339155	Prunus mume	solitary	0	indeterminate	high	flowers solitary or paired from axillary buds	Rosaceae	Magnoliopsida
+ppe	Prunus persica	solitary	0	indeterminate	high	flowers solitary, rarely paired, from lateral buds	Rosaceae	Magnoliopsida
+NCVK	Prunus prostrata	solitary	0	indeterminate	medium	flowers solitary or paired, axillary	Rosaceae	Magnoliopsida
+NGCA041154625	Prunus speciosa	simple_indeterminate	1	indeterminate	medium	corymbose-umbellate inflorescence of 3-4(5) flowers	Rosaceae	Magnoliopsida
+NGCF041283825	Pyrus communis	simple_indeterminate	1	indeterminate	high	umbel-like corymbose raceme of 5-12 flowers	Rosaceae	Magnoliopsida
+NGCA008932095	Pyrus ussuriensis	simple_indeterminate	1	indeterminate	medium	corymbose raceme of 5-7 flowers	Rosaceae	Magnoliopsida
+NGCF019419815	Pyrus x bretschneideri	simple_indeterminate	1	indeterminate	medium	corymbose raceme of 7-10 flowers	Rosaceae	Magnoliopsida
+rch	Rosa chinensis	cymose	1	determinate	medium	several flowers in a terminal corymbose cyme, rarely solitary	Rosaceae	Magnoliopsida
+NGCA982397195	Rosa luciae	cymose	2	determinate	low	terminal corymbose cyme of several to many flowers	Rosaceae	Magnoliopsida
+IANR	Rosa palustris	cymose	1	determinate	medium	solitary or few-flowered (1-3) terminal corymbose cyme	Rosaceae	Magnoliopsida
+NGCF958449725	Rosa rugosa	cymose	1	determinate	medium	solitary or few-flowered (1-3) terminal corymbose cyme	Rosaceae	Magnoliopsida
+NGCA054136125	Rosa sericea	solitary	0	determinate	high	solitary flowers terminal on short lateral branchlets, ebracteate	Rosaceae	Magnoliopsida
+NGCA040183295	Rubus argutus	cymose	2	determinate	low	terminal racemiform cymose inflorescence of 5-15 flowers, terminal flower first	Rosaceae	Magnoliopsida
+QNOC	Sanguisorba minor	simple_indeterminate	1	indeterminate	high	dense globose spike-like head on long peduncle; male below, female above	Rosaceae	Magnoliopsida
+BLVL	Sorbus koehneana	compound	2	indeterminate	medium	terminal compound corymb	Rosaceae	Magnoliopsida
+CQMG	Ulmus alata	simple_indeterminate	1	indeterminate	medium	drooping racemose fascicles of few long-pedicelled flowers before leaves	Ulmaceae	Magnoliopsida
+NGCA048987585	Ulmus minor	simple_indeterminate	1	indeterminate	medium	dense sessile fascicles of 15-30 flowers before leaves	Ulmaceae	Magnoliopsida
+ACFP	Boehmeria nivea	compound	2	mixed	medium	axillary panicle bearing cymose glomerules	Urticaceae	Magnoliopsida
+NGCF054948205	Urtica dioica	compound	2	mixed	medium	axillary branched spike-like panicles of cymose glomerules	Urticaceae	Magnoliopsida
+STKY	Balanophora fungosa	simple_indeterminate	1	indeterminate	medium	fleshy club-shaped head (spadix-like) of minute flowers	Balanophoraceae	Magnoliopsida
+XGFU	Exocarpos cupressiformis	simple_indeterminate	1	indeterminate	medium	short axillary few-flowered spike	Santalaceae	Magnoliopsida
+RSPO	Santalum acuminatum	compound	2	mixed	medium	short terminal or axillary panicle (thyrse) of few flowers	Santalaceae	Magnoliopsida
+QKMG	Phoradendron serotinum	simple_indeterminate	1	indeterminate	high	short axillary jointed spike with flowers sunk in rows at segments	Viscaceae	Magnoliopsida
+NGCF029873635	Malania oleifera	simple_indeterminate	1	indeterminate	low	axillary umbellate inflorescence, sometimes umbels along short axis	Ximeniaceae	Magnoliopsida
+XKPS	Ximenia americana	cymose	1	determinate	medium	short axillary sub-umbellate cyme of 2-6 flowers	Ximeniaceae	Magnoliopsida
+NGCF011075055	Mangifera indica	compound	3	indeterminate	high	large terminal pyramidal panicle with primary, secondary and tertiary branches	Anacardiaceae	Magnoliopsida
+NGCA026229545	Pistacia atlantica	compound	2	indeterminate	medium	dioecious; axillary panicles (compound racemes)	Anacardiaceae	Magnoliopsida
+NGCA026225825	Pistacia integerrima	compound	2	indeterminate	medium	dioecious; axillary panicles; scored from P. chinensis group	Anacardiaceae	Magnoliopsida
+NGCF008641045	Pistacia vera	compound	2	indeterminate	medium	dioecious; axillary panicles, male compact, female looser	Anacardiaceae	Magnoliopsida
+YUOM	Rhus radicans	compound	2	indeterminate	medium	axillary loose panicle 3-10 cm	Anacardiaceae	Magnoliopsida
+FCCA	Boswellia sacra	simple_indeterminate	1	indeterminate	low	crowded axillary racemes near branch tips	Burseraceae	Magnoliopsida
+JSZD	Bursera simaruba	compound	2	mixed	medium	axillary or subterminal thyrsoid panicle of small cymes	Burseraceae	Magnoliopsida
+BCAA	Kirkia wilmsii	compound	3	mixed	medium	axillary compound thyrsoid with dichasial then monochasial cymes	Kirkiaceae	Magnoliopsida
+UVDC	Azadirachta indica	compound	3	mixed	medium	axillary much-branched thyrse with ultimate cymes	Meliaceae	Magnoliopsida
+NGCA028052125	Melia azedarach	compound	3	mixed	high	axillary much-branched thyrse (panicle of cymes)	Meliaceae	Magnoliopsida
+ccl	Citrus clementina	cymose	1	determinate	medium	flowers solitary or in few-flowered axillary cymes	Rutaceae	Magnoliopsida
+NGCF022201045	Citrus sinensis	cymose	1	determinate	medium	flowers solitary or in few-flowered axillary or terminal cymes	Rutaceae	Magnoliopsida
+NGCF000493195	Citrus x clementina	cymose	1	determinate	medium	flowers solitary or in few-flowered axillary cymes	Rutaceae	Magnoliopsida
+UHJR	Citrus x paradisi	cymose	1	determinate	medium	flowers solitary or in few-flowered axillary cymes	Rutaceae	Magnoliopsida
+NGCA035582765	Acer negundo	simple_indeterminate	1	indeterminate	medium	dioecious; male fascicles of long-pedicelled flowers; female pendulous racemes	Sapindaceae	Magnoliopsida
+NGCA030490815	Acer saccharum	simple_indeterminate	1	indeterminate	medium	sessile umbel-like corymb of long-pedicelled drooping flowers	Sapindaceae	Magnoliopsida
+acertr	Acer truncatum	compound	2	indeterminate	low	terminal corymb, lower branches few-flowered	Sapindaceae	Magnoliopsida
+NGCA008009225	Acer yangbiense	simple_indeterminate	1	indeterminate	low	racemose inflorescence; sect. Lithocarpa pattern	Sapindaceae	Magnoliopsida
+HBHB	Aesculus pavia	compound	2	mixed	high	terminal thyrse bearing cincinni	Sapindaceae	Magnoliopsida
+NGCA032871835	Dipteronia dyeriana	compound	3	indeterminate	medium	large terminal much-branched panicle	Sapindaceae	Magnoliopsida
+NGCA033220585	Dipteronia sinensis	compound	3	indeterminate	medium	large terminal or axillary panicle 15-30 cm	Sapindaceae	Magnoliopsida
+WAXR	Litchi chinensis	compound	3	mixed	medium	large terminal much-branched thyrse with cymose ultimate units	Sapindaceae	Magnoliopsida
+NGCA049350635	Xanthoceras sorbifolium	simple_indeterminate	1	indeterminate	high	terminal and axillary racemes	Sapindaceae	Magnoliopsida
+QICX	Ailanthus altissima	compound	3	indeterminate	high	large terminal much-branched panicle 10-30 cm	Simaroubaceae	Magnoliopsida
+IKFD	Quassia amara	compound	2	indeterminate	low	terminal raceme to sparsely branched panicle of red flowers	Simaroubaceae	Magnoliopsida
+NGCA039720395	Liquidambar formosana	compound	2	indeterminate	medium	male raceme of small heads; female single long-pedunculate head	Altingiaceae	Magnoliopsida
+LMVB	Liquidambar styraciflua	compound	2	indeterminate	medium	male terminal raceme of heads; female single pendulous head	Altingiaceae	Magnoliopsida
+TOKV	Aphanopetalum resinosum	cymose	1	determinate	low	few flowers in short axillary cymes, sometimes loose panicle	Aphanopetalaceae	Magnoliopsida
+NUZN	Cercidiphyllum japonicum	simple_indeterminate	1	indeterminate	low	dioecious; flowers fascicled on short shoots (reduced pseudanthial clusters)	Cercidiphyllaceae	Magnoliopsida
+KWGC	Crassula perforata	compound	2	mixed	medium	terminal elongate spike-like thyrse of small cymules	Crassulaceae	Magnoliopsida
+NGCA978021985	Kalanchoe gracilipes	cymose	2	determinate	low	lax few-flowered cymose panicle of pendent flowers	Crassulaceae	Magnoliopsida
+NGCA040869135	Rhodiola kirilowii	cymose	3	determinate	medium	dense terminal many-flowered corymbose compound cyme	Crassulaceae	Magnoliopsida
+ZJUL	Rhodiola rosea	cymose	3	determinate	medium	dense terminal many-flowered corymbose compound cyme	Crassulaceae	Magnoliopsida
+FYTP	Daphniphyllum macropodum	simple_indeterminate	1	indeterminate	high	axillary racemes	Daphniphyllaceae	Magnoliopsida
+SYHW	Ribes giraldii	simple_indeterminate	1	indeterminate	medium	dioecious; male racemes longer, female short racemes	Grossulariaceae	Magnoliopsida
+IUSR	Myriophyllum aquaticum	solitary	0	indeterminate	high	solitary flowers in axils of emergent leaves	Haloragaceae	Magnoliopsida
+YKQR	Hamamelis virginiana	simple_indeterminate	1	indeterminate	medium	short-stalked axillary head-like clusters of usually 3 flowers	Hamamelidaceae	Magnoliopsida
+TQOO	Loropetalum chinense	simple_indeterminate	1	indeterminate	medium	short terminal head-like clusters of 3-8 flowers	Hamamelidaceae	Magnoliopsida
+UWFU	Itea virginica	simple_indeterminate	1	indeterminate	high	terminal many-flowered raceme	Iteaceae	Magnoliopsida
+HTIP	Paeonia lactiflora	cymose	1	determinate	medium	few flowers, terminal and in upper leaf axils, terminal opening first	Paeoniaceae	Magnoliopsida
+CKKR	Astilbe chinensis	compound	3	indeterminate	medium	terminal dense panicle, branches 2-3 times branched	Saxifragaceae	Magnoliopsida
+OOVX	Boykinia jamesii	compound	2	mixed	low	thyrsoid panicle of few-flowered cymes (Telesonix)	Saxifragaceae	Magnoliopsida
+ERIA	Heuchera sanguinea	compound	2	mixed	medium	narrow thyrsoid panicle of small cymes	Saxifragaceae	Magnoliopsida
+DAYQ	Mitella pentandra	simple_indeterminate	1	indeterminate	high	simple raceme on scape	Saxifragaceae	Magnoliopsida
+UHBY	Oresitrophe rupifraga	compound	2	mixed	low	scapose terminal cymose panicle	Saxifragaceae	Magnoliopsida
+FCBJ	Saxifraga stolonifera	compound	2	mixed	medium	loose terminal cymose panicle (thyrse) on scape	Saxifragaceae	Magnoliopsida
+CTSS	Tellima breviflora	simple_indeterminate	1	indeterminate	medium	simple raceme on scape; scored from genus	Saxifragaceae	Magnoliopsida
+SLOI	Tiarella polyphylla	simple_indeterminate	1	indeterminate	high	simple terminal raceme	Saxifragaceae	Magnoliopsida
+CPOC	Convolvulus arvensis	cymose	1	determinate	medium	axillary pedunculate cymes of 1-3 flowers	Convolvulaceae	Magnoliopsida
+NGCA003260385	Cuscuta australis	cymose	2	determinate	medium	compact cymose clusters (glomerules) of few-many flowers	Convolvulaceae	Magnoliopsida
+NGCA945859875	Cuscuta europaea	cymose	2	determinate	medium	dense sessile globose glomerules of condensed cymes	Convolvulaceae	Magnoliopsida
+AHRN	Cuscuta pentagona	cymose	2	determinate	medium	loose umbelliform cymose clusters	Convolvulaceae	Magnoliopsida
+NGCA059738795	Ipomoea batatas	cymose	2	determinate	medium	axillary umbelliform dichasial cymes of 1-7 or more flowers	Convolvulaceae	Magnoliopsida
+ERWT	Ipomoea coccinea	cymose	2	determinate	medium	axillary pedunculate cymes of 3-7 flowers	Convolvulaceae	Magnoliopsida
+QSLH	Ipomoea hederacea	cymose	1	determinate	medium	axillary compact cymes of 1-3 flowers	Convolvulaceae	Magnoliopsida
+OQBM	Ipomoea indica	cymose	2	determinate	medium	dense umbelliform many-flowered cymes	Convolvulaceae	Magnoliopsida
+NAUM	Ipomoea lindheimeri	cymose	1	determinate	low	axillary cymes of 1-3 flowers	Convolvulaceae	Magnoliopsida
+IZNU	Ipomoea lobata	cymose	2	determinate	high	long-pedunculate forked cyme of two scorpioid one-sided branches	Convolvulaceae	Magnoliopsida
+NGCF001879475	Ipomoea nil	cymose	1	determinate	medium	axillary cymes of 1-3(-5) flowers	Convolvulaceae	Magnoliopsida
+EMBR	Ipomoea pubescens	solitary	0	indeterminate	low	flowers usually solitary in leaf axils on peduncles	Convolvulaceae	Magnoliopsida
+XQRV	Ipomoea purpurea	cymose	1	determinate	medium	axillary umbelliform cymes of 1-5 flowers	Convolvulaceae	Magnoliopsida
+ALUC	Ipomoea quamoclit	cymose	1	determinate	medium	axillary pedunculate cymes of 1-few flowers	Convolvulaceae	Magnoliopsida
+NGCA059738825	Ipomoea trifida	cymose	2	determinate	low	axillary umbelliform compound cymes of several-many flowers	Convolvulaceae	Magnoliopsida
+NGCF003576645	Ipomoea triloba	cymose	2	determinate	medium	axillary umbelliform cymes of few-many flowers	Convolvulaceae	Magnoliopsida
+NGCA029783415	Anisodus acutangulus	solitary	0	determinate	medium	solitary flowers, terminal on sympodial units (appearing axillary)	Solanaceae	Magnoliopsida
+BOLZ	Atropa belladonna	solitary	0	determinate	high	solitary pendulous flowers, terminal on sympodial units (appearing axillary)	Solanaceae	Magnoliopsida
+AIOU	Brugmansia sanguinea	solitary	0	determinate	high	solitary pendent flowers in branch forks (sympodial)	Solanaceae	Magnoliopsida
+can	Capsicum annuum	solitary	0	determinate	high	flowers solitary at nodes/forks, terminal on sympodial units	Solanaceae	Magnoliopsida
+NGCA053540505	Capsicum chacoense	solitary	0	determinate	medium	flowers solitary (rarely paired) at nodes, sympodial	Solanaceae	Magnoliopsida
+NGCA053540595	Capsicum galapagoense	solitary	0	determinate	medium	flowers solitary (rarely paired) at nodes, sympodial	Solanaceae	Magnoliopsida
+JNVS	Datura metel	solitary	0	determinate	high	solitary erect flowers in branch forks (sympodial)	Solanaceae	Magnoliopsida
+NGCA018107945	Datura stramonium	solitary	0	determinate	high	solitary erect flowers in branch forks (sympodial)	Solanaceae	Magnoliopsida
+NGCF019175385	Lycium barbarum	solitary	0	indeterminate	medium	flowers solitary on long shoots or 2-6 fascicled with leaves on short shoots	Solanaceae	Magnoliopsida
+NGCF029784015	Lycium ferocissimum	solitary	0	indeterminate	medium	flowers solitary or paired in leaf axils	Solanaceae	Magnoliopsida
+NGCF001879085	Nicotiana attenuata	cymose	3	determinate	medium	loose terminal panicle-like repeatedly branched cyme	Solanaceae	Magnoliopsida
+NGCF000393655	Nicotiana sylvestris	cymose	3	determinate	medium	dense terminal panicle-like compound cyme of drooping flowers	Solanaceae	Magnoliopsida
+nta	Nicotiana tabacum	cymose	3	determinate	medium	terminal many-flowered panicle-like repeatedly branched cyme	Solanaceae	Magnoliopsida
+NGCF000390325	Nicotiana tomentosiformis	cymose	3	determinate	low	terminal many-flowered panicle-like cyme; scored from genus	Solanaceae	Magnoliopsida
+pax	Petunia axillaris	solitary	0	determinate	high	flowers solitary at nodes, terminal on sympodial units (appearing axillary)	Solanaceae	Magnoliopsida
+NGCA037074985	Solanum bulbocastanum	cymose	2	determinate	medium	terminal cyme forked 1-2 times into scorpioid branches	Solanaceae	Magnoliopsida
+NGCA056278845	Solanum demissum	cymose	2	determinate	medium	terminal cyme forked 1-2 times into scorpioid branches	Solanaceae	Magnoliopsida
+NGCF947179165	Solanum dulcamara	cymose	3	determinate	medium	lax extra-axillary repeatedly branched paniculate cyme	Solanaceae	Magnoliopsida
+DLAI	Solanum lasiophyllum	cymose	1	determinate	low	few-flowered unbranched raceme-like cyme	Solanaceae	Magnoliopsida
+sly	Solanum lycopersicum	cymose	1	determinate	high	extra-axillary scorpioid (monochasial) cyme, simple or occasionally forked	Solanaceae	Magnoliopsida
+spe	Solanum pennellii	cymose	1	determinate	low	long raceme-like monochasial cyme, usually unbranched, occasionally forked	Solanaceae	Magnoliopsida
+NGCA035578085	Solanum pinnatisectum	cymose	2	determinate	medium	terminal cyme forked 1-2 times into scorpioid branches	Solanaceae	Magnoliopsida
+DLJZ	Solanum ptychanthum	cymose	1	determinate	medium	extra-axillary umbelliform cyme of 2-10 flowers	Solanaceae	Magnoliopsida
+NMDZ	Solanum sisymbriifolium	cymose	1	determinate	medium	lateral racemiform cyme of few-10 flowers, unbranched or once forked	Solanaceae	Magnoliopsida
+NGCF019186545	Solanum stenotomum	cymose	2	determinate	medium	terminal cyme forked 1-2 times into scorpioid branches	Solanaceae	Magnoliopsida
+NGCA045791845	Solanum stoloniferum	cymose	2	determinate	medium	terminal cyme forked 1-2 times into scorpioid branches	Solanaceae	Magnoliopsida
+stu	Solanum tuberosum	cymose	2	determinate	high	terminal cyme forked 1-2 times into scorpioid branches, 7-25 flowers	Solanaceae	Magnoliopsida
+NGCF900185275	Solanum verrucosum	cymose	2	determinate	medium	terminal cyme forked 1-2 times into scorpioid branches	Solanaceae	Magnoliopsida
+LQJY	Solanum xanthocarpum	cymose	1	determinate	medium	extra-axillary few-flowered unbranched racemiform cyme	Solanaceae	Magnoliopsida
+NGCA965601375	Withania somnifera	cymose	1	determinate	medium	axillary sessile umbellate fascicles (condensed cymes) of few flowers	Solanaceae	Magnoliopsida
+NGCA015143295	Tetracentron sinense	simple_indeterminate	1	indeterminate	high	long pendulous catkin-like axillary spike	Trochodendraceae	Magnoliopsida
+tar	Trochodendron aralioides	simple_indeterminate	1	indeterminate	medium	terminal raceme of 10-20 flowers, sometimes compound at base	Trochodendraceae	Magnoliopsida
+BGZG	Cissus quadrangularis	cymose	2	determinate	medium	leaf-opposed compound umbelliform cyme	Vitaceae	Magnoliopsida
+NGCA056579065	Tetrastigma harmandii	cymose	2	determinate	low	axillary compound umbelliform or corymbose cyme; scored from genus	Vitaceae	Magnoliopsida
+NGCA056579005	Tetrastigma loheri	cymose	2	determinate	low	axillary compound umbelliform or corymbose cyme; scored from genus	Vitaceae	Magnoliopsida
+NGCA056578985	Tetrastigma magnum	cymose	2	determinate	low	axillary compound umbelliform or corymbose cyme; scored from genus	Vitaceae	Magnoliopsida
+BBBA	Tetrastigma obtectum	cymose	1	determinate	low	axillary umbelliform cyme on slender peduncle	Vitaceae	Magnoliopsida
+NGCA056578965	Tetrastigma scariosum	cymose	2	determinate	low	axillary compound umbelliform or corymbose cyme; scored from genus	Vitaceae	Magnoliopsida
+NGCA056578945	Tetrastigma voinierianum	cymose	2	determinate	medium	axillary many-flowered compound corymbose cyme	Vitaceae	Magnoliopsida
+NGCF004353265	Vitis riparia	compound	3	mixed	medium	leaf-opposed much-branched thyrse (panicle) with cymose ultimate units	Vitaceae	Magnoliopsida
+vvi	Vitis vinifera	compound	3	mixed	high	leaf-opposed much-branched thyrse (panicle) with cymose ultimate units	Vitaceae	Magnoliopsida
+NGCA034359265	Canna indica	simple_indeterminate	1	indeterminate	medium	terminal raceme (sometimes few-branched) with flowers in pairs	Cannaceae	Magnoliopsida
+JNUB	Maranta leuconeura	simple_indeterminate	1	indeterminate	low	slender terminal few-flowered raceme with paired flowers	Marantaceae	Magnoliopsida
+NGCA029747655	Ensete ventricosum	compound	2	indeterminate	medium	terminal pendulous spike-like inflorescence with flower clusters (hands) under large bracts	Musaceae	Magnoliopsida
+mac	Musa acuminata	compound	2	indeterminate	high	terminal pendulous spike-like inflorescence with nodal flower clusters (hands) under bracts	Musaceae	Magnoliopsida
+NGCA004837865	Musa balbisiana	compound	2	indeterminate	high	terminal pendulous spike-like inflorescence with nodal flower clusters (hands) under bracts	Musaceae	Magnoliopsida
+NGCA964270275	Musa banksii	compound	2	indeterminate	medium	terminal pendulous spike-like inflorescence with nodal flower clusters (hands) under bracts	Musaceae	Magnoliopsida
+NGCA964270295	Musa textilis	compound	2	indeterminate	medium	terminal pendulous spike-like inflorescence with nodal flower clusters (hands) under bracts	Musaceae	Magnoliopsida
+NGCA023547065	Musa troglodytarum	compound	2	indeterminate	medium	terminal erect spike-like inflorescence with nodal flower clusters (hands) under bracts	Musaceae	Magnoliopsida
+UOEL	Strelitzia reginae	cymose	1	determinate	medium	boat-shaped spathe enclosing a cincinnus of 4-6 flowers	Strelitziaceae	Magnoliopsida
+NGCF044706935	Curcuma longa	compound	2	mixed	medium	cone-like spike with each bract subtending a cincinnus of 2-7 flowers	Zingiberaceae	Magnoliopsida
+NGCF018446385	Zingiber officinale	simple_indeterminate	1	indeterminate	medium	cone-like spike on separate scape, each bract subtending one flower	Zingiberaceae	Magnoliopsida
+ZHMB	Krameria lanceolata	solitary	0	indeterminate	medium	flowers solitary in axils of upper leaves on long peduncles	Krameriaceae	Magnoliopsida
+UDUT	Larrea tridentata	solitary	0	determinate	medium	flowers solitary at tips of short lateral branchlets	Zygophyllaceae	Magnoliopsida
