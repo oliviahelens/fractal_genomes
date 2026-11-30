@@ -10,7 +10,7 @@ Per regulator subclade (genomes only; transcriptome isoforms would look like dup
      state below that species-tree node have state 1. Observed vs the trait's matched null traits
      (results/branch_tests/<trait>/null_traits.npz) for: supported duplications (SH >= 0.9), those
      shared by >= 2 species (not species-specific), and distinct plant families involved.
-Outputs: results/duplications/{<subclade>.dups.tsv, enrichment.tsv, summary.txt},
+Outputs: results/duplications/{<trait>/<subclade>.dups.tsv, enrichment_<trait>.tsv},
          data/work/dup_trees/<subclade>/{aln.fa, tree.nwk}
 Usage: python3 19_duplication_trees.py <trait> [subclade ...]   (default: all subclades)
 """
@@ -207,7 +207,8 @@ for sub in subs:
                      "lca_families": ",".join(sorted({str(st.loc[species[i], "family"]) for i in bits(clade)}))[:200],
                      "state_obs": state_of(clade, obs), "lca_members": ",".join(species[i] for i in bits(clade))}); clades.append(clade)
     D = pd.DataFrame(recs)
-    D.to_csv(RES / f"{sub}.dups.tsv", sep="\t", index=False)
+    (RES / TRAIT).mkdir(exist_ok=True)
+    D.to_csv(RES / TRAIT / f"{sub}.dups.tsv", sep="\t", index=False)  # state_obs depends on the trait
     keep = (D.support >= MIN_SUPPORT).values
     good = D[keep]; good_clades = [c for c, k in zip(clades, keep) if k]
     fam_of = lambda c: st.loc[species[(c & -c).bit_length() - 1], "family"]  # family of the clade (first species)

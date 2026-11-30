@@ -117,6 +117,17 @@ Results:
 
 Conclusion: LMI1/RCO is a hotspot of repeated, independent expansion in dissected-leaf lineages, more than any other regulator tested. Whether the extra copies cause dissection outside Brassicaceae and cotton is untested; *Papaver* is the obvious new case.
 
+## Fifth pass: inflorescence branching (`data/phenotypes/inflorescence/`)
+Romanesco and cauliflower show that self-similar branching can come from a "when to stop" switch: AP1/CAL push a growing tip to become a flower, while TFL1 keeps it a shoot. Here the same pipeline is applied across species to inflorescence architecture.
+- **Scoring.** 1,053 flowering plants were scored with a rubric (`RUBRIC.md`): inflorescence type, nested branching order, and determinacy. A blind re-score of a random 15% agreed 91% on exact branching order, 100% to within one level, 92% on branched, 98.5% on highly branched and 86% on determinacy. Where the two scorings disagree, the species is excluded.
+- **Traits.** Branched (>= 2 levels): 386 of 962 species, 131 origins. Highly branched (>= 3 levels): 138 of 968, 53 origins. Determinate (main axis ends in a flower): 298 of 868, 91 origins.
+- **Gene rates (3,989 families).** No gene passes FDR once genome-wide shifts are removed. The branches where determinate inflorescences arose show the strongest shift seen in this project: most genes evolve faster there. Prediction is at chance (AUROC 0.41, 0.39 and 0.50; null means 0.44-0.47).
+- **Regulators.** No subclade passes FDR across the 105 copy-number tests or in the duplication tests:
+  - The flowering-switch genes show nothing: TFL1, LFY and UFO. AP1/CAL copy number is higher in branched-inflorescence genomes (p = 0.007), but this replicates neither in transcriptomes nor within orders.
+  - LMI1/RCO shows no association with inflorescences, so its signal is specific to leaves.
+  - Best lead: IAA9 (Aux/IAA; the tomato ENTIRE gene, known for leaf complexity) with determinate inflorescences. Copy number: p = 0.001 in genomes, 0.02 in transcriptomes, 0.006 without the leading families and 0.008 within orders (q = 0.12). It also has the most duplications in determinate lineages of the 33 subclades: 1.6x, p = 0.007, with shared duplications p = 0.04.
+  - IAA9 is consistent across checks but does not survive correction for 3 traits x 33 subclades. It is a lead, not a result.
+
 ## Caveats/Notes
 - Phenotype scores are curated from botanical descriptions, not measured; image-based fractal dimension is the planned check.
 - Open Tree topology has no branch lengths (Grafen lengths used).
