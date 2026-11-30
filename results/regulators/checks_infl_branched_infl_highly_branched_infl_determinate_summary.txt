@@ -1,0 +1,16 @@
+105 tests (3 traits x 35 subclades); copy number relative to background duplication level
+q<0.1 (genomes, BH over all tests): 0
+
+               trait subclade  z_genomes  p_genomes  z_transcriptomes  p_transcriptomes                 left_out_families  z_genomes_leftout  p_genomes_leftout  n_orders  p_within_order  q_genomes
+    infl_determinate     IAA9     3.2495     0.0012            2.3145            0.0206   Malvaceae;Rosaceae;Papaveraceae             2.7631             0.0057        16          0.0075     0.1214
+       infl_branched  AP1_CAL     2.7120     0.0067           -0.2583            0.7962       Poaceae;Asteraceae;Musaceae             1.9197             0.0549        23          0.5617     0.3214
+    infl_determinate  CYC_TB1    -2.6052     0.0092           -0.8314            0.4057     Solanaceae;Vitaceae;Malvaceae            -2.1943             0.0282        16          0.2914     0.3214
+       infl_branched    KNOX2    -2.3809     0.0173            0.7492            0.4537     Poaceae;Asteraceae;Solanaceae            -2.3640             0.0181        23          0.1999     0.3311
+       infl_branched LMI1_RCO    -2.3247     0.0201           -0.2866            0.7745 Asteraceae;Lamiaceae;Gesneriaceae            -2.7146             0.0066        23          0.0205     0.3311
+       infl_branched      AS2     2.2952     0.0217           -0.9589            0.3376       Poaceae;Solanaceae;Musaceae             0.9099             0.3629        23          0.0695     0.3311
+       infl_branched   ARF3_4     2.2782     0.0227           -0.0656            0.9477     Poaceae;Asteraceae;Solanaceae             0.8843             0.3765        23          0.2039     0.3311
+    infl_determinate      AS1     2.2149     0.0268            1.6972            0.0897     Solanaceae;Malvaceae;Rosaceae             2.4724             0.0134        16          0.4288     0.3311
+       infl_branched     KAN1    -2.0923     0.0364           -0.3917            0.6953  Solanaceae;Poaceae;Euphorbiaceae            -2.0407             0.0413        23          0.9885     0.3311
+       infl_branched      FIL     2.0545     0.0399            0.7630            0.4455       Poaceae;Asteraceae;Musaceae             0.5589             0.5762        23          0.3798     0.3311
+       infl_branched    CUC12    -2.0480     0.0406           -0.8036            0.4216  Poaceae;Asteraceae;Amaranthaceae            -1.9554             0.0505        23          0.0225     0.3311
+infl_highly_branched      AS2     2.0401     0.0413            0.5170            0.6052  Poaceae;Solanaceae;Euphorbiaceae             1.2328             0.2177        17          0.1689     0.3311
